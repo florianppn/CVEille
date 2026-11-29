@@ -1,27 +1,27 @@
 {
-  "lastSync" : "2026-11-28T14:48:28.847455230Z",
-  "newToday" : 34,
+  "lastSync" : "2026-11-29T14:49:00.240554661Z",
+  "newToday" : 12,
   "stats" : {
-    "totalTracked" : 516,
-    "criticalCount" : 31,
-    "highCount" : 135,
+    "totalTracked" : 515,
+    "criticalCount" : 30,
+    "highCount" : 136,
     "mediumCount" : 254,
     "lowCount" : 9,
     "kevCount" : 0,
-    "alertCount" : 135,
+    "alertCount" : 134,
     "avgEpss" : 0.005,
     "severityDistribution" : {
-      "CRITICAL" : 31,
-      "HIGH" : 135,
+      "CRITICAL" : 30,
+      "HIGH" : 136,
       "MEDIUM" : 254,
       "LOW" : 9
     },
     "topTechnologies" : {
-      "javascript" : 291,
-      "java" : 59,
-      "node.js" : 36,
+      "javascript" : 287,
+      "java" : 63,
+      "node.js" : 35,
       "postgresql" : 34,
-      "docker" : 29,
+      "docker" : 28,
       "kubernetes" : 25,
       "nginx" : 23,
       "keycloak" : 22,
@@ -30,7 +30,7 @@
       "npm" : 4,
       "typescript" : 2
     },
-    "lastSyncTimestamp" : "2026-11-28T14:48:28.970737603Z"
+    "lastSyncTimestamp" : "2026-11-29T14:49:00.353933897Z"
   },
   "cves" : [ {
     "id" : "CVE-2026-114824",
@@ -58,17 +58,6 @@
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-71499"
-  }, {
-    "id" : "CVE-2026-129433",
-    "description" : "Dokploy before 0.31.1 contains an OS command injection vulnerability in getComposeContainerCommand() that allows authenticated organization members to execute shell commands via the serviceName parameter. Attackers can store serviceName values with shell metacharacters through backup.create or backup.update tRPC procedures, executing commands as root when scheduled backups run and taking over the host via the mounted Docker socket.",
-    "publishedDate" : "2026-11-14T13:17:22.820",
-    "lastModifiedDate" : "2026-11-14T13:17:22.940",
-    "cvssScore" : 9.9,
-    "severity" : "CRITICAL",
-    "inKev" : false,
-    "matchedKeywords" : [ "docker" ],
-    "isAlert" : true,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-129433"
   }, {
     "id" : "CVE-2026-129987",
     "description" : "Dokploy is a free, self-hostable Platform as a Service (PaaS). Prior to 0.31.1, the database password validation used by the MySQL, PostgreSQL, MariaDB, MongoDB, and Redis change-password procedures permits backticks, and the procedures interpolate attacker-controlled passwords into Bash command strings. An authenticated user who can update a database password can trigger command substitution before the database command runs, resulting in arbitrary operating-system command execution with the Dokploy process privileges, which are typically root. This issue is fixed in version 0.31.1.",
@@ -765,7 +754,7 @@
     "severity" : "HIGH",
     "inKev" : false,
     "epssScore" : 0.00656,
-    "epssPercentile" : 0.46237,
+    "epssPercentile" : 0.46195,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138119"
@@ -1963,6 +1952,32 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137660"
   }, {
+    "id" : "CVE-2026-138083",
+    "description" : "A vulnerability was found in 2227324689 gpmall up to c5dd5bacb052e2d4afda5ed1f7f07c17428192d5. This issue affects the function creatJwtToken/freeJwt of the file user-service/user-provider/src/main/java/com/gpmall/user/utils/JwtTokenUtils.java. Performing a manipulation results in use of hard-coded cryptographic key\r . The attack is possible to be carried out remotely. The exploit has been made public and could be used. This product adopts a rolling release strategy to maintain continuous delivery. Therefore, version details for affected or updated releases cannot be specified. The project was informed of the problem early through an issue report but has not responded yet.",
+    "publishedDate" : "2026-11-28T21:17:06.773",
+    "lastModifiedDate" : "2026-11-28T21:17:06.920",
+    "cvssScore" : 7.3,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "epssScore" : 0.00359,
+    "epssPercentile" : 0.21956,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138083"
+  }, {
+    "id" : "CVE-2026-138103",
+    "description" : "A vulnerability was detected in ssssssss-team magic-api up to 2.2.2. This issue affects the function saveFile of the file MagicResourceController.java of the component magic-api-core resource save API. The manipulation results in code injection. It is possible to launch the attack remotely. The exploit is now public and may be used. The project was informed of the problem early through an issue report but has not responded yet.",
+    "publishedDate" : "2026-11-29T02:18:08.467",
+    "lastModifiedDate" : "2026-11-29T02:18:08.607",
+    "cvssScore" : 7.3,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "epssScore" : 0.00447,
+    "epssPercentile" : 0.30744,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138103"
+  }, {
     "id" : "CVE-2026-129943",
     "description" : "Prime CMS (@primecms/core) through 0.4.0-beta.0 contains an OS command injection vulnerability in the updateSystem GraphQL mutation that allows authenticated administrators to execute shell commands via the package version string. Attackers can append shell metacharacters to the unvalidated version value, which is passed to child_process.exec() in yarn add or npm install commands, executing commands as the server process.",
     "publishedDate" : "2026-11-16T15:17:29.100",
@@ -2051,19 +2066,6 @@
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-125001"
-  }, {
-    "id" : "CVE-2026-124969",
-    "description" : "The Optimole – Optimize Images | Convert WebP & AVIF | CDN & Lazy Load | Image Optimization plugin for WordPress is vulnerable to arbitrary file deletion due to insufficient file path validation in the replace_urls_in_value function in all versions up to, and including, 4.2.19. This makes it possible for unauthenticated attackers to delete arbitrary files on the server, which can easily lead to remote code execution when the right file is deleted (such as wp-config.php). Successful exploitation requires PEAR's Archive_Tar library to be present and loadable on the host (common in official WordPress Docker images and many PHP distributions), and an administrator must subsequently use the plugin's Rename control on any attachment after the attacker has staged a malicious payload in a comment. Successful exploitation additionally requires an action by an administrator — the attacker cannot trigger the vulnerability on their own.",
-    "publishedDate" : "2026-11-14T05:18:32.480",
-    "lastModifiedDate" : "2026-11-14T05:18:32.670",
-    "cvssScore" : 7.1,
-    "severity" : "HIGH",
-    "inKev" : false,
-    "epssScore" : 0.00454,
-    "epssPercentile" : 0.39983,
-    "matchedKeywords" : [ "docker" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-124969"
   }, {
     "id" : "CVE-2026-110987",
     "description" : "The RegistrationMagic  WordPress plugin before 6.1.0.4 does not properly escape a user-supplied value before printing it inside an inline script block on several of its admin screens, allowing unauthenticated attackers to inject arbitrary JavaScript that executes in the session of an administrator who is tricked into opening a crafted link.",
@@ -2486,19 +2488,6 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137588"
   }, {
-    "id" : "CVE-2026-18742",
-    "description" : "The Flatsome theme for WordPress is vulnerable to Stored Cross-Site Scripting via 'data-text-sec', 'data-title', and 'title' Attributes via Custom HTML Block in all versions up to, and including, 3.20.12 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload survives server-side sanitization because wp_kses_post permits data-* attributes globally via _wp_add_global_attributes, allowing attacker-controlled values in data-text-sec, data-title, and title attributes to persist in saved post content and be later interpreted as HTML by the ux-countdown, scroll-to, and lightbox-gallery JavaScript behaviors.",
-    "publishedDate" : "2026-11-14T09:16:47.910",
-    "lastModifiedDate" : "2026-11-14T09:16:48.843",
-    "cvssScore" : 6.4,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.0019,
-    "epssPercentile" : 0.08714,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-18742"
-  }, {
     "id" : "CVE-2026-91110",
     "description" : "Silverstripe Framework is a PHP framework which powers the Silverstripe CMS. Prior to 6.2.13, the HTML sanitiser does not normalize certain control bytes that browsers ignore when parsing URLs. A CMS author can place those bytes before a javascript: URL in stored content so the sanitiser misses the dangerous scheme, and JavaScript executes in the browser of another user who views the content. This issue is fixed in version 6.2.13.",
     "publishedDate" : "2026-11-16T17:17:36.647",
@@ -2655,18 +2644,31 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137410"
   }, {
-    "id" : "CVE-2026-129447",
-    "description" : "Kroki before 0.36.0 contains a reflected cross-site scripting vulnerability in the /dbml/svg endpoint that allows unauthenticated attackers to inject javascript: hyperlinks by supplying crafted DBML table url, headercolor, or TableGroup color settings. Attackers can send a crafted SVG link that, when opened and the table header clicked, executes attacker JavaScript in the Kroki origin.",
-    "publishedDate" : "2026-11-14T18:17:21.100",
-    "lastModifiedDate" : "2026-11-14T18:17:21.100",
-    "cvssScore" : 6.1,
+    "id" : "CVE-2026-138085",
+    "description" : "A weakness has been identified in ThingsBoard up to 4.2.2.7/4.3.1.7/4.4.0. The affected element is the function downloadTestReport of the file application/src/main/java/org/thingsboard/server/controller/DashboardReportController.java of the component Report Service. Executing a manipulation of the argument userId can lead to authorization bypass. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks. Upgrading to version 4.2.2.8, 4.3.1.8 and 4.4.1 is sufficient to fix this issue. This patch is called 6d972420afead072ba094963592c02ca40b9445c. The affected component should be upgraded.",
+    "publishedDate" : "2026-11-28T21:17:07.153",
+    "lastModifiedDate" : "2026-11-28T21:17:07.303",
+    "cvssScore" : 6.3,
     "severity" : "MEDIUM",
     "inKev" : false,
-    "epssScore" : 0.00215,
-    "epssPercentile" : 0.12019,
-    "matchedKeywords" : [ "javascript" ],
+    "epssScore" : 0.00285,
+    "epssPercentile" : 0.13742,
+    "matchedKeywords" : [ "java" ],
     "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-129447"
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138085"
+  }, {
+    "id" : "CVE-2026-138110",
+    "description" : "A weakness has been identified in VXControl PentAGI up to 2.2.0. Affected by this vulnerability is the function parseSandboxReport of the file backend/pkg/docker/sandbox.go of the component Docker API. This manipulation causes not failing securely. The attack is restricted to local execution. The exploit has been made available to the public and could be used for attacks. The project was informed of the problem early through an issue report but has not responded yet.",
+    "publishedDate" : "2026-11-29T04:17:10.217",
+    "lastModifiedDate" : "2026-11-29T04:17:10.350",
+    "cvssScore" : 6.3,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "epssScore" : 0.00144,
+    "epssPercentile" : 0.01873,
+    "matchedKeywords" : [ "docker" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138110"
   }, {
     "id" : "CVE-2026-129484",
     "description" : "Kroki before 0.36.0 contains a reflected cross-site scripting vulnerability that allows unauthenticated attackers to inject scripts via unvalidated svg-color-dark-scheme and svg-color-light-scheme options. Attackers can craft a GET /goat/svg URL whose option value closes the SVG style element, executing JavaScript in the Kroki origin when victims open it.",
@@ -3091,19 +3093,6 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-133208"
   }, {
-    "id" : "CVE-2026-129319",
-    "description" : "create-ecdh is a browserifiable implementation of Node.js crypto.createECDH. In versions 4.0.4 and below, the JavaScript implementation (browser.js, used by browser bundlers and on Node.js versions without a working native crypto.createECDH) did not validate peer public keys in ECDH.prototype.computeSecret or ECDH.prototype.setPublicKey. The peer point was multiplied by the local private key without checking that it was on the configured curve or in its prime-order subgroup. An attacker who can submit public keys to a party that reuses a static private key can perform an invalid-curve or small-subgroup attack and recover the private key modulo small factors, eventually recovering the full key via the Chinese Remainder Theorem. For the ed25519 and curve25519 curves, low-order points were also accepted, which could force a predictable shared secret. On modern Node.js, create-ecdh re-exports the native implementation, which is not affected. This issue is fixed in version 4.0.5.",
-    "publishedDate" : "2026-11-14T07:17:21.370",
-    "lastModifiedDate" : "2026-11-14T07:17:21.370",
-    "cvssScore" : 5.9,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00246,
-    "epssPercentile" : 0.16015,
-    "matchedKeywords" : [ "javascript", "node.js" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-129319"
-  }, {
     "id" : "CVE-2026-130595",
     "description" : "SQLBot 1.10.0 through 1.10.3 fails to apply its PostgreSQL dangerous-function denylist because DS_SPECIFIC_DANGEROUS_FUNCTIONS uses 'postgresql' while lookups use the 'pg' type. Authenticated users can steer LLM-generated SQL past check_sql_read() using pg_read_file, pg_write_file, lo_import or lo_export to read or write files on the database host.",
     "publishedDate" : "2026-11-17T14:17:46.800",
@@ -3194,17 +3183,6 @@
     "matchedKeywords" : [ "java" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-73504"
-  }, {
-    "id" : "CVE-2026-129430",
-    "description" : "Axeloz Filesharing before 2.14.3 contains a stored cross-site scripting vulnerability that allows authenticated users to inject script by storing raw HTML or javascript: Markdown links in bundle descriptions. Recipients viewing the public bundle preview page execute the script via Alpine x-html, letting attackers steal the owner_token from localStorage and issue owner-scoped requests against victim bundles.",
-    "publishedDate" : "2026-11-14T13:17:22.387",
-    "lastModifiedDate" : "2026-11-14T13:17:22.387",
-    "cvssScore" : 5.4,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-129430"
   }, {
     "id" : "CVE-2026-129548",
     "description" : "Kalmia through 0.2.0 contains a stored cross-site scripting vulnerability that allows read-only authenticated users to upload HTML or SVG files via the upload-file endpoint without type restrictions. Attackers can share links to files served unauthenticated through the file get route, executing JavaScript in the admin origin to steal administrator JWTs from localStorage.",
@@ -4747,6 +4725,17 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137557"
   }, {
+    "id" : "CVE-2026-138372",
+    "description" : "Embed Lottie Player before 1.4.0 contains a stored cross-site scripting vulnerability that allows Contributor-level attackers to inject scripts via the lpb/lottie-player block link attribute. Attackers can set the link to a javascript: URL that build/view.js renders as an anchor href, executing script when victims click the player.",
+    "publishedDate" : "2026-11-29T14:17:03.250",
+    "lastModifiedDate" : "2026-11-29T14:17:03.250",
+    "cvssScore" : 5.4,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138372"
+  }, {
     "id" : "CVE-2026-129235",
     "description" : "Kubeshark is an eBPF-powered network observability tool for Kubernetes. From 53.1.0 until 53.4.0, the download_file tool in cmd/mcpRunner.go accepts caller-controlled path and dest values, fetches a selected Kubeshark Hub API response, and writes the returned bytes through os.Create(dest) in callDownloadFile without confining the destination. An attacker who influences arguments through an AI agent driving kubeshark mcp can write Hub-supplied bytes to any path writable by the local MCP user and can read captured network traffic from default auth-disabled Hub deployments. The tool is registered without --allow-destructive; reliable code execution is not demonstrated because the bytes are constrained to Hub API responses. Hub-side default authentication remains outside this remediation, so captured traffic can remain readable in default auth-disabled Hub deployments after the local destination-write fix. The destination-write issue is fixed in version 53.4.0.",
     "publishedDate" : "2026-11-16T17:17:31.153",
@@ -5031,10 +5020,23 @@
     "severity" : "MEDIUM",
     "inKev" : false,
     "epssScore" : 0.0046,
-    "epssPercentile" : 0.31935,
+    "epssPercentile" : 0.31929,
     "matchedKeywords" : [ "postgresql" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138032"
+  }, {
+    "id" : "CVE-2026-138104",
+    "description" : "A flaw has been found in ssssssss-team magic-api up to 2.2.2. Impacted is the function push of the file magic-api/src/main/java/org/ssssssss/magicapi/core/web/MagicWorkbenchController.java of the component Workbench Push Interface. This manipulation of the argument magic-push-target causes server-side request forgery. The attack can be initiated remotely. The exploit has been published and may be used. The project was informed of the problem early through an issue report but has not responded yet.",
+    "publishedDate" : "2026-11-29T02:18:08.653",
+    "lastModifiedDate" : "2026-11-29T02:18:08.797",
+    "cvssScore" : 5.3,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "epssScore" : 0.00595,
+    "epssPercentile" : 0.42535,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138104"
   }, {
     "id" : "CVE-2026-100976",
     "description" : "NVIDIA OpenShell for Linux contains a vulnerability in Kubernetes network policy enforcement where a local attacker with low privileges could cause the proxy to attribute network traffic to a different process due to TCP source-port identity confusion, allowing the attacker to bypass process-based network policy restrictions. A successful exploit of this vulnerability might lead to information disclosure and data tampering.",
@@ -5165,17 +5167,6 @@
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-134136"
-  }, {
-    "id" : "CVE-2026-129247",
-    "description" : "A security flaw has been discovered in yangzongzhuan RuoYi up to 4.8.3. Impacted is the function VelocityUtils.getFileName of the file VelocityUtils.java of the component Code Generator. Performing a manipulation of the argument className results in path traversal. The attack is possible to be carried out remotely.",
-    "publishedDate" : "2026-11-14T11:17:06.250",
-    "lastModifiedDate" : "2026-11-14T11:17:07.227",
-    "cvssScore" : 4.7,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "matchedKeywords" : [ "java" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-129247"
   }, {
     "id" : "CVE-2026-130629",
     "description" : "react-native-webview 13.8.0 through 17.1.0 contains a code injection vulnerability that allows attackers to execute JavaScript by placing unescaped backticks or ${} sequences in injectedJavaScriptObject string values. Attackers who control values like profile fields or API responses can break out of the template literal to access the page DOM, non-HttpOnly cookies, and the ReactNativeWebView message bridge.",
@@ -5319,6 +5310,17 @@
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137707"
+  }, {
+    "id" : "CVE-2026-138276",
+    "description" : "A vulnerability was detected in ThingsBoard up to 4.4.0. This affects the function getAdminSettings of the file application/src/main/java/org/thingsboard/server/controller/AdminController.java of the component Admin Settings Handler. Performing a manipulation of the argument systemByDefault results in improper authorization. The attack can be initiated remotely. The exploit is now public and may be used. Upgrading to version 4.2.2.8, 4.3.1.8 and 4.4.1 mitigates this issue. It is recommended to upgrade the affected component.",
+    "publishedDate" : "2026-11-29T14:17:02.460",
+    "lastModifiedDate" : "2026-11-29T14:17:02.607",
+    "cvssScore" : 4.7,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138276"
   }, {
     "id" : "CVE-2026-131194",
     "description" : "In Splunk Enterprise versions below 10.4.4, 10.2.8, 10.0.11, and 9.4.16, a low-privileged user who holds the \"power\" Splunk role could inject malicious content into a Splunk Web view. When another authenticated user opens the affected view in Splunk Web, the injected content executes unauthorized JavaScript code within the viewing user's browser session.\nThe vulnerability is possible because Splunk Web does not properly validate content in a view definition before rendering the view.\nFor more information see Define roles on the Splunk platform with capabilities (https://help.splunk.com/en/splunk-enterprise/administer/manage-users-and-security/10.2/manage-splunk-platform-users-and-roles/define-roles-on-the-splunk-platform-with-capabilities) in the Splunk documentation.",
@@ -5551,18 +5553,6 @@
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-130359"
-  }, {
-    "id" : "CVE-2026-123122",
-    "description" : "The Checkout Files Upload for WooCommerce WordPress plugin before 2.4.1 does not verify that a file uploaded at checkout is really one of its allowed image types, and serves stored uploads inline using their detected content type, allowing unauthenticated users to upload an HTML file disguised as an image that executes JavaScript in the browser of a shop manager or administrator who opens it from the order screen.\nThis is a regression of CVE-2025-4212, reintroduced in 2.4.0.",
-    "publishedDate" : "2026-11-14T07:17:19.513",
-    "lastModifiedDate" : "2026-11-14T07:17:19.513",
-    "severity" : "UNKNOWN",
-    "inKev" : false,
-    "epssScore" : 0.00173,
-    "epssPercentile" : 0.06818,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-123122"
   }, {
     "id" : "CVE-2026-113446",
     "description" : "visualTicket is vulnerable to Reflected Cross-Site Scripting via the \"culture\" and \"sf_culture\" parameters. An attacker can prepare a specially crafted URL that, when opened, results in arbitrary JavaScript execution in the error page in the victim's browser.\n\n\n\n\nThis issue was fixed in version 20260817.",
@@ -6561,7 +6551,7 @@
     "severity" : "UNKNOWN",
     "inKev" : false,
     "epssScore" : 0.00535,
-    "epssPercentile" : 0.38671,
+    "epssPercentile" : 0.38662,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-133363"
@@ -6573,7 +6563,7 @@
     "severity" : "UNKNOWN",
     "inKev" : false,
     "epssScore" : 0.00299,
-    "epssPercentile" : 0.14997,
+    "epssPercentile" : 0.14988,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-112231"
