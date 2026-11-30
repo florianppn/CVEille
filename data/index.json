@@ -1,36 +1,36 @@
 {
-  "lastSync" : "2026-11-29T14:49:00.240554661Z",
-  "newToday" : 12,
+  "lastSync" : "2026-11-30T17:54:49.744120329Z",
+  "newToday" : 43,
   "stats" : {
-    "totalTracked" : 515,
+    "totalTracked" : 548,
     "criticalCount" : 30,
-    "highCount" : 136,
-    "mediumCount" : 254,
-    "lowCount" : 9,
+    "highCount" : 137,
+    "mediumCount" : 259,
+    "lowCount" : 17,
     "kevCount" : 0,
-    "alertCount" : 134,
+    "alertCount" : 136,
     "avgEpss" : 0.005,
     "severityDistribution" : {
       "CRITICAL" : 30,
-      "HIGH" : 136,
-      "MEDIUM" : 254,
-      "LOW" : 9
+      "HIGH" : 137,
+      "MEDIUM" : 259,
+      "LOW" : 17
     },
     "topTechnologies" : {
-      "javascript" : 287,
-      "java" : 63,
-      "node.js" : 35,
-      "postgresql" : 34,
-      "docker" : 28,
+      "javascript" : 288,
+      "java" : 73,
+      "docker" : 44,
+      "node.js" : 36,
+      "postgresql" : 36,
       "kubernetes" : 25,
+      "keycloak" : 24,
       "nginx" : 23,
-      "keycloak" : 22,
       "tomcat" : 14,
-      "spring" : 4,
+      "spring" : 5,
       "npm" : 4,
       "typescript" : 2
     },
-    "lastSyncTimestamp" : "2026-11-29T14:49:00.353933897Z"
+    "lastSyncTimestamp" : "2026-11-30T17:54:49.812711922Z"
   },
   "cves" : [ {
     "id" : "CVE-2026-114824",
@@ -759,6 +759,17 @@
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138119"
   }, {
+    "id" : "CVE-2026-107691",
+    "description" : "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') in Black Duck Coverity Connect allows an authenticated user to execute arbitrary SQL, and on a default installation to achieve remote code execution, via the user and group listing sort parameter (the SOAP sortField element on the configuration web service, and the REST sortColumn parameter on /api/v2/users and /api/v2/groups), which is evaluated as a JPQL expression.\n\n\n\nOn a default installation the embedded PostgreSQL database role is a superuser, so the injection can read and write files on the host and run code as the service account.\n\n\n\nIn the default configuration the affected operations require an administrative role (Manage users and groups); enabling the legacy SOAP web services (the unsupported.ws.oldversions.enable setting) exposes the same injection to any authenticated user.",
+    "publishedDate" : "2026-11-30T17:17:40.387",
+    "lastModifiedDate" : "2026-11-30T17:17:40.387",
+    "cvssScore" : 8.8,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "matchedKeywords" : [ "postgresql" ],
+    "isAlert" : true,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-107691"
+  }, {
     "id" : "CVE-2026-120697",
     "description" : "Wiki.js is an open source wiki app built on Node.js. Prior to 2.5.315, an authenticated user with write:pages can store JavaScript expressions in the v-slot:tabs or v-slot:content attributes of page HTML because server/modules/rendering/html-security/renderer.js adds those executable Vue directives to DOMPurify's allowlist. The sanitized output is inserted as rendered page HTML and later compiled by the Vue 2 runtime compiler, so the expressions execute in the Wiki.js origin when another user views the page even when the author lacks write:scripts and administrative permissions. The script runs with the viewer's browser session and can read same-origin data, modify displayed content, present phishing content, or perform actions available to that viewer, including privileged GraphQL operations when a privileged user opens the page. This issue is fixed in version 2.5.315.",
     "publishedDate" : "2026-11-16T22:18:14.567",
@@ -1427,6 +1438,19 @@
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137496"
   }, {
+    "id" : "CVE-2026-93583",
+    "description" : "A stored Cross-Site Scripting (XSS) vulnerability has been identified in EV Observe before 2026.2. An authenticated user with low privileges can inject malicious JavaScript code into a user profile field. The injected code is stored persistently in the application's database and executed when an administrator accesses the affected application configuration page. \n\nSuccessful exploitation allows an attacker to execute arbitrary JavaScript in the security context of the administrator's browser session. This may enable the attacker to access sensitive information, manipulate application data, and perform unauthorized administrative actions using the privileges of the affected administrator. As a result, the vulnerability may lead to privilege escalation, compromise of application integrity, and unauthorized changes to security-relevant configurations.\n\nExploitation requires an authenticated user account with permission to modify the affected profile field. The malicious payload is triggered when an administrator visits the affected configuration page.\n\nSuccessful exploitation may result in:\n\n  *  Execution of unauthorized administrative actions\n\n  *  Unauthorized modification of application settings and security-relevant configurations.\n\n  *  Access to sensitive information available within the administrator's session.\n\n  *  Manipulation of application data using the administrator's privileges.\n\n  *  Potential compromise of the affected application.",
+    "publishedDate" : "2026-11-30T09:17:24.050",
+    "lastModifiedDate" : "2026-11-30T09:17:24.050",
+    "cvssScore" : 7.6,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "epssScore" : 0.00314,
+    "epssPercentile" : 0.16745,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : true,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-93583"
+  }, {
     "id" : "CVE-2026-124724",
     "description" : "@fastify/busboy is a streaming parser for multipart form data used by Fastify. In versions 1.0.0 through 3.2.5, when a request reaches the configured limit on the number of multipart parts, each further part is skipped without attaching an error listener to the skipped part stream. If the request body ends in the middle of such a skipped part, the vendored Dicer parser emits an error on that stream, and because nothing is listening Node.js raises an unhandled error event and the process exits. A single crafted unauthenticated request is therefore enough to crash the server. The bug is latent in the parser on its own and was first demonstrated through @fastify/multipart versions 10.1.2 through 10.1.4, which keep feeding the request body to the parser after a limit error, and it affects any consumer that sets a finite parts limit and parses request bodies that can be terminated early. The issue is fixed in @fastify/busboy 3.2.6, and users should upgrade to 3.2.6 or later. There is no complete application level workaround because the crash happens inside the parser before application code runs, though consumers that set a finite parts limit should also attach an error listener to the parser stream.",
     "publishedDate" : "2026-11-16T14:17:06.113",
@@ -1960,7 +1984,7 @@
     "severity" : "HIGH",
     "inKev" : false,
     "epssScore" : 0.00359,
-    "epssPercentile" : 0.21956,
+    "epssPercentile" : 0.21951,
     "matchedKeywords" : [ "java" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138083"
@@ -1973,7 +1997,7 @@
     "severity" : "HIGH",
     "inKev" : false,
     "epssScore" : 0.00447,
-    "epssPercentile" : 0.30744,
+    "epssPercentile" : 0.30739,
     "matchedKeywords" : [ "java" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138103"
@@ -2066,19 +2090,6 @@
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-125001"
-  }, {
-    "id" : "CVE-2026-110987",
-    "description" : "The RegistrationMagic  WordPress plugin before 6.1.0.4 does not properly escape a user-supplied value before printing it inside an inline script block on several of its admin screens, allowing unauthenticated attackers to inject arbitrary JavaScript that executes in the session of an administrator who is tricked into opening a crafted link.",
-    "publishedDate" : "2026-11-15T07:16:53.717",
-    "lastModifiedDate" : "2026-11-16T12:17:42.227",
-    "cvssScore" : 7.1,
-    "severity" : "HIGH",
-    "inKev" : false,
-    "epssScore" : 0.00173,
-    "epssPercentile" : 0.06798,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-110987"
   }, {
     "id" : "CVE-2026-130622",
     "description" : "Incorrect authorization in the credential loading logic in AWS Private CA Connector for Kubernetes (aws-privateca-issuer) before 1.12.0 might allow an authenticated remote user with permission to create namespace-scoped issuers to obtain certificates, including subordinate CA certificates, signed by another namespace's AWS Private CA with that namespace's stored AWS credentials, via a namespace-scoped issuer that references a credentials Secret in that namespace.\n\n\n\nTo remediate this issue, users should first copy any credentials Secret they intend a namespace-scoped issuer to use into that issuer's namespace and update the issuer's secretRef.namespace to match. Then, upgrade aws-privateca-issuer to version 1.12.0 or the AWS Private CA Connector for Kubernetes EKS add-on to version v1.12.0-eksbuild.1.",
@@ -2488,6 +2499,30 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137588"
   }, {
+    "id" : "CVE-2026-138336",
+    "description" : "A vulnerability has been found in xxyopen/201206030 novel up to 3.5.0. Affected by this vulnerability is the function uploadImage of the file src/main/java/io/github/xxyopen/novel/service/impl/ResourceServiceImpl.java of the component Image Upload. Such manipulation leads to missing authentication. The attack may be performed from remote. The exploit has been disclosed to the public and may be used. The name of the patch is 119319c2101b6d157e39c0a13602a51356316145. It is advisable to implement a patch to correct this issue.",
+    "publishedDate" : "2026-11-30T00:18:00.397",
+    "lastModifiedDate" : "2026-11-30T00:18:00.553",
+    "cvssScore" : 6.5,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "epssScore" : 0.00623,
+    "epssPercentile" : 0.44258,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138336"
+  }, {
+    "id" : "CVE-2026-107690",
+    "description" : "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') in Black Duck Cloud Native Coverity (CNC) allows an authenticated user to read arbitrary data from the application database via the user and group listing sort parameter (the SOAP sortField element on the configuration web service, and the REST sortColumn parameter on /api/v2/users and /api/v2/groups), which is evaluated as a JPQL expression.\n\n\n\nCNC uses a managed PostgreSQL database in which the application role is not a superuser and cannot access the host filesystem, so the impact is limited to disclosure of database contents (including credential hashes); remote code execution is not reachable.\n\n\n\nThe read capability is complete (any database content is reachable), but data is returned through a rate-limited, chunked error-oracle (an integer-cast error that reflects roughly one value per request), so bulk extraction is slow and generates a high volume of database errors that make it readily detectable; targeted reads of a specific value are inexpensive.\n\n\n\nIn the default configuration the affected operations require an administrative role (Manage users and groups); enabling the legacy SOAP web services (the unsupported.ws.oldversions.enable setting) exposes the same injection to any authenticated user.",
+    "publishedDate" : "2026-11-30T17:17:37.943",
+    "lastModifiedDate" : "2026-11-30T17:17:37.943",
+    "cvssScore" : 6.5,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "matchedKeywords" : [ "postgresql" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-107690"
+  }, {
     "id" : "CVE-2026-91110",
     "description" : "Silverstripe Framework is a PHP framework which powers the Silverstripe CMS. Prior to 6.2.13, the HTML sanitiser does not normalize certain control bytes that browsers ignore when parsing URLs. A CMS author can place those bytes before a javascript: URL in stored content so the sanitiser misses the dangerous scheme, and JavaScript executes in the browser of another user who views the content. This issue is fixed in version 6.2.13.",
     "publishedDate" : "2026-11-16T17:17:36.647",
@@ -2647,12 +2682,12 @@
     "id" : "CVE-2026-138085",
     "description" : "A weakness has been identified in ThingsBoard up to 4.2.2.7/4.3.1.7/4.4.0. The affected element is the function downloadTestReport of the file application/src/main/java/org/thingsboard/server/controller/DashboardReportController.java of the component Report Service. Executing a manipulation of the argument userId can lead to authorization bypass. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks. Upgrading to version 4.2.2.8, 4.3.1.8 and 4.4.1 is sufficient to fix this issue. This patch is called 6d972420afead072ba094963592c02ca40b9445c. The affected component should be upgraded.",
     "publishedDate" : "2026-11-28T21:17:07.153",
-    "lastModifiedDate" : "2026-11-28T21:17:07.303",
+    "lastModifiedDate" : "2026-11-30T16:17:19.087",
     "cvssScore" : 6.3,
     "severity" : "MEDIUM",
     "inKev" : false,
     "epssScore" : 0.00285,
-    "epssPercentile" : 0.13742,
+    "epssPercentile" : 0.13719,
     "matchedKeywords" : [ "java" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138085"
@@ -2660,28 +2695,15 @@
     "id" : "CVE-2026-138110",
     "description" : "A weakness has been identified in VXControl PentAGI up to 2.2.0. Affected by this vulnerability is the function parseSandboxReport of the file backend/pkg/docker/sandbox.go of the component Docker API. This manipulation causes not failing securely. The attack is restricted to local execution. The exploit has been made available to the public and could be used for attacks. The project was informed of the problem early through an issue report but has not responded yet.",
     "publishedDate" : "2026-11-29T04:17:10.217",
-    "lastModifiedDate" : "2026-11-29T04:17:10.350",
+    "lastModifiedDate" : "2026-11-30T16:17:19.973",
     "cvssScore" : 6.3,
     "severity" : "MEDIUM",
     "inKev" : false,
     "epssScore" : 0.00144,
-    "epssPercentile" : 0.01873,
+    "epssPercentile" : 0.01874,
     "matchedKeywords" : [ "docker" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138110"
-  }, {
-    "id" : "CVE-2026-129484",
-    "description" : "Kroki before 0.36.0 contains a reflected cross-site scripting vulnerability that allows unauthenticated attackers to inject scripts via unvalidated svg-color-dark-scheme and svg-color-light-scheme options. Attackers can craft a GET /goat/svg URL whose option value closes the SVG style element, executing JavaScript in the Kroki origin when victims open it.",
-    "publishedDate" : "2026-11-15T16:16:56.327",
-    "lastModifiedDate" : "2026-11-16T20:28:06.217",
-    "cvssScore" : 6.1,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00211,
-    "epssPercentile" : 0.11369,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-129484"
   }, {
     "id" : "CVE-2026-130360",
     "description" : "AdminNeo before 5.9.1 contains a reflected cross-site scripting vulnerability in EditorNeo that allows remote attackers to execute JavaScript by injecting quote characters into the request URI. Attackers can lure authenticated users to crafted edit links whose path breaks out of the CSP-nonced whisper script in editor/core/Admin.php, enabling session theft and database credential disclosure.",
@@ -3093,6 +3115,30 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-133208"
   }, {
+    "id" : "CVE-2026-137691",
+    "description" : "A reflected cross-site scripting (XSS) vulnerability exists in the web interface of the GeoVision GV-FR2020 IP Camera due to improper neutralization of user-supplied input in the 404 error page. An attacker may exploit this vulnerability by crafting a malicious URL and enticing a victim to access it, potentially allowing execution of arbitrary JavaScript in the victim's browser context.",
+    "publishedDate" : "2026-11-30T07:16:45.230",
+    "lastModifiedDate" : "2026-11-30T07:16:45.230",
+    "cvssScore" : 6.1,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "epssScore" : 0.00314,
+    "epssPercentile" : 0.16775,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137691"
+  }, {
+    "id" : "CVE-2026-56470",
+    "description" : "HCL Telco Observability is affected by an Open Redirection vulnerability in its Keycloak authentication flow, which could allow a remote unauthenticated attacker to manipulate the redirect_uri parameter, enabling the redirection of users to arbitrary external domains for phishing or credential theft.",
+    "publishedDate" : "2026-11-30T13:17:48.907",
+    "lastModifiedDate" : "2026-11-30T13:17:48.907",
+    "cvssScore" : 6.1,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "matchedKeywords" : [ "keycloak" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-56470"
+  }, {
     "id" : "CVE-2026-130595",
     "description" : "SQLBot 1.10.0 through 1.10.3 fails to apply its PostgreSQL dangerous-function denylist because DS_SPECIFIC_DANGEROUS_FUNCTIONS uses 'postgresql' while lookups use the 'pg' type. Authenticated users can steer LLM-generated SQL past check_sql_read() using pg_read_file, pg_write_file, lo_import or lo_export to read or write files on the database host.",
     "publishedDate" : "2026-11-17T14:17:46.800",
@@ -3145,6 +3191,17 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-133940"
   }, {
+    "id" : "CVE-2026-139876",
+    "description" : "Axios 1.7.6 before 1.21.0 contains a prototype pollution gadget in the fetch adapter signal cleanup in lib/helpers/composeSignals.js that allows attackers to crash Node.js processes. Attackers who pollute Object.prototype.unsubscribe with a non-callable value trigger an uncaught TypeError during AbortSignal cleanup, terminating the process when no uncaughtException handler exists.",
+    "publishedDate" : "2026-11-30T17:18:52.047",
+    "lastModifiedDate" : "2026-11-30T17:18:52.047",
+    "cvssScore" : 5.9,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "matchedKeywords" : [ "node.js" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-139876"
+  }, {
     "id" : "CVE-2026-71306",
     "description" : "Mikochi is a minimalist file manager with streaming capabilities. Prior to 1.10.1, authenticated users of bare-metal instances configured with a non-default trailing-slash DATA_DIR can use the Move endpoint to supply traversal-containing source or destination paths. The affected path validation can resolve those paths outside the configured data directory, allowing files to be written beyond Mikochi's intended storage boundary. Docker deployments that confine the data directory to a mounted volume and configurations whose DATA_DIR lacks a trailing slash are not affected by the described attack. This issue is fixed in version 1.10.1.",
     "publishedDate" : "2026-11-16T21:17:30.623",
@@ -3157,19 +3214,6 @@
     "matchedKeywords" : [ "docker" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-71306"
-  }, {
-    "id" : "CVE-2025-71470",
-    "description" : "MicroQuickJS (mquickjs) before commit 99eed3f contains an out-of-bounds read vulnerability because JS_Call() raises exceptions during frame setup without updating ctx->sp and ctx->fp. Attackers can supply JavaScript that calls a non-function value, causing build_backtrace() to walk stale frame pointers and crash the engine for denial of service.",
-    "publishedDate" : "2026-11-15T16:16:56.167",
-    "lastModifiedDate" : "2026-11-16T20:17:26.370",
-    "cvssScore" : 5.5,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00121,
-    "epssPercentile" : 0.01972,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2025-71470"
   }, {
     "id" : "CVE-2026-73504",
     "description" : "cassandra-jdbc-wrapper provides a JDBC-compliant API over the Java driver for Apache Cassandra. Prior to 4.16.4 and 5.0.2, DriverUtil.toStringWithoutSensitiveValues() and DriverUtil.redactSensitiveValuesInJdbcUrl() redact the password property but not the equally sensitive token property used for DataStax Astra and other token-based authentication. When DEBUG logging is enabled, SessionHolder passes connection properties and JDBC URLs containing token through these helpers, causing the live token to be written in plaintext when connections are acquired or released. An attacker who can read those logs can use the token to access Cassandra data and operations authorized to that credential. This issue is fixed in versions 4.16.4 and 5.0.2.",
@@ -4732,6 +4776,8 @@
     "cvssScore" : 5.4,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00392,
+    "epssPercentile" : 0.24973,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138372"
@@ -5033,10 +5079,23 @@
     "severity" : "MEDIUM",
     "inKev" : false,
     "epssScore" : 0.00595,
-    "epssPercentile" : 0.42535,
+    "epssPercentile" : 0.42542,
     "matchedKeywords" : [ "java" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138104"
+  }, {
+    "id" : "CVE-2026-59349",
+    "description" : "SaajSoapMessageFactory , AxiomSoapMessageFactory , and DomPoxMessageFactory do not limit the size of the incoming message they parse.\n\n\n\nA remote client that sends an oversized message to a Spring Web Services endpoint can cause the application to consume an amount of memory proportional to the data it sends, which may result in an OutOfMemoryError for the request being processed.\n\n\n\n Limiting the size of incoming requests is commonly the responsibility of the infrastructure in front of the application, such as a reverse proxy or an API gateway.\n\n\n\nFor the JMS, Mail, and XMPP transports, the message is already fully received by the underlying client library before Spring Web Services processes it, and its size is subject to the limits of the broker or server.\n\n\n\nOn the client side, an oversized response requires the application to call a malicious or compromised server.\n\n\n\n This issue only affects deployments where all the following are true:\n\n\n\n \n\n\n\n The application receives messages over HTTP from untrusted clients. \n\n\n\n No request body size limit is enforced before the message reaches Spring Web Services. \n\n\n\n \n\n\n\n Fixed versions harden the message factories by applying a default maximum message size of 10MB, which can be configured via the maxMessageSize property of each factory.",
+    "publishedDate" : "2026-11-30T08:17:58.333",
+    "lastModifiedDate" : "2026-11-30T16:17:45.310",
+    "cvssScore" : 5.3,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "epssScore" : 0.00418,
+    "epssPercentile" : 0.27792,
+    "matchedKeywords" : [ "spring" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-59349"
   }, {
     "id" : "CVE-2026-100976",
     "description" : "NVIDIA OpenShell for Linux contains a vulnerability in Kubernetes network policy enforcement where a local attacker with low privileges could cause the proxy to attribute network traffic to a different process due to TCP source-port identity confusion, allowing the attacker to bypass process-based network policy restrictions. A successful exploit of this vulnerability might lead to information disclosure and data tampering.",
@@ -5314,10 +5373,12 @@
     "id" : "CVE-2026-138276",
     "description" : "A vulnerability was detected in ThingsBoard up to 4.4.0. This affects the function getAdminSettings of the file application/src/main/java/org/thingsboard/server/controller/AdminController.java of the component Admin Settings Handler. Performing a manipulation of the argument systemByDefault results in improper authorization. The attack can be initiated remotely. The exploit is now public and may be used. Upgrading to version 4.2.2.8, 4.3.1.8 and 4.4.1 mitigates this issue. It is recommended to upgrade the affected component.",
     "publishedDate" : "2026-11-29T14:17:02.460",
-    "lastModifiedDate" : "2026-11-29T14:17:02.607",
+    "lastModifiedDate" : "2026-11-30T15:17:23.473",
     "cvssScore" : 4.7,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.0035,
+    "epssPercentile" : 0.21104,
     "matchedKeywords" : [ "java" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138276"
@@ -5426,6 +5487,17 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137573"
   }, {
+    "id" : "CVE-2026-138418",
+    "description" : "A vulnerability was identified in youseries UReport up to 2.2.9. Impacted is the function service of the file ureport2-console/src/main/java/com/bstek/ureport/console/UReportServlet.java of the component ureport2-console. The manipulation of the argument _u leads to cross site scripting. The attack can be initiated remotely. The exploit is publicly available and might be used. The project was informed of the problem early through an issue report but has not responded yet.",
+    "publishedDate" : "2026-11-30T12:18:03.450",
+    "lastModifiedDate" : "2026-11-30T12:18:03.590",
+    "cvssScore" : 4.3,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138418"
+  }, {
     "id" : "CVE-2026-137431",
     "description" : "A flaw was found in the keycloak-services component of Keycloak, which is used to handle OpenID Connect authentication flows. The issue occurs because the security check that prevents attackers from pre-seeding security parameters in a redirect URL can be bypassed by adding an extra question mark character to the parameter name. This allows an attacker to trick a user's browser into using an attacker-controlled login code. As a result, a victim may be unknowingly logged into an attacker's account, leading to account confusion or the exposure of sensitive data entered by the victim.",
     "publishedDate" : "2026-11-26T12:17:13.170",
@@ -5504,6 +5576,17 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-133477"
   }, {
+    "id" : "CVE-2026-56482",
+    "description" : "HCL Telco Observability is affected by an Improper Restriction of Excessive Authentication Attempts vulnerability in its Keycloak login flow and UI, which could allow a remote unauthenticated attacker to perform brute-force credential guessing, enabling unauthorized access to the application.",
+    "publishedDate" : "2026-11-30T13:17:49.780",
+    "lastModifiedDate" : "2026-11-30T13:17:49.780",
+    "cvssScore" : 3.7,
+    "severity" : "LOW",
+    "inKev" : false,
+    "matchedKeywords" : [ "keycloak" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-56482"
+  }, {
     "id" : "CVE-2026-134881",
     "description" : "A security flaw has been discovered in HuLaSpark HuLa up to 3.0.9. This vulnerability affects the function showMsg of the file luohuo-cloud/luohuo-im/luohuo-im-biz/src/main/java/com/luohuo/flex/im/core/chat/service/strategy/msg/RecallMsgHandler.java of the component Recall Message Notification. The manipulation of the argument nickName results in cross site scripting. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way.",
     "publishedDate" : "2026-11-23T08:17:14.530",
@@ -5517,6 +5600,72 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-134881"
   }, {
+    "id" : "CVE-2026-138415",
+    "description" : "A vulnerability has been found in youseries UReport up to 2.2.9. This affects the function toHtml of the file ureport2-core/src/main/java/com/bstek/ureport/definition/searchform/InputComponent.java of the component Search-Form Input Component. Such manipulation of the argument label leads to cross site scripting. The attack may be performed from remote. The exploit has been disclosed to the public and may be used. The project was informed of the problem early through an issue report but has not responded yet.",
+    "publishedDate" : "2026-11-30T11:17:44.520",
+    "lastModifiedDate" : "2026-11-30T11:17:44.680",
+    "cvssScore" : 3.5,
+    "severity" : "LOW",
+    "inKev" : false,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138415"
+  }, {
+    "id" : "CVE-2026-138419",
+    "description" : "A security flaw has been discovered in youseries UReport up to 2.2.9. The affected element is the function buildTitle of the file HtmlPreviewServletAction.java of the component HTML Preview. The manipulation of the argument _u results in HTML injection. The attack can be launched remotely. The exploit has been released to the public and may be used for attacks. The project was informed of the problem early through an issue report but has not responded yet.",
+    "publishedDate" : "2026-11-30T12:18:03.643",
+    "lastModifiedDate" : "2026-11-30T12:18:03.793",
+    "cvssScore" : 3.5,
+    "severity" : "LOW",
+    "inKev" : false,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138419"
+  }, {
+    "id" : "CVE-2026-138420",
+    "description" : "A weakness has been identified in youseries UReport up to 2.2.9. The impacted element is the function buildExceptionMessage of the file ureport2-console/src/main/java/com/bstek/ureport/console/html/HtmlPreviewServletAction.java of the component HTML Preview Report Renderer. This manipulation causes HTML injection. The attack may be initiated remotely. The exploit has been made available to the public and could be used for attacks. The project was informed of the problem early through an issue report but has not responded yet.",
+    "publishedDate" : "2026-11-30T12:18:03.847",
+    "lastModifiedDate" : "2026-11-30T12:18:03.990",
+    "cvssScore" : 3.5,
+    "severity" : "LOW",
+    "inKev" : false,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138420"
+  }, {
+    "id" : "CVE-2026-138421",
+    "description" : "A security vulnerability has been detected in youseries UReport up to 2.2.9. This affects the function saveReportFile of the file ureport2-console/src/main/java/com/bstek/ureport/console/designer/DesignerServletAction.java. Such manipulation of the argument File leads to cross site scripting. The attack may be launched remotely. The exploit has been disclosed publicly and may be used. The project was informed of the problem early through an issue report but has not responded yet.",
+    "publishedDate" : "2026-11-30T12:18:04.040",
+    "lastModifiedDate" : "2026-11-30T13:17:47.947",
+    "cvssScore" : 3.5,
+    "severity" : "LOW",
+    "inKev" : false,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138421"
+  }, {
+    "id" : "CVE-2026-138423",
+    "description" : "A flaw has been found in youseries UReport up to 2.2.9. Affected is the function convertJson of the file ureport2-console/src/main/java/com/bstek/ureport/console/html/HtmlPreviewServletAction.java of the component Html Preview. Executing a manipulation can lead to HTML injection. The attack can be executed remotely. The exploit has been published and may be used. The project was informed of the problem early through an issue report but has not responded yet.",
+    "publishedDate" : "2026-11-30T13:17:48.293",
+    "lastModifiedDate" : "2026-11-30T13:17:48.440",
+    "cvssScore" : 3.5,
+    "severity" : "LOW",
+    "inKev" : false,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138423"
+  }, {
+    "id" : "CVE-2026-138668",
+    "description" : "A vulnerability has been found in youseries UReport up to 2.2.9. This affects the function buildTable of the file ureport2-core/src/main/java/com/bstek/ureport/export/html/HtmlProducer.java of the component ureport2-core. The manipulation leads to cross site scripting. The attack is possible to be carried out remotely. The exploit has been disclosed to the public and may be used. The project was informed of the problem early through an issue report but has not responded yet.",
+    "publishedDate" : "2026-11-30T17:18:51.053",
+    "lastModifiedDate" : "2026-11-30T17:18:51.203",
+    "cvssScore" : 3.5,
+    "severity" : "LOW",
+    "inKev" : false,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138668"
+  }, {
     "id" : "CVE-2026-135272",
     "description" : "In JetBrains Kotlinx-io before 0.9.3 information disclosure was possible via partial file writes on Node.js",
     "publishedDate" : "2026-11-23T17:17:51.723",
@@ -5527,6 +5676,17 @@
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-135272"
+  }, {
+    "id" : "CVE-2026-66991",
+    "description" : "Cookie Missing HttpOnly and SameSite Attributes vulnerability affects HCL ZIE for Web as the the application sets sensitive session cookies (e.g., JSESSIONID) without the HttpOnly and SameSite attributes, although the Secure flag is enabled. This exposes cookies to potential theft through XSS attacks and increases the risk of CSRF attacks, as cookies may be included in cross-site requests. Configure HttpOnly to prevent JavaScript access and SameSite (Strict or Lax, as appropriate) to restrict cross-site cookie transmission.",
+    "publishedDate" : "2026-11-30T12:18:04.640",
+    "lastModifiedDate" : "2026-11-30T12:18:04.640",
+    "cvssScore" : 3.1,
+    "severity" : "LOW",
+    "inKev" : false,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-66991"
   }, {
     "id" : "CVE-2026-130340",
     "description" : "AdminNeo before 5.9.1 contains a stored HTML injection vulnerability that allows database users to inject markup into another user's session via column type names rendered with innerHTML. Attackers can create a PostgreSQL type or table with markup in its name to render live elements in the help popup, enabling content spoofing and requests to attacker servers.",
@@ -6579,5 +6739,229 @@
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-112232"
+  }, {
+    "id" : "CVE-2026-107933",
+    "description" : "Incorrect Authorization vulnerability in Apache OpenMeetings.\n\n\n\nThis issue affects Apache OpenMeetings: from 4.0.0 before 9.2.0. Apache OpenMeetings Docker: from 5.1.0 before 9.2.0.\n\n\n\nUser with GROUP_ADMIN rights can edit any user in managed group including: remove ADMIN rights, remove user from any group (included unmanaged), change personal data.\n\n\n\nUsers are recommended to upgrade to version 9.2.0, which fixes the issue.",
+    "publishedDate" : "2026-11-30T08:17:54.960",
+    "lastModifiedDate" : "2026-11-30T15:19:11.550",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00274,
+    "epssPercentile" : 0.12517,
+    "matchedKeywords" : [ "docker" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-107933"
+  }, {
+    "id" : "CVE-2026-112162",
+    "description" : "Authentication bypass using an alternate path or channel vulnerability in Apache OpenMeetings.\n\n\n\nThis issue affects Apache OpenMeetings: from 4.0.0 before 9.2.0. Apache OpenMeetings Docker: from 5.1.0 before 9.2.0.\n\n\n\nPrecondition: this works only against a directory that accepts an unauthenticated bind (RFC 4513 5.1.2 - simple bind, non-empty DN, zero-length password). An unauthenticated remote attacker can log in as any existing LDAP-backed user by submitting that user's login with an EMPTY password.\n\n\n\nUsers are recommended to upgrade to version 9.2.0, which fixes the issue.",
+    "publishedDate" : "2026-11-30T08:17:55.597",
+    "lastModifiedDate" : "2026-11-30T15:19:11.550",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00474,
+    "epssPercentile" : 0.33256,
+    "matchedKeywords" : [ "docker" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-112162"
+  }, {
+    "id" : "CVE-2026-115625",
+    "description" : "Relative path traversal vulnerability in Apache OpenMeetings, Apache OpenMeetings.\n\n\n\nThis issue affects Apache OpenMeetings: from 4.0.0 before 9.2.0. Apache OpenMeetings Docker: from 5.1.0 before 9.2.0.\n\n\n\nPrerequisite: Attacker got SOAP level access and set pictureUri of any user to be relative path to desired resource.\n\n\n\nA logged-in user can read arbitrary files readable by the JVM once a traversal `pictureUri` is present, including configuration files, database files, keystores, and other secrets.\n\n\n\nUsers are recommended to upgrade to version 9.2.0, which fixes the issue.",
+    "publishedDate" : "2026-11-30T08:17:55.723",
+    "lastModifiedDate" : "2026-11-30T15:19:11.550",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.0031,
+    "epssPercentile" : 0.16296,
+    "matchedKeywords" : [ "docker" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-115625"
+  }, {
+    "id" : "CVE-2026-115626",
+    "description" : "Improper neutralization of input during web page generation ('cross-site scripting') vulnerability in Apache OpenMeetings, Apache OpenMeetings.\n\n\n\nThis issue affects Apache OpenMeetings: from 4.0.0 before 9.2.0\n\n\n\nPrerequisite: Attacker got SOAP level access and set pictureUri of any user to have javascript in it.\n\n\n\nAs a result injected javascript will be executed in browser of any loggen-in OM user\n\n\n\nUsers are recommended to upgrade to version 9.2.0, which fixes the issue.",
+    "publishedDate" : "2026-11-30T08:17:55.847",
+    "lastModifiedDate" : "2026-11-30T15:19:11.550",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00325,
+    "epssPercentile" : 0.18053,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-115626"
+  }, {
+    "id" : "CVE-2026-134747",
+    "description" : "Authorization bypass through User-Controlled key vulnerability in Apache OpenMeetings, Apache OpenMeetings Docker.\n\n\n\nThis issue affects Apache OpenMeetings: from 4.0.0 before 9.2.0; Apache OpenMeetings Docker: from 5.1.0 before 9.2.0.\n\n\n\nAny OM user can modify any Room in a system via crafted webservice call.\n\n\n\nUsers are recommended to upgrade to version 9.2.0, which fixes the issue.",
+    "publishedDate" : "2026-11-30T08:17:57.097",
+    "lastModifiedDate" : "2026-11-30T15:19:11.550",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00279,
+    "epssPercentile" : 0.12994,
+    "matchedKeywords" : [ "docker" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-134747"
+  }, {
+    "id" : "CVE-2026-135119",
+    "description" : "Improper Restriction of Communication Channel to Intended Endpoints vulnerability in Apache OpenMeetings, Apache OpenMeetings Docker.\n\n\n\nThis issue affects Apache OpenMeetings: from 6.0.0 before 9.2.0; Apache OpenMeetings Docker: from 6.0.0 before 9.2.0.\n\n\n\nKnowledge of a valid stream UID is sufficient to access the media stream. Because UIDs are unguessable, this affects anyone with prior room access — a current participant, a user who left the room, or one who was kicked.\n\n\n\nUsers are recommended to upgrade to version 9.2.0, which fixes the issue.",
+    "publishedDate" : "2026-11-30T08:17:57.367",
+    "lastModifiedDate" : "2026-11-30T15:19:11.550",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00274,
+    "epssPercentile" : 0.12517,
+    "matchedKeywords" : [ "docker" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-135119"
+  }, {
+    "id" : "CVE-2026-79096",
+    "description" : "Improper neutralization of alternate XSS syntax vulnerability in Apache OpenMeetings.\n\n\n\nThis issue affects Apache OpenMeetings: from 3.3.0 before 9.2.0. Apache OpenMeetings Docker: from 5.1.0 before 9.2.0.\n\n\n\nThe attacker can create an appointment with XSS in description and it will be imported to OM as-is via CalDAV import. XSS may bypass the same-origin policy and can steal sensitive browser data like cookies or session tokens, redirect users, or let attackers rewrite page content. Severity is low due this functionality seems to be (almost) unused (no feedback/issues since it was introduced).\n\n\n\nUsers are recommended to upgrade to version 9.2.0, which fixes the issue.",
+    "publishedDate" : "2026-11-30T08:17:58.480",
+    "lastModifiedDate" : "2026-11-30T15:19:11.550",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.0033,
+    "epssPercentile" : 0.18625,
+    "matchedKeywords" : [ "docker" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-79096"
+  }, {
+    "id" : "CVE-2026-80232",
+    "description" : "Authorization bypass through User-Controlled key vulnerability in Apache OpenMeetings.\n\n\n\nThis issue affects Apache OpenMeetings: from 3.3.0 before 9.2.0. Apache OpenMeetings Docker: from 5.1.0 before 9.2.0.\n\n\n\nA regular authenticated user can list private-room root file metadata for a room they are not authorized to enter by requesting the room file listing endpoint with parentId=-2. File contents can be retrieved by calling room file web service with manually changed uid field\n\n\n\nUsers are recommended to upgrade to version 9.2.0, which fixes the issue.",
+    "publishedDate" : "2026-11-30T08:17:58.613",
+    "lastModifiedDate" : "2026-11-30T15:19:11.550",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00392,
+    "epssPercentile" : 0.24988,
+    "matchedKeywords" : [ "docker" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-80232"
+  }, {
+    "id" : "CVE-2026-80257",
+    "description" : "Authentication bypass by capture-replay vulnerability in Apache OpenMeetings.\n\n\n\nThis issue affects Apache OpenMeetings: from 2.0.0 before 9.2.0. Apache OpenMeetings Docker: from 5.1.0 before 9.2.0.\n\n\n\nAttacker can use \"Generate URL\" UI dialog to capture valid request and resend it with modified parameters to get invitation URL and be authorized as any other OM user.\n\n\n\nUsers are recommended to upgrade to version 9.2.0, which fixes the issue.",
+    "publishedDate" : "2026-11-30T08:17:58.730",
+    "lastModifiedDate" : "2026-11-30T15:19:11.550",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00358,
+    "epssPercentile" : 0.21924,
+    "matchedKeywords" : [ "docker" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-80257"
+  }, {
+    "id" : "CVE-2026-80334",
+    "description" : "Incomplete filtering of special elements vulnerability in Apache OpenMeetings.\n\n\n\nThis issue affects Apache OpenMeetings: from 4.0.0 before 9.2.0. Apache OpenMeetings Docker: from 5.1.0 before 9.2.0.\n\n\n\nAny authenticated user can export and delete any other user's entire private-chat history\n\n\n\nUsers are recommended to upgrade to version 9.2.0, which fixes the issue.",
+    "publishedDate" : "2026-11-30T08:18:00.067",
+    "lastModifiedDate" : "2026-11-30T15:19:11.550",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00298,
+    "epssPercentile" : 0.14805,
+    "matchedKeywords" : [ "docker" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-80334"
+  }, {
+    "id" : "CVE-2026-81037",
+    "description" : "Incorrect Authorization vulnerability in Apache OpenMeetings.\n\n\n\nThis issue affects Apache OpenMeetings: from 4.0.0 before 9.2.0. Apache OpenMeetings Docker: from 5.1.0 before 9.2.0.\n\n\n\nAny user is moderator in their private room. As moderator they can grant/deny rights (and kick/mute) participants in any other room.\n\n\n\nUsers are recommended to upgrade to version 9.2.0, which fixes the issue.",
+    "publishedDate" : "2026-11-30T08:18:00.180",
+    "lastModifiedDate" : "2026-11-30T15:19:11.550",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00274,
+    "epssPercentile" : 0.12518,
+    "matchedKeywords" : [ "docker" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-81037"
+  }, {
+    "id" : "CVE-2026-86459",
+    "description" : "Improper neutralization of CRLF sequences ('CRLF injection') vulnerability in Apache OpenMeetings.\n\n\n\nThis issue affects Apache OpenMeetings: from 4.0.0 before 9.2.0. Apache OpenMeetings Docker: from 5.1.0 before 9.2.0.\n\n\n\nIf server has active Asterisk integration. An attacker can inject custom command via extension number with CRLF delimited payload\n\n\n\nUsers are recommended to upgrade to version 9.2.0, which fixes the issue.",
+    "publishedDate" : "2026-11-30T08:18:00.500",
+    "lastModifiedDate" : "2026-11-30T15:19:11.550",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.0035,
+    "epssPercentile" : 0.2107,
+    "matchedKeywords" : [ "docker" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-86459"
+  }, {
+    "id" : "CVE-2026-86549",
+    "description" : "Cross-Site request forgery (CSRF) vulnerability in Apache OpenMeetings.\n\n\n\nThis issue affects Apache OpenMeetings: from 4.0.0 before 9.2.0. Apache OpenMeetings Docker: from 5.1.0 before 9.2.0.\n\n\n\nWhen OAuth2 login is enabled,  `state` value for the authorization request is not used. An attacker can force a victim browser to complete login into an attacker-controlled OAuth-linked account. This is login CSRF and can support phishing, data confusion, or actions performed under the wrong account context.\n\n\n\nUsers are recommended to upgrade to version 9.2.0, which fixes the issue.",
+    "publishedDate" : "2026-11-30T08:18:00.617",
+    "lastModifiedDate" : "2026-11-30T15:19:11.550",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00198,
+    "epssPercentile" : 0.05499,
+    "matchedKeywords" : [ "docker" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-86549"
+  }, {
+    "id" : "CVE-2026-88468",
+    "description" : "Authorization bypass through User-Controlled key vulnerability in Apache OpenMeetings.\n\n\n\nThis issue affects Apache OpenMeetings: from 4.0.0 before 9.2.0. Apache OpenMeetings Docker: from 5.1.0 before 9.2.0.\n\n\n\nAny authenticated user can read private appointment details for arbitrary appointments by id, bypassing the calendar visibility model.\n\n\n\nUsers are recommended to upgrade to version 9.2.0, which fixes the issue.",
+    "publishedDate" : "2026-11-30T08:18:00.847",
+    "lastModifiedDate" : "2026-11-30T15:19:11.550",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00299,
+    "epssPercentile" : 0.15,
+    "matchedKeywords" : [ "docker" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-88468"
+  }, {
+    "id" : "CVE-2026-89194",
+    "description" : "Improper Authentication vulnerability in Apache OpenMeetings.\n\n\n\nThis issue affects Apache OpenMeetings: from 4.0.0 before 9.2.0. Apache OpenMeetings Docker: from 5.1.0 before 9.2.0.\n\n\n\nAn attacker can get authenticated WebSession by following password-protected invitation link without entering password. As a result room files and/or recordings can be accessed by \"guessing\"  their ID.\n\n\n\nUsers are recommended to upgrade to version 9.2.0, which fixes the issue.",
+    "publishedDate" : "2026-11-30T08:18:00.960",
+    "lastModifiedDate" : "2026-11-30T15:19:11.550",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.0034,
+    "epssPercentile" : 0.19844,
+    "matchedKeywords" : [ "docker" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-89194"
+  }, {
+    "id" : "CVE-2026-92089",
+    "description" : "External control of Assumed-Immutable web parameter vulnerability in Apache OpenMeetings.\n\n\n\nThis issue affects Apache OpenMeetings: from 5.0.1 before 9.2.0. Apache OpenMeetings Docker: from 5.1.0 before 9.2.0.\n\n\n\nAuthenticated attacker with PRESENTER right in any room can upload file to the \n\n\n\n\n\n  *  private room files of any user\n  *  room private files of any room\n  *  group specific files of any group\n\n\n\n\n\n\n\n\nUsers are recommended to upgrade to version 9.2.0, which fixes the issue.",
+    "publishedDate" : "2026-11-30T08:18:01.550",
+    "lastModifiedDate" : "2026-11-30T15:19:11.550",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00289,
+    "epssPercentile" : 0.1404,
+    "matchedKeywords" : [ "docker" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-92089"
+  }, {
+    "id" : "CVE-2026-92840",
+    "description" : "Authorization bypass through User-Controlled key vulnerability in Apache OpenMeetings.\n\n\n\nThis issue affects Apache OpenMeetings: from 4.0.0 before 9.2.0. Apache OpenMeetings Docker: from 5.1.0 before 9.2.0.\n\n\n\nA room participant with WHITEBOARD or PRESENTER rights can plant a whiteboard object that references another user's file id. The download endpoint fetches the file by unscoped id and only checks that the attacker's own whiteboard contains a matching reference, allowing the attacker to download private files.\n\n\n\nUsers are recommended to upgrade to version 9.2.0, which fixes the issue.",
+    "publishedDate" : "2026-11-30T08:18:01.677",
+    "lastModifiedDate" : "2026-11-30T15:19:11.550",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00291,
+    "epssPercentile" : 0.14155,
+    "matchedKeywords" : [ "docker" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-92840"
+  }, {
+    "id" : "CVE-2026-133640",
+    "description" : "Asymmetric resource consumption (amplification) vulnerability in Apache Struts. The fix released for CVE-2026-104712 in Struts 6.12.0 and 7.4.0 does not cover all affected values. When a request parameter is bound to an arbitrary-precision decimal (java.math.BigDecimal) property that is then rendered as text through the property tag or a form field, the framework can still produce a response many orders of magnitude larger than the request, allowing an unauthenticated remote attacker to exhaust server CPU and outbound network capacity with sustained low-volume traffic. Applications that do not bind request parameters to BigDecimal properties, or never render such a property as text through the property tag or a form field, are not affected. Properties of other numeric types are not affected.\n\nThis issue affects Apache Struts: from 2.5.12 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue.",
+    "publishedDate" : "2026-11-30T12:18:02.380",
+    "lastModifiedDate" : "2026-11-30T15:16:29.900",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-133640"
+  }, {
+    "id" : "CVE-2026-133641",
+    "description" : "Asymmetric resource consumption (amplification) vulnerability in Apache Struts. When a request parameter is bound to an arbitrary-precision decimal (java.math.BigDecimal) property that is then rendered through the number tag, or passed as an argument into a localized message, including the error message of a validator that rejects the value, the framework can build a string many orders of magnitude larger than the request that produced it. The string is built on the server whether or not it is sent to the client, allowing an unauthenticated remote attacker to exhaust server CPU and memory. Applications that do not bind request parameters to BigDecimal properties, or that neither render them with the number tag nor pass them into localized messages, are not affected. Properties of other numeric types are not affected.\n\nThis issue affects Apache Struts: from 2.5.12 through 2.5.33, from 6.0.0 through 6.12.0, from 7.0.0 through 7.4.0.\n\nUsers are recommended to upgrade to version 6.13.0 or 7.5.0, which fixes the issue.",
+    "publishedDate" : "2026-11-30T12:18:02.497",
+    "lastModifiedDate" : "2026-11-30T16:17:14.677",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-133641"
   } ]
 }
