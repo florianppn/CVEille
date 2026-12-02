@@ -9,11 +9,10 @@ Veille quotidienne automatisée sur les vulnérabilités CVE ciblant les technol
 <!-- CVEILLE_SUMMARY_START -->
 ### Top 8 des menaces les plus dangereuses et prioritaires
 
-> **Dernière synchronisation** : `2026-11-30T17:54:49.812711922Z`
+> **Dernière synchronisation** : `2026-12-02T00:48:58.659118210Z`
 
 | CVE ID | Sévérité | CVSS | EPSS | KEV | Stack | Description |
 |---|---|---|---|---|---|---|
-| [CVE-2026-114824](https://nvd.nist.gov/vuln/detail/CVE-2026-114824) | `CRITICAL` | 10.0 | 0.4% | Non | `java` | Vulnerability in the Oracle Platform Security for Java product of Oracle Fu... |
 | [CVE-2026-71499](https://nvd.nist.gov/vuln/detail/CVE-2026-71499) | `CRITICAL` | 10.0 | 0.4% | Non | `javascript` | cf-manager is an all-in-one dashboard for managing multiple Cloudflare acco... |
 | [CVE-2026-129987](https://nvd.nist.gov/vuln/detail/CVE-2026-129987) | `CRITICAL` | 9.9 | 1.1% | Non | `postgresql` | Dokploy is a free, self-hostable Platform as a Service (PaaS). Prior to 0.3... |
 | [CVE-2026-129316](https://nvd.nist.gov/vuln/detail/CVE-2026-129316) | `CRITICAL` | 9.9 | 0.7% | Non | `docker` | Dokploy is a free, self-hostable Platform as a Service (PaaS). From 0.29.13... |
@@ -21,6 +20,7 @@ Veille quotidienne automatisée sur les vulnérabilités CVE ciblant les technol
 | [CVE-2026-129991](https://nvd.nist.gov/vuln/detail/CVE-2026-129991) | `CRITICAL` | 9.9 | 0.9% | Non | `postgresql` | Dokploy is a free, self-hostable Platform as a Service (PaaS). Prior to 0.3... |
 | [CVE-2026-110811](https://nvd.nist.gov/vuln/detail/CVE-2026-110811) | `CRITICAL` | 9.8 | 0.5% | Non | `javascript` | The Trust Payments Gateway for WooCommerce (JavaScript Library) plugin for ... |
 | [CVE-2026-130756](https://nvd.nist.gov/vuln/detail/CVE-2026-130756) | `CRITICAL` | 9.8 | 0.3% | Non | `node.js` | pnpm exe before 10.34.8 embeds an outdated Node.js runtime that still trust... |
+| [CVE-2026-128138](https://nvd.nist.gov/vuln/detail/CVE-2026-128138) | `CRITICAL` | 9.8 | 0.9% | Non | `java` | NLTK (Natural Language Toolkit) is a suite of open source Python modules, d... |
 
 *Données détaillées historisées chaque jour dans [`data/`](data/) • Alimenté par NVD 2.0, CISA KEV & EPSS*
 <!-- CVEILLE_SUMMARY_END -->
