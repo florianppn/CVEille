@@ -9,18 +9,18 @@ Veille quotidienne automatisée sur les vulnérabilités CVE ciblant les technol
 <!-- CVEILLE_SUMMARY_START -->
 ### Top 8 des menaces les plus dangereuses et prioritaires
 
-> **Dernière synchronisation** : `2026-12-02T00:48:58.659118210Z`
+> **Dernière synchronisation** : `2026-12-03T05:59:01.037431950Z`
 
 | CVE ID | Sévérité | CVSS | EPSS | KEV | Stack | Description |
 |---|---|---|---|---|---|---|
-| [CVE-2026-71499](https://nvd.nist.gov/vuln/detail/CVE-2026-71499) | `CRITICAL` | 10.0 | 0.4% | Non | `javascript` | cf-manager is an all-in-one dashboard for managing multiple Cloudflare acco... |
-| [CVE-2026-129987](https://nvd.nist.gov/vuln/detail/CVE-2026-129987) | `CRITICAL` | 9.9 | 1.1% | Non | `postgresql` | Dokploy is a free, self-hostable Platform as a Service (PaaS). Prior to 0.3... |
-| [CVE-2026-129316](https://nvd.nist.gov/vuln/detail/CVE-2026-129316) | `CRITICAL` | 9.9 | 0.7% | Non | `docker` | Dokploy is a free, self-hostable Platform as a Service (PaaS). From 0.29.13... |
-| [CVE-2026-129989](https://nvd.nist.gov/vuln/detail/CVE-2026-129989) | `CRITICAL` | 9.9 | 0.9% | Non | `docker` | Dokploy is a free, self-hostable Platform as a Service (PaaS). Prior to 0.3... |
-| [CVE-2026-129991](https://nvd.nist.gov/vuln/detail/CVE-2026-129991) | `CRITICAL` | 9.9 | 0.9% | Non | `postgresql` | Dokploy is a free, self-hostable Platform as a Service (PaaS). Prior to 0.3... |
-| [CVE-2026-110811](https://nvd.nist.gov/vuln/detail/CVE-2026-110811) | `CRITICAL` | 9.8 | 0.5% | Non | `javascript` | The Trust Payments Gateway for WooCommerce (JavaScript Library) plugin for ... |
-| [CVE-2026-130756](https://nvd.nist.gov/vuln/detail/CVE-2026-130756) | `CRITICAL` | 9.8 | 0.3% | Non | `node.js` | pnpm exe before 10.34.8 embeds an outdated Node.js runtime that still trust... |
 | [CVE-2026-128138](https://nvd.nist.gov/vuln/detail/CVE-2026-128138) | `CRITICAL` | 9.8 | 0.9% | Non | `java` | NLTK (Natural Language Toolkit) is a suite of open source Python modules, d... |
+| [CVE-2026-133325](https://nvd.nist.gov/vuln/detail/CVE-2026-133325) | `CRITICAL` | 9.8 | 0.2% | Non | `tomcat` | Key exchange without entity authentication vulnerability in Apache Tomcat a... |
+| [CVE-2026-134292](https://nvd.nist.gov/vuln/detail/CVE-2026-134292) | `CRITICAL` | 9.8 | 0.7% | Non | `javascript` | SurrealDB 1.0.0 before 4.0.0 contains a capability check bypass in its embe... |
+| [CVE-2026-112788](https://nvd.nist.gov/vuln/detail/CVE-2026-112788) | `CRITICAL` | 9.8 | 0.4% | Non | `kubernetes, docker` | Missing Authentication for Critical Function in Apache Texera (incubating).... |
+| [CVE-2026-137090](https://nvd.nist.gov/vuln/detail/CVE-2026-137090) | `CRITICAL` | 9.8 | 2.3% | Non | `node.js` | build-git-clone before 1.0.4 contains an OS command injection vulnerability... |
+| [CVE-2026-115867](https://nvd.nist.gov/vuln/detail/CVE-2026-115867) | `CRITICAL` | 9.8 | 0.9% | Non | `nginx` | The Database for Contact Form 7, WPforms, Elementor forms plugin for WordPr... |
+| [CVE-2026-58982](https://nvd.nist.gov/vuln/detail/CVE-2026-58982) | `CRITICAL` | 9.8 | 0.7% | Non | `java` | In isEapOnlySafeMethod of EapSessionConfig.java, there is a possible permis... |
+| [CVE-2026-58983](https://nvd.nist.gov/vuln/detail/CVE-2026-58983) | `CRITICAL` | 9.8 | 0.7% | Non | `java` | In isEapOnlySafeMethod of EapSessionConfig.java, there is a possible permis... |
 
 *Données détaillées historisées chaque jour dans [`data/`](data/) • Alimenté par NVD 2.0, CISA KEV & EPSS*
 <!-- CVEILLE_SUMMARY_END -->
