@@ -9,18 +9,18 @@ Veille quotidienne automatisée sur les vulnérabilités CVE ciblant les technol
 <!-- CVEILLE_SUMMARY_START -->
 ### Top 8 des menaces les plus dangereuses et prioritaires
 
-> **Dernière synchronisation** : `2026-12-03T05:59:01.037431950Z`
+> **Dernière synchronisation** : `2026-12-04T06:39:29.831351029Z`
 
 | CVE ID | Sévérité | CVSS | EPSS | KEV | Stack | Description |
 |---|---|---|---|---|---|---|
-| [CVE-2026-128138](https://nvd.nist.gov/vuln/detail/CVE-2026-128138) | `CRITICAL` | 9.8 | 0.9% | Non | `java` | NLTK (Natural Language Toolkit) is a suite of open source Python modules, d... |
-| [CVE-2026-133325](https://nvd.nist.gov/vuln/detail/CVE-2026-133325) | `CRITICAL` | 9.8 | 0.2% | Non | `tomcat` | Key exchange without entity authentication vulnerability in Apache Tomcat a... |
 | [CVE-2026-134292](https://nvd.nist.gov/vuln/detail/CVE-2026-134292) | `CRITICAL` | 9.8 | 0.7% | Non | `javascript` | SurrealDB 1.0.0 before 4.0.0 contains a capability check bypass in its embe... |
 | [CVE-2026-112788](https://nvd.nist.gov/vuln/detail/CVE-2026-112788) | `CRITICAL` | 9.8 | 0.4% | Non | `kubernetes, docker` | Missing Authentication for Critical Function in Apache Texera (incubating).... |
 | [CVE-2026-137090](https://nvd.nist.gov/vuln/detail/CVE-2026-137090) | `CRITICAL` | 9.8 | 2.3% | Non | `node.js` | build-git-clone before 1.0.4 contains an OS command injection vulnerability... |
 | [CVE-2026-115867](https://nvd.nist.gov/vuln/detail/CVE-2026-115867) | `CRITICAL` | 9.8 | 0.9% | Non | `nginx` | The Database for Contact Form 7, WPforms, Elementor forms plugin for WordPr... |
 | [CVE-2026-58982](https://nvd.nist.gov/vuln/detail/CVE-2026-58982) | `CRITICAL` | 9.8 | 0.7% | Non | `java` | In isEapOnlySafeMethod of EapSessionConfig.java, there is a possible permis... |
 | [CVE-2026-58983](https://nvd.nist.gov/vuln/detail/CVE-2026-58983) | `CRITICAL` | 9.8 | 0.7% | Non | `java` | In isEapOnlySafeMethod of EapSessionConfig.java, there is a possible permis... |
+| [CVE-2026-142005](https://nvd.nist.gov/vuln/detail/CVE-2026-142005) | `CRITICAL` | 9.8 | 1.2% | Non | `java` | Wren:AM up to and including 15.3.0 deserializes the jato.clientSession requ... |
+| [CVE-2026-18168](https://nvd.nist.gov/vuln/detail/CVE-2026-18168) | `CRITICAL` | 9.8 | N/A | Non | `javascript` | IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.... |
 
 *Données détaillées historisées chaque jour dans [`data/`](data/) • Alimenté par NVD 2.0, CISA KEV & EPSS*
 <!-- CVEILLE_SUMMARY_END -->
