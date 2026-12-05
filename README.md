@@ -9,7 +9,7 @@ Veille quotidienne automatisée sur les vulnérabilités CVE ciblant les technol
 <!-- CVEILLE_SUMMARY_START -->
 ### Top 8 des menaces les plus dangereuses et prioritaires
 
-> **Dernière synchronisation** : `2026-12-04T06:39:29.831351029Z`
+> **Dernière synchronisation** : `2026-12-05T14:57:56.997079635Z`
 
 | CVE ID | Sévérité | CVSS | EPSS | KEV | Stack | Description |
 |---|---|---|---|---|---|---|
@@ -20,7 +20,7 @@ Veille quotidienne automatisée sur les vulnérabilités CVE ciblant les technol
 | [CVE-2026-58982](https://nvd.nist.gov/vuln/detail/CVE-2026-58982) | `CRITICAL` | 9.8 | 0.7% | Non | `java` | In isEapOnlySafeMethod of EapSessionConfig.java, there is a possible permis... |
 | [CVE-2026-58983](https://nvd.nist.gov/vuln/detail/CVE-2026-58983) | `CRITICAL` | 9.8 | 0.7% | Non | `java` | In isEapOnlySafeMethod of EapSessionConfig.java, there is a possible permis... |
 | [CVE-2026-142005](https://nvd.nist.gov/vuln/detail/CVE-2026-142005) | `CRITICAL` | 9.8 | 1.2% | Non | `java` | Wren:AM up to and including 15.3.0 deserializes the jato.clientSession requ... |
-| [CVE-2026-18168](https://nvd.nist.gov/vuln/detail/CVE-2026-18168) | `CRITICAL` | 9.8 | N/A | Non | `javascript` | IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.... |
+| [CVE-2026-18168](https://nvd.nist.gov/vuln/detail/CVE-2026-18168) | `CRITICAL` | 9.8 | 1.2% | Non | `javascript` | IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.... |
 
 *Données détaillées historisées chaque jour dans [`data/`](data/) • Alimenté par NVD 2.0, CISA KEV & EPSS*
 <!-- CVEILLE_SUMMARY_END -->
