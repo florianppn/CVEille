@@ -9,18 +9,18 @@ Veille quotidienne automatisée sur les vulnérabilités CVE ciblant les technol
 <!-- CVEILLE_SUMMARY_START -->
 ### Top 8 des menaces les plus dangereuses et prioritaires
 
-> **Dernière synchronisation** : `2026-12-07T17:58:34.796621860Z`
+> **Dernière synchronisation** : `2026-12-08T17:30:02.786196122Z`
 
 | CVE ID | Sévérité | CVSS | EPSS | KEV | Stack | Description |
 |---|---|---|---|---|---|---|
+| [CVE-2026-85282](https://nvd.nist.gov/vuln/detail/CVE-2026-85282) | `CRITICAL` | 10.0 | N/A | Non | `javascript, node.js` | Enclave is a secure JavaScript sandbox designed for safe AI agent code exec... |
+| [CVE-2026-85283](https://nvd.nist.gov/vuln/detail/CVE-2026-85283) | `CRITICAL` | 10.0 | N/A | Non | `javascript, node.js` | Enclave is a secure JavaScript sandbox designed for safe AI agent code exec... |
+| [CVE-2026-133354](https://nvd.nist.gov/vuln/detail/CVE-2026-133354) | `CRITICAL` | 9.9 | N/A | Non | `kubernetes` | A privilege escalation flaw was found in OpenShift Operator Lifecycle Manag... |
 | [CVE-2026-112788](https://nvd.nist.gov/vuln/detail/CVE-2026-112788) | `CRITICAL` | 9.8 | 0.4% | Non | `kubernetes, docker` | Missing Authentication for Critical Function in Apache Texera (incubating).... |
 | [CVE-2026-137090](https://nvd.nist.gov/vuln/detail/CVE-2026-137090) | `CRITICAL` | 9.8 | 2.3% | Non | `node.js` | build-git-clone before 1.0.4 contains an OS command injection vulnerability... |
 | [CVE-2026-115867](https://nvd.nist.gov/vuln/detail/CVE-2026-115867) | `CRITICAL` | 9.8 | 0.9% | Non | `nginx` | The Database for Contact Form 7, WPforms, Elementor forms plugin for WordPr... |
 | [CVE-2026-58982](https://nvd.nist.gov/vuln/detail/CVE-2026-58982) | `CRITICAL` | 9.8 | 0.7% | Non | `java` | In isEapOnlySafeMethod of EapSessionConfig.java, there is a possible permis... |
 | [CVE-2026-58983](https://nvd.nist.gov/vuln/detail/CVE-2026-58983) | `CRITICAL` | 9.8 | 0.7% | Non | `java` | In isEapOnlySafeMethod of EapSessionConfig.java, there is a possible permis... |
-| [CVE-2026-142005](https://nvd.nist.gov/vuln/detail/CVE-2026-142005) | `CRITICAL` | 9.8 | 1.2% | Non | `java` | Wren:AM up to and including 15.3.0 deserializes the jato.clientSession requ... |
-| [CVE-2026-18168](https://nvd.nist.gov/vuln/detail/CVE-2026-18168) | `CRITICAL` | 9.8 | 1.2% | Non | `javascript` | IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.... |
-| [CVE-2026-145055](https://nvd.nist.gov/vuln/detail/CVE-2026-145055) | `CRITICAL` | 9.8 | N/A | Non | `npm` | PraisonAI pip praisonai before 4.8.0, praisonaiagents and npm praisonai bef... |
 
 *Données détaillées historisées chaque jour dans [`data/`](data/) • Alimenté par NVD 2.0, CISA KEV & EPSS*
 <!-- CVEILLE_SUMMARY_END -->
