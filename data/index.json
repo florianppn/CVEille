@@ -1,39 +1,39 @@
 {
-  "lastSync" : "2026-12-11T22:43:13.358785870Z",
-  "newToday" : 89,
+  "lastSync" : "2026-12-12T21:20:50.496832038Z",
+  "newToday" : 50,
   "stats" : {
-    "totalTracked" : 685,
-    "criticalCount" : 41,
-    "highCount" : 176,
-    "mediumCount" : 294,
-    "lowCount" : 35,
+    "totalTracked" : 694,
+    "criticalCount" : 39,
+    "highCount" : 179,
+    "mediumCount" : 303,
+    "lowCount" : 37,
     "kevCount" : 0,
-    "alertCount" : 179,
+    "alertCount" : 178,
     "avgEpss" : 0.006,
     "severityDistribution" : {
-      "CRITICAL" : 41,
-      "HIGH" : 176,
-      "MEDIUM" : 294,
-      "LOW" : 35
+      "CRITICAL" : 39,
+      "HIGH" : 179,
+      "MEDIUM" : 303,
+      "LOW" : 37
     },
     "topTechnologies" : {
-      "javascript" : 234,
-      "java" : 132,
-      "node.js" : 111,
+      "javascript" : 230,
+      "java" : 135,
+      "node.js" : 121,
       "spring" : 60,
-      "docker" : 53,
+      "docker" : 55,
       "kubernetes" : 30,
       "postgresql" : 26,
-      "nginx" : 25,
+      "nginx" : 24,
       "keycloak" : 18,
-      "npm" : 14,
+      "npm" : 18,
       "jackson" : 6,
       "tomcat" : 3,
       "typescript" : 2,
       "hibernate" : 1,
       "log4j" : 1
     },
-    "lastSyncTimestamp" : "2026-12-11T22:43:13.474471417Z"
+    "lastSyncTimestamp" : "2026-12-12T21:20:50.619311936Z"
   },
   "cves" : [ {
     "id" : "CVE-2026-85282",
@@ -121,6 +121,8 @@
     "cvssScore" : 9.9,
     "severity" : "CRITICAL",
     "inKev" : false,
+    "epssScore" : 0.00955,
+    "epssPercentile" : 0.63062,
     "matchedKeywords" : [ "postgresql" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-136494"
@@ -132,22 +134,11 @@
     "cvssScore" : 9.9,
     "severity" : "CRITICAL",
     "inKev" : false,
+    "epssScore" : 0.00874,
+    "epssPercentile" : 0.60612,
     "matchedKeywords" : [ "postgresql" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-136498"
-  }, {
-    "id" : "CVE-2026-115867",
-    "description" : "The Database for Contact Form 7, WPforms, Elementor forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 1.5.5 via the copy_files function. This is due to missing file extension validation in the copy_files function, which accepts attacker-controlled stream wrapper URIs as the file source and derives the destination filename without restricting executable extensions. This makes it possible for unauthenticated attackers to upload files that may be executable, which makes remote code execution possible. The plugin places an .htaccess file in its uploads directory to block PHP execution, but this mitigation is ineffective on Nginx, LiteSpeed in certain configurations, and Apache servers with AllowOverride None, and the file is not restored if deleted.",
-    "publishedDate" : "2026-11-27T02:16:43.770",
-    "lastModifiedDate" : "2026-11-27T02:16:43.890",
-    "cvssScore" : 9.8,
-    "severity" : "CRITICAL",
-    "inKev" : false,
-    "epssScore" : 0.00921,
-    "epssPercentile" : 0.58597,
-    "matchedKeywords" : [ "nginx" ],
-    "isAlert" : true,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-115867"
   }, {
     "id" : "CVE-2026-58982",
     "description" : "In isEapOnlySafeMethod of EapSessionConfig.java, there is a possible permission bypass due to a logic error in the code. This could lead to remote escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
@@ -324,10 +315,21 @@
     "severity" : "CRITICAL",
     "inKev" : false,
     "epssScore" : 0.01013,
-    "epssPercentile" : 0.6481,
+    "epssPercentile" : 0.64819,
     "matchedKeywords" : [ "java" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-129747"
+  }, {
+    "id" : "CVE-2026-150649",
+    "description" : "Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials. Remote unauthenticated attackers can log in to read and modify every tenant's agents, messages and secrets, and run OS commands via COPY FROM PROGRAM.",
+    "publishedDate" : "2026-12-12T17:19:23.550",
+    "lastModifiedDate" : "2026-12-12T17:19:23.550",
+    "cvssScore" : 9.8,
+    "severity" : "CRITICAL",
+    "inKev" : false,
+    "matchedKeywords" : [ "postgresql" ],
+    "isAlert" : true,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150649"
   }, {
     "id" : "CVE-2026-120166",
     "description" : "The SAP Cloud SDK for JavaScript OpenAPI Generator contains a code injection vulnerability when processing specially crafted OpenAPI specifications. The operation.pathPattern value is interpolated directly into a generated JavaScript string without escaping, allowing arbitrary JavaScript injection. This vulnerability can lead to OS command execution, access to environment variables and credentials, and modification of accessible files.",
@@ -355,6 +357,19 @@
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-149431"
   }, {
+    "id" : "CVE-2026-150514",
+    "description" : "Wollomatic socket-proxy 1.8.0 before 1.13.0 contains an incorrect authorization vulnerability that allows permitted clients to bypass the -allowbindmountfrom restriction because checkBindMountRestrictions inspects only versioned Docker API paths. Attackers can send unversioned POST /containers/create requests, bind-backed named volumes, VolumesFrom, or unparseable JSON bodies to mount host directories and read or modify host files.",
+    "publishedDate" : "2026-12-12T01:17:12.117",
+    "lastModifiedDate" : "2026-12-12T01:17:12.117",
+    "cvssScore" : 9.6,
+    "severity" : "CRITICAL",
+    "inKev" : false,
+    "epssScore" : 0.00398,
+    "epssPercentile" : 0.36088,
+    "matchedKeywords" : [ "docker" ],
+    "isAlert" : true,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150514"
+  }, {
     "id" : "CVE-2026-59367",
     "description" : "The embedded LDAP server provided by the spring-ldap-test artifact listens on every network interface of the host and accepts a fixed, publicly known administrative credential.\n\n EmbeddedLdapServer is intended as a test fixture for the machine that runs it. However, its listener is not restricted to the loopback interface, and its administrative bind credential is built into the library rather than supplied by the application. Anyone who can reach the listening port can therefore authenticate as the directory administrator.\n\n Preconditions :\n\n \n The application or test suite starts an EmbeddedLdapServer (directly or through Spring LDAP's test support) \n The host running it is reachable over the network by an untrusted party, for example a shared CI agent, a shared development network, or a container with a published port \n \n An attacker who can reach the port can read, add, modify, and delete entries in the embedded directory, and can disrupt tests that depend on its contents.",
     "publishedDate" : "2026-12-02T08:17:41.130",
@@ -367,45 +382,6 @@
     "matchedKeywords" : [ "spring" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-59367"
-  }, {
-    "id" : "CVE-2026-133938",
-    "description" : "The backend language switch action (quick_change_language) of the JTL-Shop administration backend is executed without a CSRF token check, and the supplied language value is neither validated against the installed backend languages nor encoded on output. The value is stored in the session and in the account data of the administrator and rendered without output encoding in JavaScript strings and HTML attributes of backend pages. An unauthenticated remote attacker can thereby cause script code to be executed in the browser of a logged-in administrator who opens a crafted web page; the code can perform actions with the privileges of that administrator.",
-    "publishedDate" : "2026-11-27T09:17:01.530",
-    "lastModifiedDate" : "2026-11-27T09:17:01.663",
-    "cvssScore" : 9.3,
-    "severity" : "CRITICAL",
-    "inKev" : false,
-    "epssScore" : 0.00257,
-    "epssPercentile" : 0.10626,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : true,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-133938"
-  }, {
-    "id" : "CVE-2026-133939",
-    "description" : "The OPC (OnPage Composer) start menu, which JTL-Shop shows to logged-in backend users on storefront pages, writes the current page identifier (which contains the search term on search pages) and further values into single-quoted JavaScript strings without escaping. A single quote in the search term terminates the string. An unauthenticated remote attacker can thereby cause script code to be executed in the browser of a backend user who opens a crafted link while logged in to the backend in the same browser; the code runs with the privileges of that user and can use the backend session token contained in the same script to send requests to the backend. Visitors and customers do not receive the start menu and are not affected.",
-    "publishedDate" : "2026-11-27T09:17:01.753",
-    "lastModifiedDate" : "2026-11-27T09:17:01.920",
-    "cvssScore" : 9.3,
-    "severity" : "CRITICAL",
-    "inKev" : false,
-    "epssScore" : 0.00506,
-    "epssPercentile" : 0.36356,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : true,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-133939"
-  }, {
-    "id" : "CVE-2026-133941",
-    "description" : "The country manager page of the JTL-Shop administration backend (/admin/countries) writes the request parameter activeSortOrder without output encoding into a single-quoted JavaScript string and into HTML attributes. The overview page requires no CSRF token. An unauthenticated remote attacker can thereby cause script code to be executed in the browser of a logged-in backend user who opens a crafted link in the same browser (the session cookie carries no SameSite attribute by default); the code runs with the privileges of that user and can use the backend token of the same page to send requests to the backend. Visitors and customers are not affected.",
-    "publishedDate" : "2026-11-27T09:17:02.120",
-    "lastModifiedDate" : "2026-11-27T09:17:02.243",
-    "cvssScore" : 9.3,
-    "severity" : "CRITICAL",
-    "inKev" : false,
-    "epssScore" : 0.00506,
-    "epssPercentile" : 0.36356,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : true,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-133941"
   }, {
     "id" : "CVE-2026-18543",
     "description" : "GoAnywhere MFT contains a stored cross-site scripting (XSS) vulnerability in the Recent Web User Logins dashboard gadget. An unauthenticated attacker can supply crafted input that is stored and later rendered to an administrator without proper neutralization, resulting in arbitrary JavaScript execution in the administrator's browser session.",
@@ -870,6 +846,8 @@
     "cvssScore" : 8.8,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00836,
+    "epssPercentile" : 0.59421,
     "matchedKeywords" : [ "postgresql" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-84983"
@@ -1530,12 +1508,12 @@
     "id" : "CVE-2026-123885",
     "description" : "Starting Spring Boot applications in Spring Tools with live information mode enabled makes the running application vulnerable to JMX-based remote code execution. It affects the live information feature in all environments (Eclipse, VS Code, Theia, Cursor) except the recently introduced extension for Claude Code.\n\nAffected versions:\n- Spring Tools for Eclipse: 5.4.1 and earlier\n- Spring Tools for VSCode / Cursor / Theia: 2.4.1 and earlier",
     "publishedDate" : "2026-12-11T03:20:20.773",
-    "lastModifiedDate" : "2026-12-11T21:17:16.960",
+    "lastModifiedDate" : "2026-12-12T06:18:54.137",
     "cvssScore" : 7.8,
     "severity" : "HIGH",
     "inKev" : false,
     "epssScore" : 0.0042,
-    "epssPercentile" : 0.38234,
+    "epssPercentile" : 0.38211,
     "matchedKeywords" : [ "spring" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-123885"
@@ -2257,8 +2235,8 @@
     "cvssScore" : 7.5,
     "severity" : "HIGH",
     "inKev" : false,
-    "epssScore" : 0.00899,
-    "epssPercentile" : 0.61313,
+    "epssScore" : 0.01037,
+    "epssPercentile" : 0.65487,
     "matchedKeywords" : [ "nginx" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-149986"
@@ -2270,6 +2248,8 @@
     "cvssScore" : 7.5,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00754,
+    "epssPercentile" : 0.56835,
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-133326"
@@ -2281,6 +2261,8 @@
     "cvssScore" : 7.5,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.0068,
+    "epssPercentile" : 0.54136,
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-135218"
@@ -2292,6 +2274,8 @@
     "cvssScore" : 7.5,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.01221,
+    "epssPercentile" : 0.7015,
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150002"
@@ -2303,9 +2287,24 @@
     "cvssScore" : 7.5,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.01048,
+    "epssPercentile" : 0.6578,
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150447"
+  }, {
+    "id" : "CVE-2026-150603",
+    "description" : "Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.2.0 through 0.41.0, nvm downloads each node.js or io.js archive to a fixed path derived from its name, verifies its checksum there, and then uses it. curl opens its output file only when the response body begins, so the download of an earlier, still running `nvm install` of the same version can open that path after a later install has removed it, and write into it after the later install's checksum has passed, while the archive is extracted. The substituted archive is installed and run, and stays in the cache that `nvm install --offline` uses without a checksum. Exploitation requires an attacker who controls the archive downloads but not `SHASUMS256.txt`, such as a mirror (`NVM_NODEJS_ORG_MIRROR`) that serves archives from a different CDN, redirect target, or caching proxy than its checksums, and two overlapping installs of the same version, which the install lock in 0.40.7 and later prevents unless it was removed by `nvm cache clear`, taken over as stale, or deleted by hand. Version 0.42.0 downloads each archive into a new private temporary directory.",
+    "publishedDate" : "2026-12-12T10:19:06.777",
+    "lastModifiedDate" : "2026-12-12T10:19:06.930",
+    "cvssScore" : 7.5,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "epssScore" : 0.00286,
+    "epssPercentile" : 0.22499,
+    "matchedKeywords" : [ "node.js" ],
+    "isAlert" : true,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150603"
   }, {
     "id" : "CVE-2026-59030",
     "description" : "In multiple functions of HostEmulationManager.java, there is a possible permission bypass due to a race condition. This could lead to local escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
@@ -2789,6 +2788,32 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-124046"
   }, {
+    "id" : "CVE-2026-150602",
+    "description" : "Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.14.0 through 0.41.0, nvm runs npm in the current directory, where npm applies the `.npmrc` of the project that directory belongs to. A repository or archive that contains an `.npmrc` can therefore configure npm when the user runs nvm commands inside it, without running any of its code: `nvm debug`, and `nvm use` with npm 8.11 through 10.5, let it choose the directory npm writes its debug log to; with npm 11 that log quotes attacker-chosen text, which runs as a command in the next interactive bash on systems whose `~/.bashrc` sources every file in `~/.bashrc.d`, and `nvm debug` can be made to print lines of another file the user can read; and with npm 7.0 through 8.2, which apply a project `.npmrc` even to global commands, `nvm install-latest-npm`, `nvm install --latest-npm`, `nvm reinstall-packages`, and the installation of `$NVM_DIR/default-packages` install packages from a registry the project chooses, running their install scripts. `install.sh` also ran the system npm in the current directory. Version 0.42.0 runs npm from `/`.",
+    "publishedDate" : "2026-12-12T10:19:06.563",
+    "lastModifiedDate" : "2026-12-12T10:19:06.720",
+    "cvssScore" : 7.0,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "epssScore" : 0.00165,
+    "epssPercentile" : 0.0579,
+    "matchedKeywords" : [ "npm", "node.js" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150602"
+  }, {
+    "id" : "CVE-2026-150608",
+    "description" : "Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.2.0 through 0.41.0, `install.sh` installs nvm with git into a new directory by running `git clone` with the source URL. git first looks for a clone source as a path relative to the current directory, so when the installer runs in a directory containing a repository or bundle at the path the URL also names, such as `https:/github.com/nvm-sh/nvm.git` inside an untrusted checkout or extracted archive, that content is installed as nvm and runs in every shell that loads nvm. Version 0.42.0 initializes the repository and adds the source URL as its remote, which git always treats as a URL.",
+    "publishedDate" : "2026-12-12T10:19:07.790",
+    "lastModifiedDate" : "2026-12-12T10:19:07.937",
+    "cvssScore" : 7.0,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "epssScore" : 0.00149,
+    "epssPercentile" : 0.0417,
+    "matchedKeywords" : [ "node.js" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150608"
+  }, {
     "id" : "CVE-2026-59382",
     "description" : "The symbolic link guard in AbstractZipTransformer.onInit() protects an explicitly configured workDirectory , but not the default one.\nThe default work directory, ${java.io.tmpdir}/ziptransformer , is canonicalized when the transformer is constructed, so any symbolic link at that location is already resolved to its target by the time the guard runs, and the check passes.\n\n Because the default path is fixed and well known, an unprivileged local user who can create ${java.io.tmpdir}/ziptransformer as a symbolic link before the application starts can redirect the transformer's temporary file writes to a directory of their choosing, with files written as the application's user.\nNo configuration is required on the application side; using the default work directory is enough.",
     "publishedDate" : "2026-12-02T08:17:42.613",
@@ -3030,6 +3055,8 @@
     "cvssScore" : 6.8,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00481,
+    "epssPercentile" : 0.43177,
     "matchedKeywords" : [ "postgresql" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-136493"
@@ -3482,7 +3509,7 @@
     "severity" : "MEDIUM",
     "inKev" : false,
     "epssScore" : 0.00493,
-    "epssPercentile" : 0.44036,
+    "epssPercentile" : 0.44016,
     "matchedKeywords" : [ "kubernetes" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150026"
@@ -3494,35 +3521,11 @@
     "cvssScore" : 6.5,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00607,
+    "epssPercentile" : 0.50744,
     "matchedKeywords" : [ "postgresql" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-136492"
-  }, {
-    "id" : "CVE-2026-131578",
-    "description" : "The Simple Calendar – Google Calendar, Events, & ICS Feeds plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the '_ics_feed_file (DESCRIPTION property inside the uploaded .ics)' parameter in all versions up to, and including, 4.3.3 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with author-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation requires the victim to click the attacker-controlled link rendered in the event description, as the javascript: href payload does not fire on page load alone.",
-    "publishedDate" : "2026-11-27T03:17:02.253",
-    "lastModifiedDate" : "2026-11-27T03:17:02.377",
-    "cvssScore" : 6.4,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00354,
-    "epssPercentile" : 0.2144,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-131578"
-  }, {
-    "id" : "CVE-2026-135618",
-    "description" : "The Extensions for Leaflet Map plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'extraclasses (also icon, iconcolor, number)' parameter in all versions up to, and including, 6.2.1 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The existing sanitization is ineffective for this context: wp_kses_post preserves bare double quotes (no HTML tags are required in the payload), and wp_json_encode correctly escapes the value for the JavaScript string-literal layer but the reconstituted double quote remains live when Leaflet.ExtraMarkers builds its inner HTML, allowing a single-quoted shortcode attribute value to close the HTML attribute and inject attacker-controlled event handlers.",
-    "publishedDate" : "2026-11-27T03:17:02.577",
-    "lastModifiedDate" : "2026-11-27T17:17:41.810",
-    "cvssScore" : 6.4,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00443,
-    "epssPercentile" : 0.30389,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-135618"
   }, {
     "id" : "CVE-2026-133420",
     "description" : "The WP Job Portal – AI-Powered Recruitment System for Company or Job Board website plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'category' parameter in all versions up to, and including, 2.9.1 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The JavaScript injection vectors (category and company attributes) bypass the plugin's wp_kses() filter entirely because the inline script is emitted through wp_add_inline_script() in a separate pipeline that wp_kses() never processes, while the moduleheight attribute escapes the style attribute and survives wp_kses() because WPJOBPORTAL_ALLOWED_TAGS explicitly permits onmouseover, onclick, and onmouseout on div elements.",
@@ -3672,8 +3675,8 @@
     "cvssScore" : 6.4,
     "severity" : "MEDIUM",
     "inKev" : false,
-    "epssScore" : 0.00507,
-    "epssPercentile" : 0.45013,
+    "epssScore" : 0.00536,
+    "epssPercentile" : 0.46867,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-149545"
@@ -3685,9 +3688,24 @@
     "cvssScore" : 6.4,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00642,
+    "epssPercentile" : 0.52492,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-149761"
+  }, {
+    "id" : "CVE-2026-123275",
+    "description" : "The Temporary Login Without Password plugin for WordPress is vulnerable to Stored Cross-Site Scripting in all versions up to, and including, 1.9.11 A user holding an active temporary login as a non-administrator role can set their own e-mail address via the WordPress core REST endpoint POST /wp-json/wp/v2/users/me. sanitize_email() preserves single quotes, so the value is stored verbatim with no administrator involvement. On the Users -> Temporary Logins admin screen, generate_mailto_link() interpolates the raw e-mail into the 'Email login link' href='mailto:{email}?...' as a single-quoted attribute with no output escaping, so the single quotes break out of the attribute and inject autofocus/onfocus. When an administrator opens that screen the attacker's JavaScript executes in the administrator's session, enabling full site takeover (e.g. creating a new administrator account).",
+    "publishedDate" : "2026-12-12T10:19:01.847",
+    "lastModifiedDate" : "2026-12-12T10:19:02.017",
+    "cvssScore" : 6.4,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "epssScore" : 0.00405,
+    "epssPercentile" : 0.36858,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-123275"
   }, {
     "id" : "CVE-2026-138085",
     "description" : "A weakness has been identified in ThingsBoard up to 4.2.2.7/4.3.1.7/4.4.0. The affected element is the function downloadTestReport of the file application/src/main/java/org/thingsboard/server/controller/DashboardReportController.java of the component Report Service. Executing a manipulation of the argument userId can lead to authorization bypass. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks. Upgrading to version 4.2.2.8, 4.3.1.8 and 4.4.1 is sufficient to fix this issue. This patch is called 6d972420afead072ba094963592c02ca40b9445c. The affected component should be upgraded.",
@@ -3918,6 +3936,28 @@
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-144277"
+  }, {
+    "id" : "CVE-2026-150425",
+    "description" : "A security vulnerability has been detected in Dromara Jpom up to 2.11.13. This vulnerability affects the function newFileFolder of the file modules/server/src/main/java/org/dromara/jpom/func/assets/controller/BaseSshFileController.java of the component SSH File Management Module. The manipulation of the argument Name leads to os command injection. The attack can be initiated remotely. The exploit has been disclosed publicly and may be used. Upgrading to version 2.11.14 is able to resolve this issue. The identifier of the patch is 706673fd6baceedaf3b7f6e15e2680c6221f3e23. Upgrading the affected component is advised.",
+    "publishedDate" : "2026-12-12T17:19:20.960",
+    "lastModifiedDate" : "2026-12-12T17:19:21.173",
+    "cvssScore" : 6.3,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150425"
+  }, {
+    "id" : "CVE-2026-150426",
+    "description" : "A vulnerability was detected in Dromara Jpom up to 2.11.14. This issue affects the function download/readFileData/updateFileData/delete/rename of the file BaseSshFileController.java of the component SSH File Management Module. The manipulation of the argument name/newname results in path traversal. The attack can be launched remotely. The exploit is now public and may be used. Upgrading to version 2.11.15 is capable of addressing this issue. The patch is identified as d540603511f659fcee65e0f6c8d1096c30c92cee. It is advisable to upgrade the affected component.",
+    "publishedDate" : "2026-12-12T17:19:21.217",
+    "lastModifiedDate" : "2026-12-12T17:19:21.430",
+    "cvssScore" : 6.3,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150426"
   }, {
     "id" : "CVE-2026-28637",
     "description" : "In multiple functions of Element.java, there is a possible denial of service due to improper input validation. This could lead to local denial of service with no additional execution privileges needed. User interaction is not needed for exploitation.",
@@ -4386,6 +4426,8 @@
     "cvssScore" : 6.1,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00494,
+    "epssPercentile" : 0.44115,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150202"
@@ -4403,18 +4445,31 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-144461"
   }, {
-    "id" : "CVE-2026-133940",
-    "description" : "The access rules of JTL-Shop (export/.htaccess and export/backup/.htaccess) release files with the extensions gz and zip for the export directory without withdrawing this release in the subdirectory export/backup, in which the shop stores database dumps and file backups. As a result, backup files in this directory can be downloaded without authentication by anyone who knows or guesses the file name. Up to version 5.5.5 the names of database backups consist only of a timestamp; from version 5.6.0 they contain a random component, which does not replace access control. The backups contain the complete shop database (customer data, orders, password hashes) and, for file backups, files of the shop. The access rules are only evaluated by Apache. On installations where another web server, for example nginx, delivers static files such as gz and zip directly (including nginx in front of Apache), the files remain accessible even with the corrected rules, unless the directory is blocked at server level.",
-    "publishedDate" : "2026-11-27T09:17:01.970",
-    "lastModifiedDate" : "2026-11-27T09:17:02.077",
-    "cvssScore" : 5.9,
+    "id" : "CVE-2026-104197",
+    "description" : "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.3, the entitlement applications REST endpoint at /json/{realm}/applications uses caller-supplied Java class names for policy-set extension points before checking that the classes implement the expected extension interfaces. A valid session with application-modify privileges, held by the top-level administrator or a delegated administrator with RealmAdmin, PolicyAdmin or ApplicationModifyAccess, can cause the static initializer and public no-argument constructor of any available classpath class to run with OpenAM process privileges. Execution occurs while processing the request body and before request validation, including for requests that are ultimately rejected. The immediate demonstrated consequence is server denial of service; escalation to code execution depends on the classpath and has not been demonstrated. Unauthenticated users and ordinary end users cannot reach the affected code. This issue is fixed in version 16.1.3.",
+    "publishedDate" : "2026-12-11T23:17:48.737",
+    "lastModifiedDate" : "2026-12-11T23:17:48.897",
+    "cvssScore" : 6.0,
     "severity" : "MEDIUM",
     "inKev" : false,
-    "epssScore" : 0.00429,
-    "epssPercentile" : 0.28861,
-    "matchedKeywords" : [ "nginx" ],
+    "epssScore" : 0.00769,
+    "epssPercentile" : 0.57342,
+    "matchedKeywords" : [ "java" ],
     "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-133940"
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-104197"
+  }, {
+    "id" : "CVE-2026-150605",
+    "description" : "Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.40.0 through 0.41.0, `nvm use --save` and `nvm install --save` (or `-w`) check that `.nvmrc` in the current directory is not a symbolic link and then write it with `tee`, which follows symlinks. Another local user who can write the victim's current directory, such as a group-writable shared project directory, can replace `.nvmrc` with a symlink between the two steps, so that nvm replaces the contents of any file the victim can write, such as `~/.ssh/authorized_keys` or a shell startup file, with a version string. The attacker chooses the file but not what is written. Sticky world-writable directories such as `/tmp` are protected on Linux by `fs.protected_symlinks`. Version 0.42.0 writes `.nvmrc` in a private temporary directory and renames it into place, which replaces a symlink instead of following it.",
+    "publishedDate" : "2026-12-12T10:19:07.197",
+    "lastModifiedDate" : "2026-12-12T10:19:07.350",
+    "cvssScore" : 6.0,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "epssScore" : 0.00105,
+    "epssPercentile" : 0.01107,
+    "matchedKeywords" : [ "node.js" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150605"
   }, {
     "id" : "CVE-2026-139876",
     "description" : "Axios 1.7.6 before 1.21.0 contains a prototype pollution gadget in the fetch adapter signal cleanup in lib/helpers/composeSignals.js that allows attackers to crash Node.js processes. Attackers who pollute Object.prototype.unsubscribe with a non-callable value trigger an uncaught TypeError during AbortSignal cleanup, terminating the process when no uncaughtException handler exists.",
@@ -4664,6 +4719,8 @@
     "cvssScore" : 5.9,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00563,
+    "epssPercentile" : 0.48427,
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-147697"
@@ -4675,6 +4732,8 @@
     "cvssScore" : 5.9,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00796,
+    "epssPercentile" : 0.58177,
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150301"
@@ -4686,9 +4745,22 @@
     "cvssScore" : 5.9,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00705,
+    "epssPercentile" : 0.5506,
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150442"
+  }, {
+    "id" : "CVE-2026-150654",
+    "description" : "WWBN AVideo through 29.14.0 contains a missing authorization vulnerability in its shipped NGINX configuration that allows unauthenticated attackers to access password-protected live streams by requesting /live HLS resources directly. Attackers who know a stream path can download the .m3u8 playlist, AES-128 key files, and segments, bypassing Live password protection and HLS encryption.",
+    "publishedDate" : "2026-12-12T17:19:24.487",
+    "lastModifiedDate" : "2026-12-12T17:19:24.640",
+    "cvssScore" : 5.9,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "matchedKeywords" : [ "nginx" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150654"
   }, {
     "id" : "CVE-2026-135263",
     "description" : "The AJAX Auth  WordPress plugin before 4.6 does not validate the post-login redirect target supplied with a login request before navigating the browser to it, allowing attackers to redirect users who log in through a crafted link to arbitrary sites, or to execute arbitrary JavaScript in their freshly authenticated session, including that of administrators.",
@@ -4723,6 +4795,8 @@
     "cvssScore" : 5.7,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00537,
+    "epssPercentile" : 0.46892,
     "matchedKeywords" : [ "postgresql" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-136496"
@@ -4752,6 +4826,19 @@
     "matchedKeywords" : [ "npm" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137934"
+  }, {
+    "id" : "CVE-2026-150606",
+    "description" : "Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.40.8 through 0.41.0, the fix for CVE-2026-94185 (GHSA-8grh-q73j-ffrc) rejects alias names and versions containing a `..` component, but recognizes only `/` as a separator. On Git Bash (MSYS2) and Cygwin, the runtime also treats `\\` as a path separator, so a repository's `.nvmrc` containing `..\\..\\.npmrc` makes `nvm use`, `nvm which`, and `nvm run` print the first non-comment line of a file outside the alias directory, such as an npm token in `~/.npmrc`, to the terminal or a CI log. Linux, macOS, and WSL are not affected. Version 0.42.0 also rejects `..` components separated by `\\`.",
+    "publishedDate" : "2026-12-12T10:19:07.400",
+    "lastModifiedDate" : "2026-12-12T10:19:07.553",
+    "cvssScore" : 5.5,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "epssScore" : 0.00188,
+    "epssPercentile" : 0.08664,
+    "matchedKeywords" : [ "npm", "node.js" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150606"
   }, {
     "id" : "CVE-2026-138372",
     "description" : "Embed Lottie Player before 1.4.0 contains a stored cross-site scripting vulnerability that allows Contributor-level attackers to inject scripts via the lpb/lottie-player block link attribute. Attackers can set the link to a javascript: URL that build/view.js renders as an anchor href, executing script when victims click the player.",
@@ -5194,6 +5281,8 @@
     "cvssScore" : 5.4,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00494,
+    "epssPercentile" : 0.44105,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150130"
@@ -5205,22 +5294,35 @@
     "cvssScore" : 5.4,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00422,
+    "epssPercentile" : 0.38447,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150445"
   }, {
-    "id" : "CVE-2026-138032",
-    "description" : "WhoDB from 0.88.0 before 0.132.0 contains an access control bypass in the MCP whodb_query tool, letting callers run file-writing statements without approval because the sqlguard keyword classifier omits INTO, OUTFILE and DUMPFILE. MCP clients or prompt-injected models can execute PostgreSQL lo_export or MySQL SELECT INTO OUTFILE to create files on the database host and create tables, bypassing confirmation and read-only modes.",
-    "publishedDate" : "2026-11-27T20:18:18.980",
-    "lastModifiedDate" : "2026-11-27T20:18:18.980",
-    "cvssScore" : 5.3,
+    "id" : "CVE-2026-150506",
+    "description" : "Cockpit CMS before 2.14.2 contains a stored cross-site scripting vulnerability in lib/SVGSanitizer.php that allows authenticated users with assets/upload permission to embed script in SVG files. Attackers can upload an SVG anchor with an animate element targeting href with javascript: values, executing JavaScript in the Cockpit origin when victims click the link.",
+    "publishedDate" : "2026-12-12T01:17:10.660",
+    "lastModifiedDate" : "2026-12-12T01:17:10.660",
+    "cvssScore" : 5.4,
     "severity" : "MEDIUM",
     "inKev" : false,
-    "epssScore" : 0.0046,
-    "epssPercentile" : 0.31929,
-    "matchedKeywords" : [ "postgresql" ],
+    "epssScore" : 0.00301,
+    "epssPercentile" : 0.24342,
+    "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138032"
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150506"
+  }, {
+    "id" : "CVE-2026-150689",
+    "description" : "yet-another-react-lightbox from 3.4.0 before 3.33.2 contains a DOM-based cross-site scripting vulnerability in the Download plugin's saveAs() function, which assigns slide download URLs to anchor hrefs without scheme validation. Attackers who control a slide URL can set a javascript: URL that executes in the application's origin in Firefox when victims click Download, exposing DOM, non-HttpOnly cookies and storage.",
+    "publishedDate" : "2026-12-12T17:19:31.090",
+    "lastModifiedDate" : "2026-12-12T17:19:31.090",
+    "cvssScore" : 5.4,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150689"
   }, {
     "id" : "CVE-2026-138104",
     "description" : "A flaw has been found in ssssssss-team magic-api up to 2.2.2. Impacted is the function push of the file magic-api/src/main/java/org/ssssssss/magicapi/core/web/MagicWorkbenchController.java of the component Workbench Push Interface. This manipulation of the argument magic-push-target causes server-side request forgery. The attack can be initiated remotely. The exploit has been published and may be used. The project was informed of the problem early through an issue report but has not responded yet.",
@@ -5663,9 +5765,22 @@
     "cvssScore" : 5.3,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00499,
+    "epssPercentile" : 0.44439,
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-147708"
+  }, {
+    "id" : "CVE-2026-150419",
+    "description" : "A flaw has been found in WireMock up to 3.13.2/4.0.0-beta.44. The impacted element is the function getBinaryFileNamed/getTextFileNamed of the file src/main/java/com/github/tomakehurst/wiremock/common/ClasspathFileSource.java. Executing a manipulation of the argument bodyFileName can lead to path traversal. The attack may be launched remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+    "publishedDate" : "2026-12-12T13:18:59.983",
+    "lastModifiedDate" : "2026-12-12T13:19:00.260",
+    "cvssScore" : 5.3,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150419"
   }, {
     "id" : "CVE-2026-59373",
     "description" : "Spring Boot's Redis auto-configuration does not perform hostname verification when\nestablishing an SSL connection to Redis.",
@@ -5828,19 +5943,6 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-143949"
   }, {
-    "id" : "CVE-2026-137707",
-    "description" : "The Mail2000 developed by Openfind has a Reflected Cross-site Scripting vulnerability. Unauthenticated remote attackers can execute arbitrary JavaScript code in user's browser through phishing attacks.",
-    "publishedDate" : "2026-11-27T03:17:04.403",
-    "lastModifiedDate" : "2026-11-27T03:17:04.403",
-    "cvssScore" : 4.7,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00484,
-    "epssPercentile" : 0.3446,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137707"
-  }, {
     "id" : "CVE-2026-138276",
     "description" : "A vulnerability was detected in ThingsBoard up to 4.4.0. This affects the function getAdminSettings of the file application/src/main/java/org/thingsboard/server/controller/AdminController.java of the component Admin Settings Handler. Performing a manipulation of the argument systemByDefault results in improper authorization. The attack can be initiated remotely. The exploit is now public and may be used. Upgrading to version 4.2.2.8, 4.3.1.8 and 4.4.1 mitigates this issue. It is recommended to upgrade the affected component.",
     "publishedDate" : "2026-11-29T14:17:02.460",
@@ -5968,13 +6070,26 @@
     "id" : "CVE-2026-150459",
     "description" : "TurboGears tg2 through 2.5.1 contains an eval injection vulnerability in the TGFlash JavaScript flash renderer in tg/flash.py, which passes the unsigned webflash cookie to eval without validation. Attackers able to set cookies for the application origin, such as via cookie tossing from a sibling subdomain, can run script on pages rendering flash messages.",
     "publishedDate" : "2026-12-11T21:20:43.850",
-    "lastModifiedDate" : "2026-12-11T21:20:43.850",
+    "lastModifiedDate" : "2026-12-11T23:17:53.410",
     "cvssScore" : 4.7,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00466,
+    "epssPercentile" : 0.42119,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150459"
+  }, {
+    "id" : "CVE-2026-150639",
+    "description" : "Glance from 0.7.0 before 0.8.8 contains a stored cross-site scripting vulnerability in the Docker Containers widget that renders unvalidated glance.url container labels through the safeURL template function. Attackers controlling a container label can set glance.url to a javascript: URL and glance.same-tab to true, executing JavaScript in the Glance origin when users click the container entry.",
+    "publishedDate" : "2026-12-12T17:19:21.683",
+    "lastModifiedDate" : "2026-12-12T17:19:21.683",
+    "cvssScore" : 4.7,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "matchedKeywords" : [ "javascript", "docker" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150639"
   }, {
     "id" : "CVE-2026-58816",
     "description" : "In setSimOperatorNameForPhone of TelephonyManager.java, there is a possible denial of service due to improper input validation. This could lead to physical denial of service with no additional execution privileges needed. User interaction is not needed for exploitation.",
@@ -6077,6 +6192,45 @@
     "matchedKeywords" : [ "keycloak" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-116470"
+  }, {
+    "id" : "CVE-2026-150600",
+    "description" : "Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.40.0 through 0.41.0, nvm parses `.nvmrc` with external commands that receive part of its content as command-line arguments: the duplicate-key check passes each key (the text before a line's first `=`) to `grep`, and `nvm_is_valid_version` passes prerelease-shaped text to `awk`; in pdksh (OpenBSD's `/bin/sh`) and mksh, which have no `printf` builtin, nvm's internal output also runs `/usr/bin/printf` with the content as an argument. Every local user can read a process's arguments (`ps`, `/proc/<pid>/cmdline`), so another local user who can place a `.nvmrc` symlink in a directory where the victim runs nvm (or only sources `nvm.sh`, when no default alias exists) can read the file it points to, such as a private key or token, although 0.41.0 never prints a symlinked `.nvmrc`'s content. The README's zsh and fish auto-switch examples passed `.nvmrc` content to nvm commands the same way, and the fish example, through `bass`, ran it as bash code. Exploitation requires another account on the same machine; systems that mount `/proc` with `hidepid` do not expose other users' process arguments. Version 0.42.0 parses `.nvmrc` with shell builtins only and prints with `print` in pdksh and mksh, and its README examples get the version from `nvm_process_nvmrc`; users of the zsh or fish examples must also update their copy.",
+    "publishedDate" : "2026-12-12T10:19:06.130",
+    "lastModifiedDate" : "2026-12-12T10:19:06.320",
+    "cvssScore" : 4.4,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "epssScore" : 0.00134,
+    "epssPercentile" : 0.03001,
+    "matchedKeywords" : [ "node.js" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150600"
+  }, {
+    "id" : "CVE-2026-150601",
+    "description" : "Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.3.0 through 0.40.4 and 0.40.8 through 0.41.0, when `NVM_NODEJS_ORG_MIRROR` or `NVM_IOJS_ORG_MIRROR` contains credentials (`https://user:password@host/...`), nvm passes the full URL, password included, to curl or wget as a command-line argument for every index, checksum, and archive download. Every local user can read a process's arguments (`ps`, `/proc/<pid>/cmdline`), so another local user can read the mirror credentials. Exploitation requires another account on the same machine; systems that mount `/proc` with `hidepid` do not expose other users' process arguments. Versions 0.40.5 through 0.40.7 rejected mirror URLs with credentials. Version 0.42.0 passes such a URL to curl in the configuration it reads from standard input, and to GNU Wget with `--input-file=-`; a URL containing whitespace or a control character, and any URL given to another wget, such as BusyBox's, which accepts a URL only as an argument, is still passed as an argument.",
+    "publishedDate" : "2026-12-12T10:19:06.383",
+    "lastModifiedDate" : "2026-12-12T10:19:06.527",
+    "cvssScore" : 4.4,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "epssScore" : 0.00123,
+    "epssPercentile" : 0.02176,
+    "matchedKeywords" : [ "node.js" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150601"
+  }, {
+    "id" : "CVE-2026-150604",
+    "description" : "Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In version 0.41.0, `nvm_process_nvmrc` checks that `.nvmrc` is not a symbolic link and then opens the path again to read it. Another local user who can write the directory containing the victim's `.nvmrc` can replace it with a symlink between the two steps, so that the target file's content is handled as a regular `.nvmrc`: shown on the victim's terminal and passed as a version to `find` and `sed`, whose arguments every local user can read (`ps`, `/proc/<pid>/cmdline`). Files with a single line that is not a comment and contains no `=`, such as a one-entry credentials file, are exposed. Exploitation requires another account on the same machine; systems that mount `/proc` with `hidepid` do not expose other users' process arguments. Version 0.42.0 reads `.nvmrc` once, and uses content that is not a version or an existing alias only after confirming that the file it read, matched by device and inode number, is the only link at that path.",
+    "publishedDate" : "2026-12-12T10:19:06.993",
+    "lastModifiedDate" : "2026-12-12T10:19:07.143",
+    "cvssScore" : 4.4,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "epssScore" : 0.00102,
+    "epssPercentile" : 0.00937,
+    "matchedKeywords" : [ "node.js" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150604"
   }, {
     "id" : "CVE-2026-138418",
     "description" : "A vulnerability was identified in youseries UReport up to 2.2.9. Impacted is the function service of the file ureport2-console/src/main/java/com/bstek/ureport/console/UReportServlet.java of the component ureport2-console. The manipulation of the argument _u leads to cross site scripting. The attack can be initiated remotely. The exploit is publicly available and might be used. The project was informed of the problem early through an issue report but has not responded yet.",
@@ -6354,6 +6508,8 @@
     "cvssScore" : 4.3,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00326,
+    "epssPercentile" : 0.27612,
     "matchedKeywords" : [ "postgresql" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-136495"
@@ -6679,6 +6835,19 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137195"
   }, {
+    "id" : "CVE-2026-150607",
+    "description" : "Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.22.2 through 0.41.0, nvm accepts a version containing `/`, such as `v20.0.0/lib/node_modules/foo` in `.nvmrc`, as naming a directory inside an installed node.js version. When that directory contains `bin/node`, as a repository that was `npm link`ed globally can, `nvm use` puts its `bin` first on `PATH`, so the `node` and `npm` the user then runs are the repository's own files; from 0.25.0, `nvm use` also runs that `npm` itself. Exploitation requires the user to have globally linked a package whose contents the attacker controls. Version 0.42.0 rejects a version containing a path separator, `.`, or `..`.",
+    "publishedDate" : "2026-12-12T10:19:07.597",
+    "lastModifiedDate" : "2026-12-12T10:19:07.750",
+    "cvssScore" : 3.6,
+    "severity" : "LOW",
+    "inKev" : false,
+    "epssScore" : 0.00219,
+    "epssPercentile" : 0.12992,
+    "matchedKeywords" : [ "npm", "node.js" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150607"
+  }, {
     "id" : "CVE-2026-138415",
     "description" : "A vulnerability has been found in youseries UReport up to 2.2.9. This affects the function toHtml of the file ureport2-core/src/main/java/com/bstek/ureport/definition/searchform/InputComponent.java of the component Search-Form Input Component. Such manipulation of the argument label leads to cross site scripting. The attack may be performed from remote. The exploit has been disclosed to the public and may be used. The project was informed of the problem early through an issue report but has not responded yet.",
     "publishedDate" : "2026-11-30T11:17:44.520",
@@ -6950,6 +7119,19 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-104372"
   }, {
+    "id" : "CVE-2026-130026",
+    "description" : "Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.2.0 through 0.41.0, nvm extracts downloaded node.js and io.js archives, binary and source, with `tar --strip-components 1` (on OpenBSD, an equivalent `-s` name rewrite). Tars without an `openat2`-based extraction jail, including upstream GNU tar through 1.35 and busybox tar, check a member name for a leading `/` before the first component is stripped, so a member named `node-vX.Y.Z-linux-x64//home/user/.bashrc` is written to `/home/user/.bashrc`, and a hard link whose target is named the same way links a file outside the install directory into the install tree, where a later write through the in-tree name reaches the outside file; busybox tar also follows hard link targets containing `..` or passing through an earlier symlink member. nvm reports a successful install, and the written files survive `nvm uninstall`. Exploitation requires the victim to install from a hostile mirror (a compromised mirror or CDN, a network man-in-the-middle, or a maliciously configured `NVM_NODEJS_ORG_MIRROR`/`NVM_IOJS_ORG_MIRROR`) that serves both the archive and a matching `SHASUMS256.txt`. Such a mirror can already run code as the user through the archive's own `npm`, which nvm runs during install, so this defeats the containment of writes to `$NVM_DIR` rather than granting new privileges. bsdtar/libarchive (the macOS default), GNU tar builds carrying the CVE-2025-45582 `openat2` backport, and Windows installs, which use `unzip`, are not affected. Version 0.42.0 extracts archives without rewriting member names, leaving path checks to tar, refuses archives that contain hard links, and then moves the single top-level directory into place.",
+    "publishedDate" : "2026-12-12T10:19:02.060",
+    "lastModifiedDate" : "2026-12-12T10:19:02.257",
+    "cvssScore" : 3.1,
+    "severity" : "LOW",
+    "inKev" : false,
+    "epssScore" : 0.00292,
+    "epssPercentile" : 0.232,
+    "matchedKeywords" : [ "npm", "node.js" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-130026"
+  }, {
     "id" : "CVE-2026-59372",
     "description" : "Spring Boot Actuator's sanitization mishandles certain characters when running in a Turkish or Azerbaijani locale.",
     "publishedDate" : "2026-12-02T08:17:41.697",
@@ -6975,42 +7157,6 @@
     "matchedKeywords" : [ "spring" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-59405"
-  }, {
-    "id" : "CVE-2026-77682",
-    "description" : "A code injection vulnerability exists in Epiphany when the user invokes form autofill from the context menu on a page containing a malicious HTML form.\n\nIn embed/web-process-extension/resources/js/ephy_autofill.js, getSelector() builds a CSS selector by directly interpolating an element's id attribute:\n\n    path.unshift(`#${el.id}`);\n\nWhen the user selects an autofill entry, the browser process in embed/ephy-web-view.c previously constructed JavaScript using sprintf with the selector embedded in single quotes:\n\n    EphyAutofill.fill(PAGE_ID, 'SELECTOR', FILL_CHOICE);\n\nBecause SELECTOR comes from attacker-controlled page content and is not escaped, a crafted id such as a'); PAYLOAD; var _=(' breaks out of the string literal and executes arbitrary JavaScript when the script is evaluated.\n\nThe injected code runs in Epiphany's private autofill script world, which hosts EphyAutofill credential APIs and password manager save/request handlers. The reporter demonstrated a proof of concept that injects credentials into another domain and uses Ephy.permissionsManager to enumerate domains with special permissions. Full exfiltration of all saved passwords was not demonstrated but may be possible given the privileges of this context.\n\nExploitation requires the victim to visit a malicious page, right-click on a form field, and choose an Autofill context menu item. This is a deliberate user action but does not require installing software or entering credentials manually.\n\nAffected versions: Epiphany >= 47.beta.\nFixed upstream in epiphany 50.6 and 49.9 via merge request !2147, which replaces sprintf-based script evaluation with a WebKit user message and jsc_value_object_invoke_method() passing the selector as a typed string argument.\nUpstream report: https://gitlab.gnome.org/GNOME/epiphany/-/issues/2921",
-    "publishedDate" : "2026-11-27T07:17:03.603",
-    "lastModifiedDate" : "2026-11-27T07:17:03.603",
-    "severity" : "UNKNOWN",
-    "inKev" : false,
-    "epssScore" : 0.00318,
-    "epssPercentile" : 0.17147,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-77682"
-  }, {
-    "id" : "CVE-2026-106169",
-    "description" : "A Deserialization of Untrusted Data vulnerability in the eventbus execution in Google Cloud Application Integration versions prior to 2026-09-22 on Google Cloud Platform allows an authenticated attacker to achieve remote code execution using a crafted serialized Java object.\n\n\nThis vulnerability was patched on 22 September 2026, and no customer action is needed.",
-    "publishedDate" : "2026-11-27T13:17:21.130",
-    "lastModifiedDate" : "2026-11-27T13:17:21.130",
-    "severity" : "UNKNOWN",
-    "inKev" : false,
-    "epssScore" : 0.00784,
-    "epssPercentile" : 0.52622,
-    "matchedKeywords" : [ "java" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-106169"
-  }, {
-    "id" : "CVE-2026-133363",
-    "description" : "Joomla Extension - nextendweb.com - Stored XSS through insufficient link scheme validation in Smart Slider 3 extension 3.0.0-3.5.1.41 - Link targets and link attributes were only checked for a lowercase javascript: prefix, allowing obfuscated script URLs to be stored and executed. Fixed in Smart Slider 3 Free 3.5.1.42.",
-    "publishedDate" : "2026-11-27T16:18:03.330",
-    "lastModifiedDate" : "2026-11-27T16:18:03.330",
-    "severity" : "UNKNOWN",
-    "inKev" : false,
-    "epssScore" : 0.00535,
-    "epssPercentile" : 0.38662,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-133363"
   }, {
     "id" : "CVE-2026-112231",
     "description" : "The Popup Builder  WordPress plugin through 4.4.6 does not sanitise or escape a custom styling value before storing it and printing it back into the pages a popup loads on, allowing users who are allowed to manage popups (an ability that can be delegated to lower-privileged roles) to inject JavaScript that executes in the browser of every visitor, including logged-in administrators.",
@@ -8563,7 +8709,7 @@
     "severity" : "UNKNOWN",
     "inKev" : false,
     "epssScore" : 0.00869,
-    "epssPercentile" : 0.60428,
+    "epssPercentile" : 0.60438,
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-18407"
@@ -8574,6 +8720,8 @@
     "lastModifiedDate" : "2026-12-11T12:19:57.000",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00757,
+    "epssPercentile" : 0.56912,
     "matchedKeywords" : [ "java" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-12603"
@@ -8584,6 +8732,8 @@
     "lastModifiedDate" : "2026-12-11T18:22:28.047",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00731,
+    "epssPercentile" : 0.56033,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-129313"
@@ -8594,6 +8744,8 @@
     "lastModifiedDate" : "2026-12-11T20:18:09.247",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00917,
+    "epssPercentile" : 0.61864,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-149519"
