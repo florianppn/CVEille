@@ -1,39 +1,39 @@
 {
-  "lastSync" : "2026-12-16T01:47:35.168008222Z",
-  "newToday" : 106,
+  "lastSync" : "2026-12-16T16:31:55.298937276Z",
+  "newToday" : 117,
   "stats" : {
-    "totalTracked" : 641,
+    "totalTracked" : 679,
     "criticalCount" : 40,
-    "highCount" : 160,
-    "mediumCount" : 294,
-    "lowCount" : 29,
+    "highCount" : 161,
+    "mediumCount" : 303,
+    "lowCount" : 31,
     "kevCount" : 0,
     "alertCount" : 158,
     "avgEpss" : 0.006,
     "severityDistribution" : {
       "CRITICAL" : 40,
-      "HIGH" : 160,
-      "MEDIUM" : 294,
-      "LOW" : 29
+      "HIGH" : 161,
+      "MEDIUM" : 303,
+      "LOW" : 31
     },
     "topTechnologies" : {
-      "javascript" : 227,
+      "javascript" : 247,
       "node.js" : 96,
-      "java" : 91,
+      "java" : 95,
       "spring" : 63,
       "docker" : 41,
-      "kubernetes" : 32,
-      "nginx" : 27,
-      "postgresql" : 27,
-      "keycloak" : 24,
-      "tomcat" : 22,
+      "kubernetes" : 33,
+      "nginx" : 33,
+      "postgresql" : 32,
+      "keycloak" : 25,
+      "tomcat" : 23,
       "npm" : 10,
       "jackson" : 7,
       "hibernate" : 4,
       "typescript" : 2,
       "log4j" : 2
     },
-    "lastSyncTimestamp" : "2026-12-16T01:47:35.305018531Z"
+    "lastSyncTimestamp" : "2026-12-16T16:31:55.420322761Z"
   },
   "cves" : [ {
     "id" : "CVE-2026-85282",
@@ -327,6 +327,8 @@
     "cvssScore" : 9.8,
     "severity" : "CRITICAL",
     "inKev" : false,
+    "epssScore" : 0.00951,
+    "epssPercentile" : 0.6297,
     "matchedKeywords" : [ "spring" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-129701"
@@ -377,6 +379,8 @@
     "cvssScore" : 9.6,
     "severity" : "CRITICAL",
     "inKev" : false,
+    "epssScore" : 0.01323,
+    "epssPercentile" : 0.72329,
     "matchedKeywords" : [ "keycloak" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-127227"
@@ -532,6 +536,8 @@
     "cvssScore" : 9.1,
     "severity" : "CRITICAL",
     "inKev" : false,
+    "epssScore" : 0.00878,
+    "epssPercentile" : 0.60754,
     "matchedKeywords" : [ "docker" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-127505"
@@ -842,8 +848,8 @@
     "cvssScore" : 8.8,
     "severity" : "HIGH",
     "inKev" : false,
-    "epssScore" : 0.00528,
-    "epssPercentile" : 0.46317,
+    "epssScore" : 0.0046,
+    "epssPercentile" : 0.41477,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-113992"
@@ -855,6 +861,8 @@
     "cvssScore" : 8.8,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00363,
+    "epssPercentile" : 0.31941,
     "matchedKeywords" : [ "tomcat" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-127471"
@@ -1129,6 +1137,8 @@
     "cvssScore" : 8.1,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00896,
+    "epssPercentile" : 0.61269,
     "matchedKeywords" : [ "keycloak" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-114461"
@@ -1140,6 +1150,8 @@
     "cvssScore" : 8.1,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00821,
+    "epssPercentile" : 0.59003,
     "matchedKeywords" : [ "keycloak" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-133434"
@@ -1229,8 +1241,8 @@
     "cvssScore" : 7.9,
     "severity" : "HIGH",
     "inKev" : false,
-    "epssScore" : 0.00304,
-    "epssPercentile" : 0.24658,
+    "epssScore" : 0.00321,
+    "epssPercentile" : 0.26742,
     "matchedKeywords" : [ "docker" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-151909"
@@ -1268,6 +1280,8 @@
     "cvssScore" : 7.8,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00139,
+    "epssPercentile" : 0.03335,
     "matchedKeywords" : [ "tomcat" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-115045"
@@ -1279,6 +1293,8 @@
     "cvssScore" : 7.8,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00215,
+    "epssPercentile" : 0.12349,
     "matchedKeywords" : [ "log4j" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-153082"
@@ -1314,6 +1330,8 @@
     "cvssScore" : 7.7,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00691,
+    "epssPercentile" : 0.54524,
     "matchedKeywords" : [ "kubernetes" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-127241"
@@ -1959,8 +1977,8 @@
     "cvssScore" : 7.5,
     "severity" : "HIGH",
     "inKev" : false,
-    "epssScore" : 0.0063,
-    "epssPercentile" : 0.51814,
+    "epssScore" : 0.00828,
+    "epssPercentile" : 0.5921,
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150226"
@@ -1972,6 +1990,8 @@
     "cvssScore" : 7.5,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.01069,
+    "epssPercentile" : 0.66423,
     "matchedKeywords" : [ "keycloak" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-112206"
@@ -1983,6 +2003,8 @@
     "cvssScore" : 7.5,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00804,
+    "epssPercentile" : 0.5848,
     "matchedKeywords" : [ "tomcat" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-135103"
@@ -1994,6 +2016,8 @@
     "cvssScore" : 7.5,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00684,
+    "epssPercentile" : 0.54248,
     "matchedKeywords" : [ "tomcat" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-136450"
@@ -2005,6 +2029,8 @@
     "cvssScore" : 7.5,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00724,
+    "epssPercentile" : 0.5576,
     "matchedKeywords" : [ "spring" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-147410"
@@ -2016,6 +2042,8 @@
     "cvssScore" : 7.5,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00446,
+    "epssPercentile" : 0.40413,
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-152868"
@@ -2136,6 +2164,8 @@
     "cvssScore" : 7.4,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00872,
+    "epssPercentile" : 0.60585,
     "matchedKeywords" : [ "keycloak" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-133222"
@@ -2147,6 +2177,8 @@
     "cvssScore" : 7.4,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00942,
+    "epssPercentile" : 0.62691,
     "matchedKeywords" : [ "keycloak" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-133227"
@@ -2158,6 +2190,8 @@
     "cvssScore" : 7.4,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00777,
+    "epssPercentile" : 0.57582,
     "matchedKeywords" : [ "docker" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-152625"
@@ -2360,6 +2394,8 @@
     "cvssScore" : 7.2,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00916,
+    "epssPercentile" : 0.61865,
     "matchedKeywords" : [ "keycloak" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-133431"
@@ -2371,9 +2407,24 @@
     "cvssScore" : 7.2,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00916,
+    "epssPercentile" : 0.61865,
     "matchedKeywords" : [ "keycloak" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-135100"
+  }, {
+    "id" : "CVE-2026-142484",
+    "description" : "The GPTranslate – Multilingual AI Translation Agent for WordPress: Translate Your Site with AI plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'translations' parameter in all versions up to, and including, 2.35 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The REST endpoint's permission callback relies solely on an API secret and wp_rest nonce that the plugin prints in inline JavaScript on every frontend page load, making both values freely available to unauthenticated visitors and rendering the auth gate ineffective.",
+    "publishedDate" : "2026-12-16T03:17:50.100",
+    "lastModifiedDate" : "2026-12-16T16:19:02.333",
+    "cvssScore" : 7.2,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "epssScore" : 0.00466,
+    "epssPercentile" : 0.41987,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-142484"
   }, {
     "id" : "CVE-2026-104375",
     "description" : "The Genesys demo page — deployed publicly at `https://ssagov.github.io/genesys/demo/genesys-demo.html` and linked from the repository README — loads executable JavaScript from `cdn.polyfill.io`, a domain that was **sold to Funnull Technology Inc. in February 2024** and **served malicious payloads** (device-fingerprinted redirects to sports-betting and scam sites via `googie-anaiytics.com`) **in June 2024**. Google suspended Ads for embedding sites, Namecheap suspended the domain, Cloudflare and Fastly stood up safe mirrors, and the hostname is on Google Safe Browsing and uBlock Origin blocklists. Ownership of the domain remains with the hostile party.\\n\\nThe vendored Mavo v0.2.0 bundle — the library behind the toolkit's data-persistence feature (the release notes record \\\"Added Data Persistence (Mavo)\\\" at `docs/Release-Notes.md:179`, and the demo template loads the bundle at `demo/genesys-demo.html:36`) — contains a second, runtime reference: when browser feature-detection finds any missing capability, Mavo dynamically injects a `",
@@ -2798,6 +2849,8 @@
     "cvssScore" : 6.8,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00181,
+    "epssPercentile" : 0.07786,
     "matchedKeywords" : [ "kubernetes" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-152663"
@@ -2809,6 +2862,8 @@
     "cvssScore" : 6.8,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00371,
+    "epssPercentile" : 0.32832,
     "matchedKeywords" : [ "keycloak", "nginx" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-140288"
@@ -3286,6 +3341,8 @@
     "cvssScore" : 6.5,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00476,
+    "epssPercentile" : 0.427,
     "matchedKeywords" : [ "kubernetes" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-140286"
@@ -3438,8 +3495,8 @@
     "cvssScore" : 6.4,
     "severity" : "MEDIUM",
     "inKev" : false,
-    "epssScore" : 0.00331,
-    "epssPercentile" : 0.28168,
+    "epssScore" : 0.0045,
+    "epssPercentile" : 0.40765,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-149591"
@@ -3668,9 +3725,24 @@
     "cvssScore" : 6.3,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00588,
+    "epssPercentile" : 0.49689,
     "matchedKeywords" : [ "java" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-151999"
+  }, {
+    "id" : "CVE-2026-153341",
+    "description" : "A vulnerability was detected in chenqimiao qm-music up to 2.5.0. This issue affects the function updateUser of the file qm-music-parent/qm-music-app/src/main/java/com/github/chenqimiao/qmmusic/app/controller/subsonic/UserController.java of the component Subsonic REST API. The manipulation of the argument isAdmin results in incorrect authorization. It is possible to launch the attack remotely. The exploit is now public and may be used. The reported GitHub issue was closed with the reason \"completed\". However, it was not possible to determine the PR or commit which could have fixed this issue.",
+    "publishedDate" : "2026-12-16T09:18:02.663",
+    "lastModifiedDate" : "2026-12-16T09:18:02.913",
+    "cvssScore" : 6.3,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "epssScore" : 0.00302,
+    "epssPercentile" : 0.2441,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-153341"
   }, {
     "id" : "CVE-2026-144275",
     "description" : "An incomplete fix for CVE-2026-123871 in Node.js proxy support lets proxy credentials reach error messages when the proxy URL cannot be parsed. The fallback in redactProxyUrl() only removed credentials found between a literal // and an @ with no / in between, so an unencoded /, \\, ? or # or a line break in the credentials, an http:/ or http:\\\\ separator, or a missing scheme left the username and password, in full or in part, in ERR_PROXY_INVALID_CONFIG messages, and ProxyConfig.href was not always redacted in ERR_PROXY_TUNNEL messages. With NODE_USE_ENV_PROXY, a proxy URL that only the fetch dispatcher rejects also printed the raw value on stderr before user code runs. The proxy URL comes from the environment or the application, but these messages reach a much wider audience, such as stderr, container logs and log aggregation services. This vulnerability affects Node.js 26.x, 24.x, and 22.x.",
@@ -3692,6 +3764,8 @@
     "cvssScore" : 6.2,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00314,
+    "epssPercentile" : 0.25914,
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137201"
@@ -4098,6 +4172,8 @@
     "cvssScore" : 6.1,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00512,
+    "epssPercentile" : 0.45248,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-152921"
@@ -4109,9 +4185,33 @@
     "cvssScore" : 6.1,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00535,
+    "epssPercentile" : 0.46722,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2024-58411"
+  }, {
+    "id" : "CVE-2026-154170",
+    "description" : "MDXEditor before 4.6.3 contains a stored cross-site scripting vulnerability in GenericHTMLNode.createDOM() and the image plugin, which copy markdown HTML attributes onto live DOM elements unfiltered. Attackers can author markdown with event handlers like ontoggle or javascript: iframe URLs to execute JavaScript in any viewer's browser session, even in readOnly mode.",
+    "publishedDate" : "2026-12-16T14:20:12.927",
+    "lastModifiedDate" : "2026-12-16T15:18:07.770",
+    "cvssScore" : 6.1,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-154170"
+  }, {
+    "id" : "CVE-2026-154201",
+    "description" : "venomous-maker Grav before 1.19.3 contains a cross-site scripting vulnerability in MarkdownRenderer.url() in lib/text/markdown.grav, which strips only spaces and tabs before blocklist checks. Attackers submitting Markdown rendered by Markdown.toHtml() in safe mode can prefix a javascript: link target with a C0 control character to execute script in victims' browsers on click.",
+    "publishedDate" : "2026-12-16T14:20:16.333",
+    "lastModifiedDate" : "2026-12-16T15:18:08.810",
+    "cvssScore" : 6.1,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-154201"
   }, {
     "id" : "CVE-2026-144461",
     "description" : "OPNsense 24.7 before 25.7.3 contains a DOM-based cross-site scripting vulnerability in the LiveLog dashboard widget (src/opnsense/www/js/widgets/LiveLog.js), which inserts the timestamp, severity, process and message fields of system log records from the live log event stream into the page through BaseTableWidget's HTML templates without escaping, while ApiControllerBase::configdStream() sent streamed backend output to the browser without the HTML escaping applied to other API responses. Attackers able to get crafted text written to the system log can execute arbitrary JavaScript in the WebGUI session of an administrator who views a dashboard containing the LiveLog widget.",
@@ -4439,8 +4539,8 @@
     "cvssScore" : 5.9,
     "severity" : "MEDIUM",
     "inKev" : false,
-    "epssScore" : 0.006,
-    "epssPercentile" : 0.50325,
+    "epssScore" : 0.00773,
+    "epssPercentile" : 0.57468,
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150225"
@@ -4452,6 +4552,8 @@
     "cvssScore" : 5.9,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00633,
+    "epssPercentile" : 0.5198,
     "matchedKeywords" : [ "java" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-147416"
@@ -4463,9 +4565,22 @@
     "cvssScore" : 5.9,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.01133,
+    "epssPercentile" : 0.68036,
     "matchedKeywords" : [ "jackson" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-142546"
+  }, {
+    "id" : "CVE-2026-145685",
+    "description" : "The fix for CVE-2026-6665 in PgBouncer 1.25.2 was incomplete. A malicious PostgreSQL server that sends a SCRAM server-first-message with a long nonce can still cause a stack buffer overflow of up to 45 bytes in PgBouncer 1.25.2 through 1.26.1.",
+    "publishedDate" : "2026-12-16T15:17:58.330",
+    "lastModifiedDate" : "2026-12-16T15:17:58.330",
+    "cvssScore" : 5.9,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "matchedKeywords" : [ "postgresql" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-145685"
   }, {
     "id" : "CVE-2026-135263",
     "description" : "The AJAX Auth  WordPress plugin before 4.6 does not validate the post-login redirect target supplied with a login request before navigating the browser to it, allowing attackers to redirect users who log in through a crafted link to arbitrary sites, or to execute arbitrary JavaScript in their freshly authenticated session, including that of administrators.",
@@ -4526,6 +4641,8 @@
     "cvssScore" : 5.6,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00967,
+    "epssPercentile" : 0.63416,
     "matchedKeywords" : [ "java", "jackson" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-142548"
@@ -4537,6 +4654,8 @@
     "cvssScore" : 5.6,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00656,
+    "epssPercentile" : 0.53055,
     "matchedKeywords" : [ "java", "jackson" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150521"
@@ -5034,8 +5153,8 @@
     "cvssScore" : 5.4,
     "severity" : "MEDIUM",
     "inKev" : false,
-    "epssScore" : 0.00356,
-    "epssPercentile" : 0.31214,
+    "epssScore" : 0.00515,
+    "epssPercentile" : 0.45445,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-136491"
@@ -5047,6 +5166,8 @@
     "cvssScore" : 5.4,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00427,
+    "epssPercentile" : 0.38741,
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-151409"
@@ -5058,6 +5179,8 @@
     "cvssScore" : 5.4,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00562,
+    "epssPercentile" : 0.48283,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-152640"
@@ -5069,6 +5192,8 @@
     "cvssScore" : 5.4,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00465,
+    "epssPercentile" : 0.41901,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-152641"
@@ -5080,9 +5205,33 @@
     "cvssScore" : 5.4,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00509,
+    "epssPercentile" : 0.4501,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-152960"
+  }, {
+    "id" : "CVE-2026-154175",
+    "description" : "FeinCMS before 26.12.1 contains a stored cross-site scripting vulnerability in the ParentFieldListFilter and CategoryFieldListFilter admin filters, which wrap page titles and media category names in mark_safe(). Authenticated staff users can store JavaScript in a page title or media category name that executes in the browsers of other staff, including superusers, viewing the admin changelist.",
+    "publishedDate" : "2026-12-16T14:20:13.987",
+    "lastModifiedDate" : "2026-12-16T14:20:13.987",
+    "cvssScore" : 5.4,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-154175"
+  }, {
+    "id" : "CVE-2026-154176",
+    "description" : "FeinCMS before 26.12.1 contains a stored cross-site scripting vulnerability that allows staff users with medialibrary.add_mediafile permission to inject HTML through unsanitized ZIP entry directory names. Attackers can bulk upload a crafted ZIP whose paths are rendered via mark_safe() in MediaFileAdmin.file_info(), executing JavaScript in browsers of staff or superusers viewing the media changelist.",
+    "publishedDate" : "2026-12-16T14:20:14.193",
+    "lastModifiedDate" : "2026-12-16T14:20:14.193",
+    "cvssScore" : 5.4,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-154176"
   }, {
     "id" : "CVE-2026-141601",
     "description" : "Snarkdown through 2.0.0 contains a denial of service vulnerability in parse() in src/index.js that rescans the entire accumulated HTML output for each link. Attackers can supply crafted Markdown with many links or deeply nested '[' brackets to cause quadratic processing time, blocking the JavaScript event loop.",
@@ -5486,8 +5635,8 @@
     "cvssScore" : 5.3,
     "severity" : "MEDIUM",
     "inKev" : false,
-    "epssScore" : 0.00305,
-    "epssPercentile" : 0.24904,
+    "epssScore" : 0.00403,
+    "epssPercentile" : 0.36491,
     "matchedKeywords" : [ "docker" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-151886"
@@ -5499,6 +5648,8 @@
     "cvssScore" : 5.3,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00688,
+    "epssPercentile" : 0.54426,
     "matchedKeywords" : [ "docker" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-140308"
@@ -5510,6 +5661,8 @@
     "cvssScore" : 5.3,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00809,
+    "epssPercentile" : 0.58606,
     "matchedKeywords" : [ "jackson" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-142547"
@@ -5521,6 +5674,8 @@
     "cvssScore" : 5.3,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00658,
+    "epssPercentile" : 0.53131,
     "matchedKeywords" : [ "nginx" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-153070"
@@ -5610,6 +5765,8 @@
     "cvssScore" : 4.9,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00476,
+    "epssPercentile" : 0.42718,
     "matchedKeywords" : [ "kubernetes" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-153086"
@@ -5678,8 +5835,8 @@
     "cvssScore" : 4.8,
     "severity" : "MEDIUM",
     "inKev" : false,
-    "epssScore" : 0.00361,
-    "epssPercentile" : 0.31814,
+    "epssScore" : 0.0036,
+    "epssPercentile" : 0.3158,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-151967"
@@ -5943,6 +6100,8 @@
     "cvssScore" : 4.4,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00243,
+    "epssPercentile" : 0.16238,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-153079"
@@ -6190,6 +6349,32 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-151442"
   }, {
+    "id" : "CVE-2026-133358",
+    "description" : "The FunnelKit – Funnel Builder Plugin for WooCommerce Checkout plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 3.19.0.4. This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for unauthenticated attackers to view the victim's optin contact record — including first name, last name, email address, phone number, and internal contact ID — rendered into the wffnOptinData JavaScript object on any front-end page loaded with the attacker's pre-chosen session key. Exploitation requires that the attacker first lure a victim to a funnel page via a URL containing the attacker's pre-chosen wffn-si key, and that the victim submit an optin form while bound to that key in the same browser session.",
+    "publishedDate" : "2026-12-16T03:17:49.523",
+    "lastModifiedDate" : "2026-12-16T03:17:49.683",
+    "cvssScore" : 4.3,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "epssScore" : 0.00542,
+    "epssPercentile" : 0.47117,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-133358"
+  }, {
+    "id" : "CVE-2026-153340",
+    "description" : "A security vulnerability has been detected in cloudgyb questionnaire up to 1.0.1. This vulnerability affects the function deleteQuestion/deleteQuestionOption of the file QuestionnaireService.java. The manipulation of the argument questionId/optionId leads to authorization bypass. It is possible to initiate the attack remotely. The identifier of the patch is 623a7df65bee660b29e1b36db343350839b68848/0742e9953868c7db7b822547ccdf07fe10d42d26. It is recommended to apply a patch to fix this issue.",
+    "publishedDate" : "2026-12-16T09:18:02.340",
+    "lastModifiedDate" : "2026-12-16T09:18:02.620",
+    "cvssScore" : 4.3,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "epssScore" : 0.00339,
+    "epssPercentile" : 0.28967,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-153340"
+  }, {
     "id" : "CVE-2026-59395",
     "description" : "SimpleAmqpHeaderMapper.toHeaders() first populates the Spring Messaging headers with framework-derived values from the received MessageProperties (such as amqp_receivedUserId , amqp_consumerQueue , amqp_deliveryTag and amqp_redelivered ) and then copies the raw AMQP message headers, which are fully controlled by the publisher. As a result, a publisher can supply custom headers whose names collide with the amqp_* constants and silently replace the trusted values that downstream @RabbitListener handlers see via @Header or MessageHeaders .\n\n Applications are affected if an attacker is able to publish messages routed to a listener and the application relies on an amqp_* framework header, for example AmqpHeaders.RECEIVED_USER_ID (broker-validated identity) or AmqpHeaders.CONSUMER_QUEUE , for authorization or routing decisions.",
     "publishedDate" : "2026-12-02T08:17:43.503",
@@ -6228,6 +6413,17 @@
     "matchedKeywords" : [ "keycloak" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-148848"
+  }, {
+    "id" : "CVE-2026-154168",
+    "description" : "ProcessWire before 3.0.261 contains a prototype pollution vulnerability in the bundled jQuery Layout library that allows attackers to modify JavaScript object prototypes via crafted layout state cookies. Attackers able to plant a cookie for the admin origin can supply __proto__ keys processed by loadCookie and transformData to disrupt JavaScript execution in administrators' admin interface.",
+    "publishedDate" : "2026-12-16T14:20:12.493",
+    "lastModifiedDate" : "2026-12-16T14:20:12.493",
+    "cvssScore" : 4.2,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-154168"
   }, {
     "id" : "CVE-2026-145579",
     "description" : "Dockhand before 1.0.58 contains a server-side request forgery vulnerability that allows attackers with settings:edit access to bypass URL safety checks by using hostnames resolving to private addresses. Attackers can configure webhook, ntfy, Gotify, or Apprise channels with a rebinding hostname to reach cloud metadata endpoints and internal services on the Docker host network.",
@@ -6368,6 +6564,17 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137195"
   }, {
+    "id" : "CVE-2026-153515",
+    "description" : "A flaw was found in the Keycloak identity management server during the processing of OpenID Connect back-channel logout requests. When an identity provider is configured with a fixed public key, the server incorrectly updates its internal key cache using information from unverified tokens. An attacker can exploit this to corrupt the cache, preventing legitimate users from logging in through that provider.",
+    "publishedDate" : "2026-12-16T09:18:03.230",
+    "lastModifiedDate" : "2026-12-16T09:18:03.397",
+    "cvssScore" : 3.7,
+    "severity" : "LOW",
+    "inKev" : false,
+    "matchedKeywords" : [ "keycloak" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-153515"
+  }, {
     "id" : "CVE-2026-150607",
     "description" : "Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.22.2 through 0.41.0, nvm accepts a version containing `/`, such as `v20.0.0/lib/node_modules/foo` in `.nvmrc`, as naming a directory inside an installed node.js version. When that directory contains `bin/node`, as a repository that was `npm link`ed globally can, `nvm use` puts its `bin` first on `PATH`, so the `node` and `npm` the user then runs are the repository's own files; from 0.25.0, `nvm use` also runs that `npm` itself. Exploitation requires the user to have globally linked a package whose contents the attacker controls. Version 0.42.0 rejects a version containing a path separator, `.`, or `..`.",
     "publishedDate" : "2026-12-12T10:19:07.597",
@@ -6444,6 +6651,19 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150753"
   }, {
+    "id" : "CVE-2026-153339",
+    "description" : "A weakness has been identified in Sismics Teedy up to 1.11. This affects the function data of the file docs-web/src/main/java/com/sismics/docs/rest/resource/FileResource.java of the component Data Endpoint. Executing a manipulation can lead to cross site scripting. The attack may be performed from remote. Upgrading to version 1.12 is able to mitigate this issue. This patch is called 53ef6a7a7995c3bd14ff6ed0c70d26b5eb776d17. Upgrading the affected component is advised.",
+    "publishedDate" : "2026-12-16T09:18:02.043",
+    "lastModifiedDate" : "2026-12-16T15:18:03.937",
+    "cvssScore" : 3.5,
+    "severity" : "LOW",
+    "inKev" : false,
+    "epssScore" : 0.003,
+    "epssPercentile" : 0.24144,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-153339"
+  }, {
     "id" : "CVE-2026-142208",
     "description" : "Regclient through 0.11.7 contains a server-side request forgery vulnerability in Reg.BlobHead that allows attackers to trigger HEAD requests to loopback or internal hosts via attacker-chosen blob descriptor URLs. Attackers can supply crafted OCI or Docker image tars processed by regctl image import to probe internal services by observing response status or errors.",
     "publishedDate" : "2026-12-02T17:17:42.843",
@@ -6490,6 +6710,8 @@
     "cvssScore" : 3.3,
     "severity" : "LOW",
     "inKev" : false,
+    "epssScore" : 0.00269,
+    "epssPercentile" : 0.19972,
     "matchedKeywords" : [ "nginx" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-140305"
@@ -7647,8 +7869,8 @@
     "lastModifiedDate" : "2026-12-14T18:19:49.767",
     "severity" : "UNKNOWN",
     "inKev" : false,
-    "epssScore" : 0.00447,
-    "epssPercentile" : 0.40534,
+    "epssScore" : 0.0061,
+    "epssPercentile" : 0.5084,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-141129"
@@ -7659,8 +7881,8 @@
     "lastModifiedDate" : "2026-12-14T18:19:54.307",
     "severity" : "UNKNOWN",
     "inKev" : false,
-    "epssScore" : 0.00447,
-    "epssPercentile" : 0.40534,
+    "epssScore" : 0.0061,
+    "epssPercentile" : 0.5084,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-146455"
@@ -7671,8 +7893,8 @@
     "lastModifiedDate" : "2026-12-15T15:18:05.837",
     "severity" : "UNKNOWN",
     "inKev" : false,
-    "epssScore" : 0.00737,
-    "epssPercentile" : 0.56202,
+    "epssScore" : 0.01089,
+    "epssPercentile" : 0.66969,
     "matchedKeywords" : [ "postgresql" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-143876"
@@ -7683,8 +7905,8 @@
     "lastModifiedDate" : "2026-12-15T15:18:14.653",
     "severity" : "UNKNOWN",
     "inKev" : false,
-    "epssScore" : 0.00836,
-    "epssPercentile" : 0.5941,
+    "epssScore" : 0.00957,
+    "epssPercentile" : 0.63131,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-151668"
@@ -7695,8 +7917,8 @@
     "lastModifiedDate" : "2026-12-15T16:18:56.900",
     "severity" : "UNKNOWN",
     "inKev" : false,
-    "epssScore" : 0.00671,
-    "epssPercentile" : 0.53653,
+    "epssScore" : 0.00701,
+    "epssPercentile" : 0.54943,
     "matchedKeywords" : [ "tomcat" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-152115"
@@ -7707,8 +7929,8 @@
     "lastModifiedDate" : "2026-12-15T15:18:05.607",
     "severity" : "UNKNOWN",
     "inKev" : false,
-    "epssScore" : 0.00434,
-    "epssPercentile" : 0.39394,
+    "epssScore" : 0.00679,
+    "epssPercentile" : 0.54035,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-141968"
@@ -7719,6 +7941,8 @@
     "lastModifiedDate" : "2026-12-15T22:19:09.633",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00592,
+    "epssPercentile" : 0.49885,
     "matchedKeywords" : [ "hibernate" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-113467"
@@ -7729,6 +7953,8 @@
     "lastModifiedDate" : "2026-12-15T22:19:09.757",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00542,
+    "epssPercentile" : 0.47107,
     "matchedKeywords" : [ "hibernate" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-113634"
@@ -7739,6 +7965,8 @@
     "lastModifiedDate" : "2026-12-15T22:19:09.973",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00542,
+    "epssPercentile" : 0.47106,
     "matchedKeywords" : [ "hibernate" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-113636"
@@ -7749,6 +7977,8 @@
     "lastModifiedDate" : "2026-12-15T22:19:11.320",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00527,
+    "epssPercentile" : 0.46171,
     "matchedKeywords" : [ "spring" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-118031"
@@ -7759,6 +7989,8 @@
     "lastModifiedDate" : "2026-12-15T22:19:37.280",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00458,
+    "epssPercentile" : 0.41329,
     "matchedKeywords" : [ "spring" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-129108"
@@ -7769,6 +8001,8 @@
     "lastModifiedDate" : "2026-12-15T12:20:11.040",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00633,
+    "epssPercentile" : 0.51975,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-149820"
@@ -7779,6 +8013,8 @@
     "lastModifiedDate" : "2026-12-15T12:20:12.813",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00644,
+    "epssPercentile" : 0.52528,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-149893"
@@ -7789,6 +8025,8 @@
     "lastModifiedDate" : "2026-12-15T12:20:12.947",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00644,
+    "epssPercentile" : 0.52526,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-149894"
@@ -7799,6 +8037,8 @@
     "lastModifiedDate" : "2026-12-15T12:20:23.523",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00665,
+    "epssPercentile" : 0.5343,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-152138"
@@ -7809,6 +8049,8 @@
     "lastModifiedDate" : "2026-12-15T22:19:11.420",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00392,
+    "epssPercentile" : 0.35287,
     "matchedKeywords" : [ "tomcat" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-118580"
@@ -7819,6 +8061,8 @@
     "lastModifiedDate" : "2026-12-15T22:19:39.870",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00399,
+    "epssPercentile" : 0.36002,
     "matchedKeywords" : [ "tomcat" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-132614"
@@ -7829,6 +8073,8 @@
     "lastModifiedDate" : "2026-12-15T22:19:40.113",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.0038,
+    "epssPercentile" : 0.33936,
     "matchedKeywords" : [ "tomcat" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-133868"
@@ -7839,6 +8085,8 @@
     "lastModifiedDate" : "2026-12-15T22:19:40.347",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00369,
+    "epssPercentile" : 0.32621,
     "matchedKeywords" : [ "tomcat" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-135281"
@@ -7849,6 +8097,8 @@
     "lastModifiedDate" : "2026-12-15T22:19:40.447",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00387,
+    "epssPercentile" : 0.34762,
     "matchedKeywords" : [ "tomcat" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-135329"
@@ -7859,6 +8109,8 @@
     "lastModifiedDate" : "2026-12-15T22:19:40.713",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00448,
+    "epssPercentile" : 0.40626,
     "matchedKeywords" : [ "tomcat" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-135902"
@@ -7869,6 +8121,8 @@
     "lastModifiedDate" : "2026-12-15T22:19:41.203",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.0038,
+    "epssPercentile" : 0.33936,
     "matchedKeywords" : [ "tomcat" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-136767"
@@ -7879,6 +8133,8 @@
     "lastModifiedDate" : "2026-12-15T22:19:41.297",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00423,
+    "epssPercentile" : 0.38427,
     "matchedKeywords" : [ "tomcat" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-136989"
@@ -7889,6 +8145,8 @@
     "lastModifiedDate" : "2026-12-15T17:17:59.777",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00279,
+    "epssPercentile" : 0.21452,
     "matchedKeywords" : [ "tomcat" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-94232"
@@ -7899,6 +8157,8 @@
     "lastModifiedDate" : "2026-12-15T22:19:41.393",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00387,
+    "epssPercentile" : 0.34761,
     "matchedKeywords" : [ "tomcat" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137115"
@@ -7909,6 +8169,8 @@
     "lastModifiedDate" : "2026-12-15T22:19:41.497",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00423,
+    "epssPercentile" : 0.38427,
     "matchedKeywords" : [ "tomcat" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137599"
@@ -7919,6 +8181,8 @@
     "lastModifiedDate" : "2026-12-15T22:19:41.590",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00435,
+    "epssPercentile" : 0.39484,
     "matchedKeywords" : [ "tomcat" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137918"
@@ -7929,6 +8193,8 @@
     "lastModifiedDate" : "2026-12-15T22:19:41.687",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00507,
+    "epssPercentile" : 0.44896,
     "matchedKeywords" : [ "tomcat" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138046"
@@ -7939,6 +8205,8 @@
     "lastModifiedDate" : "2026-12-15T22:19:42.513",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.0021,
+    "epssPercentile" : 0.11554,
     "matchedKeywords" : [ "tomcat" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-140028"
@@ -7949,6 +8217,8 @@
     "lastModifiedDate" : "2026-12-15T23:18:29.973",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00397,
+    "epssPercentile" : 0.35848,
     "matchedKeywords" : [ "postgresql" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-122268"
@@ -7959,8 +8229,294 @@
     "lastModifiedDate" : "2026-12-15T23:18:35.750",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00335,
+    "epssPercentile" : 0.28464,
     "matchedKeywords" : [ "postgresql" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150269"
+  }, {
+    "id" : "CVE-2026-139965",
+    "description" : "Improper Validation of Specified Quantity in Input vulnerability in elixir-ecto postgrex allows an attacker to exhaust CPU time via a Decimal query parameter with a large exponent.\n\nPostgrex.Extensions.Numeric.encode_numeric/1 in lib/postgrex/extensions/numeric.ex computes the power of ten for the exponent and the full digit list of the value before it checks that the value fits a PostgreSQL numeric. The work grows quadratically with the exponent, and an out-of-range value raises DBConnection.EncodeError only after the work is done. An application is affected when it passes a Decimal struct with an attacker-controlled exponent as a query parameter. The parser of decimal 3.0 and later rejects such exponents, so the struct must come from an earlier decimal version or from code that builds the struct without the parser, such as a deserializer.\n\nThis issue affects postgrex: from 0.13.0-rc.0 before 0.23.1.",
+    "publishedDate" : "2026-12-16T04:17:46.520",
+    "lastModifiedDate" : "2026-12-16T04:17:46.520",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00223,
+    "epssPercentile" : 0.1345,
+    "matchedKeywords" : [ "postgresql" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-139965"
+  }, {
+    "id" : "CVE-2026-151446",
+    "description" : "Missing Critical Step in Authentication vulnerability in elixir-ecto postgrex allows an attacker in the network path to impersonate a PostgreSQL server to a client that sets channel_binding: :require.\n\nWhen the server sends AuthenticationOk, Postgrex.Protocol.auth_recv/3 in lib/postgrex/protocol.ex checks only that the client selected SCRAM-SHA-256-PLUS. It does not check that the server sent AuthenticationSASLFinal and that Postgrex.SCRAM.verify_server/3 accepted the server signature. A server that answers the client final message with AuthenticationOk completes the handshake without proof that it knows the password verifier or the channel binding data. The client then sends its queries to that server and accepts the results. An application is affected when it relies on channel binding to authenticate the server, for example with ssl: [verify: :verify_none].\n\nThis issue affects postgrex: from 0.23.0 before 0.23.1.",
+    "publishedDate" : "2026-12-16T04:17:49.360",
+    "lastModifiedDate" : "2026-12-16T04:17:49.360",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00651,
+    "epssPercentile" : 0.52829,
+    "matchedKeywords" : [ "postgresql" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-151446"
+  }, {
+    "id" : "CVE-2026-149616",
+    "description" : "CsrfValidationListener didn't check the CSRF token of a POST form when the request exceeded post_max_size. It relied on the request handler to make the form invalid in that case. But only handleRequest() goes through a request handler. A form submitted with Form::submit() was accepted without a token.\n\nPHP leaves $_POST empty when a request exceeds post_max_size, but the whole body is still available from php://input. For example, Request::getPayload() decodes this body as JSON whatever its content type. An attacker can then pad a text/plain JSON body past post_max_size and choose the submitted values. This allows cross-site request forgery on forms submitted with $form->submit($request->getPayload()->all()), as the documentation shows since Symfony 6.4.\n\nThe front server must accept bodies larger than post_max_size. Apache does by default, nginx doesn't. With the default SameSite=Lax session cookie, the attacker also needs a page on the same site.\n\nCsrfValidationListener now always checks the token. On an oversized submission, handleRequest() still reports only the \"too large\" error.",
+    "publishedDate" : "2026-12-16T09:17:48.960",
+    "lastModifiedDate" : "2026-12-16T09:17:48.960",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00348,
+    "epssPercentile" : 0.30212,
+    "matchedKeywords" : [ "nginx" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-149616"
+  }, {
+    "id" : "CVE-2026-149622",
+    "description" : "When X-Forwarded-For or Forwarded is a trusted header, Symfony reads the client IP from the chain of addresses that the proxies append to it. A proxy can append its value as a new line of the header, instead of adding it to the existing line. HAProxy does so with its usual option forwardfor. PHP-FPM joins these lines into one value, but servers that build the request from PSR-7, like RoadRunner, pass them to Symfony as separate lines.\n\nRequest::getTrustedValues() only read the first line, which is the line sent by the client. Request::getClientIp() then returned an address chosen by the client. This bypasses the ips option of access_control rules and anything else that trusts the client IP, like rate limiters.\n\nApplications that don't trust these headers aren't affected. Neither are those behind a proxy that merges or replaces the header, like nginx, Caddy, Traefik or Envoy.\n\nRequest now reads all the lines of a trusted header as a single comma-separated list, as RFC 9110 defines them.",
+    "publishedDate" : "2026-12-16T09:17:49.903",
+    "lastModifiedDate" : "2026-12-16T09:17:49.903",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00367,
+    "epssPercentile" : 0.3235,
+    "matchedKeywords" : [ "nginx" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-149622"
+  }, {
+    "id" : "CVE-2026-149628",
+    "description" : "UriSigner checks the hash of a URI against its query string, as parse_url() and parse_str() read it. These functions rewrite control characters to _, and parse_str() also turns ., spaces and [ in parameter names into _. PHP doesn't always do the same when it fills the query parameters of the request. For example, it keeps a control character in a parameter name. A client could then add a parameter whose name differs from a signed one only by such a byte, like \\x01path next to _path. UriSigner checked the signed value, while the application read the value chosen by the client.\n\nFragmentListener uses UriSigner to check the URIs of fragments, like the ones that render_hinclude() writes in pages. With framework.fragments enabled, an anonymous client needed a single signed fragment URI to run a controller of their choice. The access_control rules of the route of that controller didn't apply. On 5.4 and 6.4, that includes any PHP callable, like system(). On 7.4 and later, the client can only run the controllers of the application. #[IsSignatureValid] is affected too: the holder of a signed URI could change its signed parameters.\n\nThis needs a front server that forwards raw control characters in the query string. Current versions of nginx (1.21.1 and later), Apache httpd, Caddy and FrankenPHP reject them. nginx 1.18 and 1.20, the versions of Ubuntu 22.04 and RHEL 9, forward them, and so does php-cgi without a front server. Under a single-byte locale, like fr_FR.ISO-8859-1, parse_url() also rewrites the bytes 0x80 to 0x9F. Apache httpd and FrankenPHP forward these bytes. The locale is single-byte when the application calls setlocale() with such a locale. On PHP 7, the LC_ALL, LC_CTYPE or LANG environment variables can also set such a locale.\n\nPHP also ignores some pairs of a query string, lets a later pair replace an earlier one, and stops reading after max_input_vars pairs. UriSigner didn't hash these pairs, while other readers of the query string could use them, like Request::create() for ESI and SSI includes.\n\nUriSigner now rejects a URI that contains a byte that parse_url() rewrites, whatever the locale of the process. It also rejects a URI whose parameter names differ from their raw spelling. A URI whose query string has more pairs than values to hash is rejected too. This covers a pair that PHP ignores, the same pair twice, and the pairs after max_input_vars. sign() never creates such URIs, so genuine signed URIs keep working.\n\nOn a PSR-7 runtime, like RoadRunner, the fix of symfony/psr-http-message-bridge for GHSA-2gcx-4v3c-p5jr is needed too.\n\nOn 6.4 and later, UriSigner is in symfony/http-foundation. The patched versions of symfony/http-kernel require the patched symfony/http-foundation.",
+    "publishedDate" : "2026-12-16T09:17:51.160",
+    "lastModifiedDate" : "2026-12-16T09:17:51.160",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00458,
+    "epssPercentile" : 0.4137,
+    "matchedKeywords" : [ "nginx" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-149628"
+  }, {
+    "id" : "CVE-2026-149630",
+    "description" : "ErrorListener of HttpKernel and ErrorHandler log exceptions with a message that quotes the message of the exception. They pass the exception itself as the exception entry of the context. PSR-3 loggers replace placeholders like {exception} in the logged message with the entries of the context. Each {exception} in the message of the exception was then replaced with the whole exception, trace included.\n\nMany exception messages quote client input. On Symfony 5.4 to 8.1, a GET request to an unknown URL is enough. The 404 error quotes the path and the Referer header, and ErrorListener logs this error at the error level. With the default logger of FrameworkBundle, 15 KB of path and Referer log 38 MB, and 22 KB exhaust a memory limit of 128 MB. Monolog does the same when a handler uses PsrLogMessageProcessor. MonologBundle adds this processor by default to the handlers that don't wrap another handler, like stream handlers. The production config of the MonologBundle recipe doesn't log 404 errors, but it logs other errors, like 5xx ones. At the default header limits of nginx and Apache, one request still logs about 2400 times its size, which can fill a disk.\n\nSymfony 8.2 logs 4xx errors at the warning level, which the default logger doesn't record. With the default logger, the attack then needs an uncaught exception whose message quotes client input. Loggers that record warnings still log the 404 error.\n\nConsoleFormatter of the Monolog bridge formats the logs that console commands print. Since Symfony 5.4.54, 6.4.45, 7.4.18 and 8.1.6, it removed control characters from a message before it replaced placeholders. {exception\\x01} then became {exception} after the message was logged, whatever the code that logged it did.\n\nSince version 3.2, the symfony/debug package has the same code in its ErrorHandler. This package isn't maintained anymore.\n\nErrorListener and ErrorHandler now write {exception} as { exception } in the message they log, so that loggers don't replace it. The exception itself is unchanged. On 8.2, InlineFragmentRenderer does the same when it logs the failure of a fragment that has an alt URI. ConsoleFormatter now looks for placeholders in the message as it was logged, before it removes control characters.",
+    "publishedDate" : "2026-12-16T09:17:51.487",
+    "lastModifiedDate" : "2026-12-16T09:17:51.487",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.007,
+    "epssPercentile" : 0.54884,
+    "matchedKeywords" : [ "nginx" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-149630"
+  }, {
+    "id" : "CVE-2026-149647",
+    "description" : "PSR-7 doesn't keep the query params of a server request in sync with its URI. HttpFoundationFactory::createRequest() took the QUERY_STRING server parameter from the URI, and the query bag from the params. With RoadRunner and runtime/roadrunner-symfony-nyholm, a # in the request target ends the query of the URI, but not the query params. nginx, Caddy and Traefik forward such a # with their default configuration. UriSigner and the cache key of HttpCache then read other values than FragmentListener and the controllers.\n\nA client can add parameters after a # to a signed URL, and the signature still matches:\n- A signed /_fragment URL, like the URL of a hinclude fragment in a page, runs another controller with chosen arguments. On 6.4, the controller resolver only triggers a deprecation when the callable isn't an allowed controller. So adding #&_path=... lets the client call any PHP callable, like system(). On 7.4 and later, the client can only call the controllers of the application.\n- A signed link accepts parameters chosen by the client.\n- HttpCache stores a page under the URL of another page.\n\nApplications that don't use the PSR-7 bridge aren't affected. Versions 1.x and 2.x of the standalone symfony/psr-http-message-bridge package have the same code. They aren't maintained anymore.\n\nQUERY_STRING is now built from the query params when they differ from the query of the URI. It's kept as is when the params are empty, since some implementations don't fill them. PsrHttpFactory also encodes a # of the query string, instead of letting it start a fragment of the URI.",
+    "publishedDate" : "2026-12-16T09:17:52.927",
+    "lastModifiedDate" : "2026-12-16T09:17:52.927",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00653,
+    "epssPercentile" : 0.52923,
+    "matchedKeywords" : [ "nginx" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-149647"
+  }, {
+    "id" : "CVE-2026-149648",
+    "description" : "PSR-7 keeps X_Forwarded_For and X-Forwarded-For apart, but HeaderBag reads _ as -. So HttpFoundationFactory::createRequest() let a header sent by the client replace a header set by the trusted proxy, or take its place. RoadRunner also copies every header to the HTTP_* server parameters.\n\nHAProxy and Envoy forward header names that contain underscores by default. Behind them, a client can send X_Forwarded_Host and choose the host of each request, even when the proxy removes the X-Forwarded-* headers. With X_Forwarded_For, the client chooses its IP on part of the requests, since RoadRunner orders headers at random. When X-Forwarded-Host is trusted and trusted_hosts isn't set, the client also chooses the host of absolute URLs, like the links of password reset emails. nginx, Traefik and Caddy drop such header names, so applications behind them aren't affected.\n\nVersions 1.x and 2.x of the standalone symfony/psr-http-message-bridge package have the same code. They aren't maintained anymore.\n\nLike web servers do, the bridge now ignores header names that contain an underscore, and the HTTP_* server parameters they map to. Applications that received such headers through the bridge, like X_Api_Key, no longer see them, as behind nginx or Apache.",
+    "publishedDate" : "2026-12-16T09:17:53.077",
+    "lastModifiedDate" : "2026-12-16T09:17:53.077",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00653,
+    "epssPercentile" : 0.52919,
+    "matchedKeywords" : [ "nginx" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-149648"
+  }, {
+    "id" : "CVE-2026-151726",
+    "description" : "PdoSessionHandler accepts a database URL, like the DATABASE_URL that Doctrine DBAL uses, and turns it into a PDO DSN. For PostgreSQL, it ignored the query string of the URL. The sslmode, sslrootcert, sslcert, sslkey, sslcrl and gssencmode options were then dropped silently. For example, pgsql://app:secret@db.example/app?sslmode=verify-full&sslrootcert=/etc/ca.pem became pgsql:host=db.example;dbname=app;.\n\nlibpq then used its default mode, prefer. In this mode, libpq doesn't verify the certificate of the server, and connects without TLS when the server refuses TLS. An attacker on the network path between the application and PostgreSQL could refuse TLS or present any certificate. They then got the password of the database and could read and change the session data. Doctrine DBAL keeps these options for the same URL, so the connections of the application looked protected.\n\nApplications are affected when they configure PdoSessionHandler with a PostgreSQL URL that sets these options, for example with framework.session.handler_id: '%env(DATABASE_URL)%'.\n\nPdoSessionHandler now keeps the sslmode, sslrootcert, sslcert, sslkey, sslcrl and gssencmode options of PostgreSQL URLs, like Doctrine DBAL. A server that doesn't satisfy the requested mode now fails the connection.",
+    "publishedDate" : "2026-12-16T09:17:58.790",
+    "lastModifiedDate" : "2026-12-16T09:17:58.790",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00264,
+    "epssPercentile" : 0.19234,
+    "matchedKeywords" : [ "postgresql" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-151726"
+  }, {
+    "id" : "CVE-2026-151727",
+    "description" : "SVG set and animate elements change an attribute of their parent element, or of the element that their href targets. An animation whose attributeName is href sets the link of this element from its to, values or from attribute. These attributes hold no URL otherwise, so HtmlSanitizer applied no URL policy to them.\n\nSome applications allow the svg, a and set or animate elements, with the attributename and to or values attributes. There, <svg><a><set attributeName=\"href\" to=\"javascript:alert(1)\"/><text>click</text></a></svg> keeps its animation after sanitization. A click on the link runs the script in the origin of the page. The allowed link schemes and hosts are bypassed too. An animation on an <image> element can also load a URL outside the allowed media hosts.\n\nThe attributename attribute is now dropped when its value is href or xlink:href. The animation then has no target. Other animations are kept.",
+    "publishedDate" : "2026-12-16T09:17:58.920",
+    "lastModifiedDate" : "2026-12-16T09:17:58.920",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00725,
+    "epssPercentile" : 0.55784,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-151727"
+  }, {
+    "id" : "CVE-2026-151732",
+    "description" : "Since Symfony 7.4, HtmlSanitizer uses the native HTML5 parser of PHP 8.4 and higher. This parser calls the SVG link attribute xlink:href. This name wasn't in the list of URL attributes, so no URL policy applied to it. MastermindsParser, the parser of Symfony 7.4 on lower PHP versions, calls the same attribute href, so the URL policy applies there.\n\nWhen an application allows the svg element and the xlink:href attribute, <svg><a xlink:href=\"javascript:alert(1)\"> is kept as is. A click on the link runs the script in the origin of the page. The allowed link schemes and hosts are bypassed too.\n\nxlink:href is now sanitized like href.",
+    "publishedDate" : "2026-12-16T09:17:59.703",
+    "lastModifiedDate" : "2026-12-16T09:17:59.703",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00725,
+    "epssPercentile" : 0.55784,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-151732"
+  }, {
+    "id" : "CVE-2026-151734",
+    "description" : "Since Symfony 7.1, the keep_as_list option of CollectionType renumbers the entries of a submitted collection. ResizeFormListener replaced the entries from the first misplaced one with new forms built after the submission. These forms weren't submitted, so the validator skipped them. Their transformation errors and extra fields were lost too, and isValid() returned true.\n\nThe client chooses which entries are misplaced. For example, it can submit links[1] without links[0] when allow_add is enabled, or leave out an entry when allow_delete is enabled. The constraints of entry_options and of the fields of the entries then don't run. For example, [1 => 'javascript:alert(1)'] passes a Url constraint that only allows https, and gets stored. The constraints of the data class and the All constraints of the collection still run.\n\nResizeFormListener now renames the submitted entries instead of replacing them. The entries keep their submitted data, errors and children, and the validator checks them.",
+    "publishedDate" : "2026-12-16T09:17:59.990",
+    "lastModifiedDate" : "2026-12-16T09:17:59.990",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00653,
+    "epssPercentile" : 0.5292,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-151734"
+  }, {
+    "id" : "CVE-2026-132135",
+    "description" : "Stored cross-site scripting (XSS) in the Maven AGI chatbot integrated into the Clio dashboard. An attacker with an authenticated Clio account could attach PDF files containing embedded JavaScript code to the chat. The service does not properly sanitize active content in these files and serves them through blob URLs on the chat.onmaven.app domain, so the embedded code could be executed in the browser of a victim who views the PDF.",
+    "publishedDate" : "2026-12-16T10:17:48.560",
+    "lastModifiedDate" : "2026-12-16T10:17:48.560",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-132135"
+  }, {
+    "id" : "CVE-2026-123778",
+    "description" : "org.apache.wicket.markup.html.form.AutoLabelResolver, which handles labels declared with wicket:for, reads css class names from the resource bundle keys AutoLabel.CSS.error, AutoLabel.CSS.required and AutoLabel.CSS.disabled and writes them into single-quoted JavaScript string literals without escaping them. AutoLabelResolver.AutoLabelMarker#updateFrom() emits that JavaScript during an Ajax request whenever the validity, required state or enabled state of a labelled form component changes, as happens when a form submitted through Ajax fails validation. In org.apache.wicket:wicket-extensions, org.apache.wicket.extensions.ajax.AjaxFileDropBehavior writes the css class it reads from AjaxFileDropBehavior.CSS.dragover into a string literal in the JavaScript it renders with the page for the drop zone, also without escaping it. A value containing a single quote ends the literal, and what follows is executed as script in the application's origin.\n\nThese two places were not covered by the earlier fix for resource bundle texts written into generated JavaScript, so releases that contain that fix are still affected.\n\nAn application is affected where a party other than the developer can influence the text it resolves for one of these keys, for instance through a custom IStringResourceLoader backed by a database or a content management system, or a translation workflow that accepts outside contributions. The resource bundles shipped with Wicket contain plain class names. The class attribute AutoLabelResolver writes on the label when the page is rendered is escaped and is not affected.\n\nThis issue affects Apache Wicket: from 10.0.0 through 10.12.0, and 11.0.0. Older, unsupported releases from 6.13.0 onwards are also affected. Users are recommended to upgrade to version 10.13.0 or 11.1.0, which fix the issue.",
+    "publishedDate" : "2026-12-16T11:17:46.753",
+    "lastModifiedDate" : "2026-12-16T11:17:46.900",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-123778"
+  }, {
+    "id" : "CVE-2026-143880",
+    "description" : "Improper neutralization of special elements used in XML in Apache Wicket.\n\norg.apache.wicket.protocol.ws.api.WebSocketResponse, the response Wicket uses while it processes a native WebSocket message or push, implements sendRedirect(String) by sending an ajax-response envelope that carries the redirect URL in a CDATA section, and it writes the URL as it is. A URL containing the sequence ]]> ends the CDATA section early, and what follows is read as further elements of the envelope. The Wicket JavaScript client processes every ajax-response it receives over a WebSocket and executes header contributions and priority evaluations before it acts on the redirect, so injected elements run script in the application's origin, even when the redirect target itself has been validated.\n\nAn application is affected where, while handling a WebSocket message or push, it redirects to a URL string it has built itself, through RedirectToUrlException, RedirectRequestHandler or WebResponse#sendRedirect(String), and that string contains data an attacker can influence that has not been URL-encoded. URLs Wicket generates, for example through setResponsePage or urlFor with PageParameters, are percent-encoded and cannot contain the sequence. A redirect during an ordinary Ajax request is not affected: org.apache.wicket.protocol.http.servlet.ServletWebResponse writes the same envelope but also sends the URL in the Ajax-Location header, which the Wicket client follows without processing the body.\n\nAs a workaround, URL-encode any data the application inserts into a redirect URL.\n\nThis issue affects Apache Wicket: from 10.0.0 through 10.12.0, and 11.0.0. Older, unsupported releases from 7.2.0 onwards are also affected.\n\nUsers are recommended to upgrade to version 10.13.0 or 11.1.0, which fix the issue.",
+    "publishedDate" : "2026-12-16T11:17:48.617",
+    "lastModifiedDate" : "2026-12-16T11:17:48.740",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-143880"
+  }, {
+    "id" : "CVE-2026-145855",
+    "description" : "Deserialization of untrusted data in Apache Wicket.\n\norg.apache.wicket.pageStore.DiskPageStore, the persistent store in the default page manager, records the sessions it holds in a file named DiskPageStoreIndex, in the folder it keeps under StoreSettings#getFileStoreFolder(). The index is written when the application is destroyed and read back when the store is created again, on the first request after the application starts. DiskPageStore reads it with a plain java.io.ObjectInputStream and no restriction on the classes it may contain, so any Serializable class on the application's classpath that the file names is instantiated, and its deserialization methods run, before the content is found not to be an index. Page store encryption, enabled with StoreSettings#setEncrypted(true), applies to the pages DiskPageStore holds but not to the index, which is neither encrypted nor authenticated.\n\nAn application is affected only where page store encryption is enabled, which is not the default, and a party it does not trust can write to the page store folder. Without encryption the page store is trusted storage that no such party may write to, and the index adds nothing to what writing the stored pages already allows. With encryption, a modified or substituted page fails to decrypt and is never deserialized, so the index is the one way left for such a party to choose data the application deserializes. The index is replaced whenever the application shuts down cleanly, and a planted file takes effect when the application is next started. What can be achieved then depends on the classes on the application's classpath; with a suitable deserialization gadget chain it can lead to execution of code as the user running the application. On 10.x the default page store crypter, DefaultCrypter, is not authenticated and does not make stored pages tamper-evident in the first place, so there the issue matters to applications that configured an authenticated crypter such as GCMSIVCrypter. Applications whose page manager uses a persistent store other than DiskPageStore are not affected.\n\nThis issue affects Apache Wicket: from 10.0.0 through 10.12.0, and 11.0.0. Older, unsupported releases from 9.13.0 onwards are also affected. Users are recommended to upgrade to version 10.13.0 or 11.1.0, which fix the issue.",
+    "publishedDate" : "2026-12-16T11:17:49.763",
+    "lastModifiedDate" : "2026-12-16T11:17:49.930",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-145855"
+  }, {
+    "id" : "CVE-2026-152713",
+    "description" : "Malformed UTF-8 in the text of an event can make the pages that render its .ics link end with a fatal error. 74 consecutive UTF-8 continuation bytes (0x80 to 0xBF) in the title, description, location, URL or reminder description are enough. Each render then uses the whole memory_limit and about 3 seconds of CPU. When the text is stored, the page stays broken for every visitor until the event is fixed.\n\nIcsBuilder::fold() cuts the long lines of an ICS file with mb_strcut(). In a run of 74 or more continuation bytes, mb_strcut() returns an empty chunk. The loop then never advanced, and appended line breaks until PHP ran out of memory.\n\nApplications are not affected when malformed UTF-8 can't reach the event. For example, a Length constraint refuses it, and PostgreSQL or MySQL in strict mode refuse to store it.\n\nMalformed UTF-8 is now replaced before the line is folded.",
+    "publishedDate" : "2026-12-16T11:17:56.353",
+    "lastModifiedDate" : "2026-12-16T11:17:56.353",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "matchedKeywords" : [ "postgresql" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-152713"
+  }, {
+    "id" : "CVE-2026-152720",
+    "description" : "The JavaScript URL generator of symfony/ux-router puts the values of host parameters into the generated URL without checking them. The requirement of a host parameter, [^.]+ by default, accepts characters like /, #, ? and @. With the host {tenant}.example.com, the value evil．example# gives //evil．example#.example.com/, which browsers send to evil.example. Unicode full stops like ． and 。 work too, since IDNA maps them to ..\n\nApplications are exposed when untrusted values reach the host parameters of path() or url(), for example when they pass the query string of the page. A link or a redirect then goes to a host that the attacker chooses. A fetch() of the generated URL also sends the request to that host.\n\npath() and url() now throw an InvalidParameterError when a host parameter contains a character that is forbidden in a host. Symfony's UrlGenerator does the same since CVE-2026-133754. These characters are C0 controls, space, #, %, /, :, <, >, ?, @, [, \\, ], ^, |, DEL and the Unicode full stops. Host parameters can still be an IPv6 literal like [::1], but they can't contain a port anymore.\n\nThe fix is in the JavaScript of the package. Applications that build their assets, with Webpack Encore or with asset-map:compile, need to build them again after upgrading.",
+    "publishedDate" : "2026-12-16T11:17:57.407",
+    "lastModifiedDate" : "2026-12-16T11:17:57.407",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-152720"
+  }, {
+    "id" : "CVE-2026-152721",
+    "description" : "The JavaScript URL generator of symfony/ux-router can return a path that starts with //, which browsers read as a URL to another host. This happens on a route that starts with a parameter whose requirement accepts /, like /{path} with .+:\n\npath('app_page', {path: '/evil.example'})  =>  //evil.example\n\nApplications are exposed when untrusted values reach these parameters, for example when they pass the query string of the page to path() or url(). A link or a redirect then goes to a host that the attacker chooses. A fetch() of the generated path also sends the request to that host.\n\nThe generator now encodes the leading // of a path as /%2F, like Symfony's UrlGenerator does since CVE-2026-133746. A relative path that starts with \\, a space or a control character now starts with ./. Browsers read a leading \\ as / and ignore leading spaces. Since symfony/ux#4390, the generator also rejects parameters that add a . or .. segment to the path. Browsers resolve such segments even when they are encoded as %2E.\n\nThe fix is in the JavaScript of the package. Applications that build their assets, with Webpack Encore or with asset-map:compile, need to build them again after upgrading.",
+    "publishedDate" : "2026-12-16T11:17:57.567",
+    "lastModifiedDate" : "2026-12-16T11:17:57.567",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-152721"
+  }, {
+    "id" : "CVE-2026-152729",
+    "description" : "The fix for CVE-2026-55877 (GHSA-6v8j-33hc-mv84) sanitizes the SVG of icons before they are rendered inline. An icon file can declare entities in its DOCTYPE. The sanitizer checked attribute values with these entities replaced, but wrote their references out as they were. Browsers then read the references with the entities of HTML. This bypasses the href check of the sanitizer added for CVE-2026-55877.\n\nFor example, the sanitizer checked the link of this file as the relative URL javascriptalert(1), while browsers read it as javascript:alert(1):\n\n<!DOCTYPE svg [<!ENTITY colon \"\">]>\n<svg xmlns=\"http://www.w3.org/2000/svg\"><a href=\"javascript&colon;alert(1)\"><path d=\"M0 0h24v24H0z\"/></a></svg>\n\nThe script runs when a visitor clicks the icon. On 3.x, the same trick also works with the attributeName of animations, like xlink&colon;href, which then sets a javascript: URL on a link.\n\nApplications are exposed when an attacker can influence the icon files they render, in icon_dir or in a local icon set. Icons of the Iconify API are not affected, since their body can't declare entities.\n\nThe sanitizer now replaces references to entities in attribute values with their value, and removes references to entities in text.\n\nIcons rendered before the upgrade stay in the .ux_icons.cache pool. Clear it after upgrading with bin/console cache:pool:clear .ux_icons.cache.",
+    "publishedDate" : "2026-12-16T11:17:58.727",
+    "lastModifiedDate" : "2026-12-16T11:17:58.727",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-152729"
+  }, {
+    "id" : "CVE-2026-152730",
+    "description" : "The fix for CVE-2026-55877 (GHSA-6v8j-33hc-mv84) sanitizes the SVG of icons before they are rendered inline. The sanitizer removed a list of dangerous elements, like <script> or <foreignObject>, and kept any other element. Elements like <frame src=\"javascript:...\">, <base> or <noscript> do nothing inside SVG, but some pages turn them into HTML elements. This bypasses the sanitizer added for CVE-2026-55877 in three ways:\n- When Idiomorph morphs a page, it recreates some elements with document.createElement(), which gives HTML elements. This happens to an element that contains an id that is also in the old content. LiveComponent morphs components this way on re-render since 3.5.0, and so does Turbo 8. A component that swaps two icons sharing an id can then run the javascript: URL of a <frame> element.\n- When ux_icon() is rendered inside a <noscript> element, the </noscript> of the icon ends this element. A <base> element that follows then changes where the relative URLs of the page lead, like the ones of scripts.\n- On 3.x, the sanitizer kept the xmlns attribute of elements and wrote elements without their prefix. An icon could then make XHTML the default namespace of its elements, like <base>. This matters where icons are parsed as XML, like in the Google Maps bridge of ux-map.\n\nApplications are exposed when an attacker can influence the SVG of the icons they render, in one of the cases above. The sources of icons are the same as for CVE-2026-55877, like local icon files and the responses of the Iconify API.\n\nThe sanitizer now keeps only the SVG elements that icons need, and removes any other element. This allowlist keeps every element used by popular Iconify sets, like mdi, lucide, tabler or heroicons. On 3.x, the sanitizer also removes default namespaces other than SVG. On 2.x, it refuses icons that have a < in the URI of a namespace, since this URI is written as is.\n\nIcons rendered before the upgrade stay in the .ux_icons.cache pool. Clear it after upgrading with bin/console cache:pool:clear .ux_icons.cache.",
+    "publishedDate" : "2026-12-16T11:17:58.940",
+    "lastModifiedDate" : "2026-12-16T11:17:58.940",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-152730"
+  }, {
+    "id" : "CVE-2026-152733",
+    "description" : "When a LiveAction or a LiveListener returns a redirect, the JavaScript controller of symfony/ux-live-component navigates to its Location header. It didn't check the scheme of that URL, so a javascript: URL ran in the page. A browser refuses such a URL in the Location header of a real redirect. Here, the controller does the navigation in JavaScript, so the script runs.\n\nApplications are affected when a live action redirects to a URL that a user can influence, for example return $this->redirect($this->returnUrl) with a writable or URL-bound LiveProp. In a classic controller, this is an open redirect. In a live component, an attacker can run JavaScript in the session of the user who uses the component.\n\nThe controller now follows a redirect only when its target is an HTTP or HTTPS URL, relative URLs included. Otherwise, it throws an error.\n\nThe fix is in the JavaScript of the package. Applications that build their assets, with Webpack Encore or with asset-map:compile, need to build them again after upgrading.",
+    "publishedDate" : "2026-12-16T11:17:59.400",
+    "lastModifiedDate" : "2026-12-16T11:17:59.400",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-152733"
+  }, {
+    "id" : "CVE-2026-152734",
+    "description" : "When the response to a live request isn't a component, LiveComponent shows its body in an error modal. This modal is enabled by default, also in production. The modal wrote the body in an iframe that has the origin of the page. It parsed the body as HTML whatever the Content-Type of the response was. A browser displays a text/plain or JSON response, or an attachment, as text. The modal parsed them as HTML instead, and their scripts could reach the page through parent.\n\nAn attacker can then run JavaScript in the session of another user. The application must answer a live request with such a response and quote text typed by the attacker in it. For example, a listener can send exception messages as text/plain to avoid XSS, like the example listener of the Symfony documentation does. A LiveAction can also return a plain Response. The victim has to trigger the request, or to open a page that sends it by itself, like a lazy component or a poll.\n\nThe error modal now parses a response as HTML only when it's a text/html response of the origin of the page, and not an attachment. It displays any other response as text. This includes HTML pages that come from another origin or from a data: URL.",
+    "publishedDate" : "2026-12-16T11:17:59.577",
+    "lastModifiedDate" : "2026-12-16T11:17:59.577",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-152734"
+  }, {
+    "id" : "CVE-2026-136824",
+    "description" : "(Incomplete Internal State Distinction) vulnerability in Apache Tomcat when processing WebSocket messages using permessage-deflate and a message is received for which the application has not configured a handler.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.29, from 10.1.0-M1 through 10.1.62, from 9.0.0.M1 through 9.0.124.\n\n\n\nThe following versions were EOL at the time the CVE was created but are \nknown to be affected: from 8.5.0 through 8.5.100, from 7.0.56 through 7.0.109. Older unsupported versions may also be affected.\n\n\n\nUsers are recommended to upgrade to version 11.0.30, 10.1.63, 9.0.125, which fix the issue.",
+    "publishedDate" : "2026-12-16T14:20:00.453",
+    "lastModifiedDate" : "2026-12-16T14:20:00.453",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "matchedKeywords" : [ "tomcat" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-136824"
+  }, {
+    "id" : "CVE-2026-141107",
+    "description" : "In Eclipse GLSP, the `@eclipse-glsp/client` package in stable versions `0.8.0` through `2.8.0` inserts suggestion labels, icon class strings, and validation messages into the DOM using `innerHTML`. If an attacker can influence diagram data or server responses containing those values, opening the auto-complete palette or displaying a validation result may execute attacker-supplied JavaScript in the editor's origin.",
+    "publishedDate" : "2026-12-16T15:17:56.097",
+    "lastModifiedDate" : "2026-12-16T15:17:56.097",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-141107"
+  }, {
+    "id" : "CVE-2026-122035",
+    "description" : "Incorrect authorization in Kong Mesh on Kubernetes allows a user who can create a policy in one namespace to apply it to workloads in another namespace in the same zone without access to that namespace.",
+    "publishedDate" : "2026-12-16T16:18:51.750",
+    "lastModifiedDate" : "2026-12-16T16:18:51.750",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "matchedKeywords" : [ "kubernetes" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-122035"
   } ]
 }
