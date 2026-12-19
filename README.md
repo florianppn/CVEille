@@ -9,18 +9,18 @@ Veille quotidienne automatisée sur les vulnérabilités CVE ciblant les technol
 <!-- CVEILLE_SUMMARY_START -->
 ### Top 8 des menaces les plus dangereuses et prioritaires
 
-> **Dernière synchronisation** : `2026-12-18T11:49:49.759262882Z`
+> **Dernière synchronisation** : `2026-12-19T12:37:44.406201646Z`
 
 | CVE ID | Sévérité | CVSS | EPSS | KEV | Stack | Description |
 |---|---|---|---|---|---|---|
+| [CVE-2026-155117](https://nvd.nist.gov/vuln/detail/CVE-2026-155117) | `HIGH` | 7.8 | N/A | **OUI** | `npm` | A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel M... |
 | [CVE-2026-85282](https://nvd.nist.gov/vuln/detail/CVE-2026-85282) | `CRITICAL` | 10.0 | 0.6% | Non | `javascript, node.js` | Enclave is a secure JavaScript sandbox designed for safe AI agent code exec... |
 | [CVE-2026-85283](https://nvd.nist.gov/vuln/detail/CVE-2026-85283) | `CRITICAL` | 10.0 | 0.8% | Non | `javascript, node.js` | Enclave is a secure JavaScript sandbox designed for safe AI agent code exec... |
+| [CVE-2026-155120](https://nvd.nist.gov/vuln/detail/CVE-2026-155120) | `CRITICAL` | 10.0 | N/A | Non | `npm` | A command injection vulnerability in the NuPoint Unified Messaging (NPM) co... |
+| [CVE-2026-155121](https://nvd.nist.gov/vuln/detail/CVE-2026-155121) | `CRITICAL` | 10.0 | N/A | Non | `npm` | A command injection vulnerability in the NuPoint Unified Messaging (NPM) co... |
 | [CVE-2026-133354](https://nvd.nist.gov/vuln/detail/CVE-2026-133354) | `CRITICAL` | 9.9 | 0.7% | Non | `kubernetes` | A privilege escalation flaw was found in OpenShift Operator Lifecycle Manag... |
 | [CVE-2026-136558](https://nvd.nist.gov/vuln/detail/CVE-2026-136558) | `CRITICAL` | 9.9 | 1.3% | Non | `kubernetes` | Incorrect authorization in Microsoft Azure Kubernetes Service allows an aut... |
 | [CVE-2026-48739](https://nvd.nist.gov/vuln/detail/CVE-2026-48739) | `CRITICAL` | 9.9 | 0.9% | Non | `docker` | Coolify is an open-source and self-hostable tool for managing servers, appl... |
-| [CVE-2026-59737](https://nvd.nist.gov/vuln/detail/CVE-2026-59737) | `CRITICAL` | 9.9 | 0.9% | Non | `docker` | Coolify is an open-source and self-hostable tool for managing servers, appl... |
-| [CVE-2026-136494](https://nvd.nist.gov/vuln/detail/CVE-2026-136494) | `CRITICAL` | 9.9 | 1.0% | Non | `postgresql` | PostgreSQL Anonymizer contains a vulnerability that allows any login role t... |
-| [CVE-2026-136498](https://nvd.nist.gov/vuln/detail/CVE-2026-136498) | `CRITICAL` | 9.9 | 0.9% | Non | `postgresql` | PostgreSQL Anonymizer provides SECURITY DEFINER functions, owned by the rol... |
 
 *Données détaillées historisées chaque jour dans [`data/`](data/) • Alimenté par NVD 2.0, CISA KEV & EPSS*
 <!-- CVEILLE_SUMMARY_END -->
