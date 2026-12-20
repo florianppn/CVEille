@@ -9,15 +9,15 @@ Veille quotidienne automatisée sur les vulnérabilités CVE ciblant les technol
 <!-- CVEILLE_SUMMARY_START -->
 ### Top 8 des menaces les plus dangereuses et prioritaires
 
-> **Dernière synchronisation** : `2026-12-19T12:37:44.406201646Z`
+> **Dernière synchronisation** : `2026-12-20T11:25:51.119132293Z`
 
 | CVE ID | Sévérité | CVSS | EPSS | KEV | Stack | Description |
 |---|---|---|---|---|---|---|
-| [CVE-2026-155117](https://nvd.nist.gov/vuln/detail/CVE-2026-155117) | `HIGH` | 7.8 | N/A | **OUI** | `npm` | A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel M... |
+| [CVE-2026-155117](https://nvd.nist.gov/vuln/detail/CVE-2026-155117) | `HIGH` | 7.8 | 0.6% | **OUI** | `npm` | A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel M... |
 | [CVE-2026-85282](https://nvd.nist.gov/vuln/detail/CVE-2026-85282) | `CRITICAL` | 10.0 | 0.6% | Non | `javascript, node.js` | Enclave is a secure JavaScript sandbox designed for safe AI agent code exec... |
 | [CVE-2026-85283](https://nvd.nist.gov/vuln/detail/CVE-2026-85283) | `CRITICAL` | 10.0 | 0.8% | Non | `javascript, node.js` | Enclave is a secure JavaScript sandbox designed for safe AI agent code exec... |
-| [CVE-2026-155120](https://nvd.nist.gov/vuln/detail/CVE-2026-155120) | `CRITICAL` | 10.0 | N/A | Non | `npm` | A command injection vulnerability in the NuPoint Unified Messaging (NPM) co... |
-| [CVE-2026-155121](https://nvd.nist.gov/vuln/detail/CVE-2026-155121) | `CRITICAL` | 10.0 | N/A | Non | `npm` | A command injection vulnerability in the NuPoint Unified Messaging (NPM) co... |
+| [CVE-2026-155120](https://nvd.nist.gov/vuln/detail/CVE-2026-155120) | `CRITICAL` | 10.0 | 2.4% | Non | `npm` | A command injection vulnerability in the NuPoint Unified Messaging (NPM) co... |
+| [CVE-2026-155121](https://nvd.nist.gov/vuln/detail/CVE-2026-155121) | `CRITICAL` | 10.0 | 5.3% | Non | `npm` | A command injection vulnerability in the NuPoint Unified Messaging (NPM) co... |
 | [CVE-2026-133354](https://nvd.nist.gov/vuln/detail/CVE-2026-133354) | `CRITICAL` | 9.9 | 0.7% | Non | `kubernetes` | A privilege escalation flaw was found in OpenShift Operator Lifecycle Manag... |
 | [CVE-2026-136558](https://nvd.nist.gov/vuln/detail/CVE-2026-136558) | `CRITICAL` | 9.9 | 1.3% | Non | `kubernetes` | Incorrect authorization in Microsoft Azure Kubernetes Service allows an aut... |
 | [CVE-2026-48739](https://nvd.nist.gov/vuln/detail/CVE-2026-48739) | `CRITICAL` | 9.9 | 0.9% | Non | `docker` | Coolify is an open-source and self-hostable tool for managing servers, appl... |

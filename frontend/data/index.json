@@ -1,39 +1,39 @@
 {
-  "lastSync" : "2026-12-19T12:37:44.289260774Z",
-  "newToday" : 78,
+  "lastSync" : "2026-12-20T11:25:51.050140901Z",
+  "newToday" : 32,
   "stats" : {
-    "totalTracked" : 562,
+    "totalTracked" : 544,
     "criticalCount" : 50,
-    "highCount" : 143,
-    "mediumCount" : 235,
-    "lowCount" : 19,
+    "highCount" : 134,
+    "mediumCount" : 228,
+    "lowCount" : 17,
     "kevCount" : 1,
-    "alertCount" : 162,
+    "alertCount" : 156,
     "avgEpss" : 0.006,
     "severityDistribution" : {
       "CRITICAL" : 50,
-      "HIGH" : 143,
-      "MEDIUM" : 235,
-      "LOW" : 19
+      "HIGH" : 134,
+      "MEDIUM" : 228,
+      "LOW" : 17
     },
     "topTechnologies" : {
-      "javascript" : 223,
-      "node.js" : 85,
+      "javascript" : 221,
       "java" : 76,
+      "node.js" : 70,
       "docker" : 38,
       "kubernetes" : 32,
       "nginx" : 29,
       "tomcat" : 24,
       "postgresql" : 24,
       "keycloak" : 23,
-      "npm" : 14,
+      "npm" : 13,
       "spring" : 11,
       "jackson" : 4,
       "hibernate" : 3,
       "typescript" : 2,
       "log4j" : 1
     },
-    "lastSyncTimestamp" : "2026-12-19T12:37:44.406201646Z"
+    "lastSyncTimestamp" : "2026-12-20T11:25:51.119132293Z"
   },
   "cves" : [ {
     "id" : "CVE-2026-155117",
@@ -51,6 +51,8 @@
       "requiredAction" : "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "knownRansomwareCampaignUse" : "Unknown"
     },
+    "epssScore" : 0.00601,
+    "epssPercentile" : 0.50332,
     "matchedKeywords" : [ "npm" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
@@ -88,6 +90,8 @@
     "cvssScore" : 10.0,
     "severity" : "CRITICAL",
     "inKev" : false,
+    "epssScore" : 0.02405,
+    "epssPercentile" : 0.84953,
     "matchedKeywords" : [ "npm" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-155120"
@@ -99,6 +103,8 @@
     "cvssScore" : 10.0,
     "severity" : "CRITICAL",
     "inKev" : false,
+    "epssScore" : 0.05255,
+    "epssPercentile" : 0.92934,
     "matchedKeywords" : [ "npm" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-155121"
@@ -461,6 +467,8 @@
     "cvssScore" : 9.8,
     "severity" : "CRITICAL",
     "inKev" : false,
+    "epssScore" : 0.02011,
+    "epssPercentile" : 0.81942,
     "matchedKeywords" : [ "java" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-128971"
@@ -472,6 +480,8 @@
     "cvssScore" : 9.8,
     "severity" : "CRITICAL",
     "inKev" : false,
+    "epssScore" : 0.04972,
+    "epssPercentile" : 0.92608,
     "matchedKeywords" : [ "npm" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-155119"
@@ -483,6 +493,8 @@
     "cvssScore" : 9.8,
     "severity" : "CRITICAL",
     "inKev" : false,
+    "epssScore" : 0.00879,
+    "epssPercentile" : 0.60846,
     "matchedKeywords" : [ "java" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-155221"
@@ -1027,6 +1039,8 @@
     "cvssScore" : 8.8,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00584,
+    "epssPercentile" : 0.49432,
     "matchedKeywords" : [ "kubernetes" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-155660"
@@ -1038,6 +1052,8 @@
     "cvssScore" : 8.8,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00424,
+    "epssPercentile" : 0.38393,
     "matchedKeywords" : [ "tomcat" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-155808"
@@ -1049,6 +1065,8 @@
     "cvssScore" : 8.8,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.0069,
+    "epssPercentile" : 0.54498,
     "matchedKeywords" : [ "tomcat" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-155809"
@@ -1141,17 +1159,6 @@
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-124042"
-  }, {
-    "id" : "CVE-2026-145556",
-    "description" : "SiYuan before 3.9.0-alpha.14 contains a stored cross-site scripting vulnerability in the Inbox dock that allows attackers to inject script through unsanitized shorthandTitle, shorthandURL and shorthandDesc fields of clipped entries. Attackers controlling a web page title or URL can execute JavaScript in the SiYuan renderer when victims clip and open the entry, then use the kernel API to read and modify notes and files.",
-    "publishedDate" : "2026-12-05T14:17:18.580",
-    "lastModifiedDate" : "2026-12-05T14:17:18.740",
-    "cvssScore" : 8.1,
-    "severity" : "HIGH",
-    "inKev" : false,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : true,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-145556"
   }, {
     "id" : "CVE-2026-59972",
     "description" : "unzipper is a cross-platform Node.js ZIP extraction library using streams. Prior to 0.12.4, lib/extract.js and lib/Open/directory.js check extraction paths using a string prefix rather than a directory boundary. A crafted ZIP entry can escape into a sibling directory whose name shares the extraction root's prefix, allowing files to be written outside the intended directory. The bypass is distinct from classic traversal blocked by the earlier mitigation and can overwrite application files or affect later execution where those files are used. This vulnerability is fixed in 0.12.4.",
@@ -1511,6 +1518,8 @@
     "cvssScore" : 7.8,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00314,
+    "epssPercentile" : 0.25796,
     "matchedKeywords" : [ "npm" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150112"
@@ -1548,6 +1557,8 @@
     "cvssScore" : 7.7,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00803,
+    "epssPercentile" : 0.58489,
     "matchedKeywords" : [ "npm" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-155116"
@@ -1577,61 +1588,6 @@
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-151424"
-  }, {
-    "id" : "CVE-2026-137980",
-    "description" : "undici is an HTTP client for Node.js. In versions 7.0.0 through 7.30.3 and 8.0.0 through 8.14.0, the built-in cache stores, MemoryCacheStore and SqliteCacheStore, count response body bytes against their byte limits but hold each delivered body chunk as a separate Buffer, so a malicious or compromised origin can send a cacheable response framed as a very large number of tiny chunks, for example one million one-byte HTTP/1.1 chunks, whose per-object overhead is not bounded by those limits. With MemoryCacheStore a few concurrent such responses, each within the configured entry and total size limits, can exhaust the heap and terminate the process, and with SqliteCacheStore, whose default maximum entry size is 2 GB, a single response is enough. The application only needs to use the cache interceptor with either store and issue cacheable requests to the untrusted origin, which results in denial of service. The issue is fixed in undici 7.30.4 and 8.14.1, and users should upgrade to one of those versions or later. As a workaround, avoid using the cache interceptor with either built-in store for requests to untrusted origins.",
-    "publishedDate" : "2026-12-05T10:17:32.183",
-    "lastModifiedDate" : "2026-12-05T10:17:32.340",
-    "cvssScore" : 7.5,
-    "severity" : "HIGH",
-    "inKev" : false,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : true,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137980"
-  }, {
-    "id" : "CVE-2026-137987",
-    "description" : "undici is an HTTP client for Node.js. In versions 7.17.0 through 7.30.3 and 8.0.0 through 8.14.0, a malicious or compromised HTTP/2 origin can hold a request open without ever opening a stream, either by advertising a maximum of zero concurrent streams or while an extended CONNECT request such as a WebSocket handshake waits for the peer's settings, and then repeatedly send GOAWAY or close the connection. Each time, undici immediately reconnects and replays the held request without charging it against the existing replay budget, so the request never settles while the connection churn consumes CPU, and in one reproduction a single request opened thousands of sessions in under half a second. With undici 8.x defaults a plain WebSocket connection can negotiate HTTP/2 and reach this path, while on 7.x the WebSocket path requires the allowH2 option, and the impact is limited to the availability of the client process. The issue is fixed in undici 7.30.4 and 8.14.1, and users should upgrade to one of those versions or later. As a workaround, set allowH2 to false on the affected dispatcher to disable HTTP/2.",
-    "publishedDate" : "2026-12-05T10:17:32.413",
-    "lastModifiedDate" : "2026-12-05T10:17:32.550",
-    "cvssScore" : 7.5,
-    "severity" : "HIGH",
-    "inKev" : false,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : true,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137987"
-  }, {
-    "id" : "CVE-2026-138000",
-    "description" : "undici is an HTTP client for Node.js. In versions 8.12.0 through 8.14.0, when an application composes the retry interceptor outside an interceptor that normalizes request headers, such as dns, cache, or deduplicate, and passes request headers as an array of name and value pairs, an origin that sends part of a resumable response body and then closes the connection makes the retry interceptor rebuild the request headers for a byte-range resume. The resume logic reads every header array as a flat name and value list, so it throws an uncaught TypeError inside the retry timer and terminates the Node.js process. The attacker only needs to control the response, which results in denial of service of the client process. The 7.x line is not affected. The issue is fixed in undici 8.14.1, and users should upgrade to 8.14.1 or later. As a workaround, pass request headers as an object or a flat name and value array instead of an array of pairs.",
-    "publishedDate" : "2026-12-05T10:17:32.583",
-    "lastModifiedDate" : "2026-12-05T10:17:32.723",
-    "cvssScore" : 7.5,
-    "severity" : "HIGH",
-    "inKev" : false,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : true,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-138000"
-  }, {
-    "id" : "CVE-2026-139829",
-    "description" : "undici is an HTTP client for Node.js. In versions 7.0.0 through 7.30.3 and 8.0.0 through 8.14.0, when an application uses the stream API with a Node.js Readable request body over HTTP/2, a server that starts a response and then destroys the HTTP/2 session while the upload is still pending causes a single request body error to reach the stream handler's error path twice. The second call clears the stored callback, so the response writable's error handler throws an uncaught TypeError that the application's callback and error handling never see, and the Node.js process exits. The attacker only needs to control the HTTP/2 server's behavior, and the application must use stream with a streaming request body that has not been fully sent when the response starts, while request, Buffer and generator bodies are not affected by the remote trigger. On the 6.x line the HTTP/2 client reports the session error first, so the remote trigger does not reach the crash. The issue is fixed in undici 7.30.4 and 8.14.1, and users should upgrade to one of those versions or later. As a workaround, use request instead of stream for streaming uploads to untrusted HTTP/2 servers, or send fully buffered request bodies.",
-    "publishedDate" : "2026-12-05T10:17:32.977",
-    "lastModifiedDate" : "2026-12-05T10:17:33.227",
-    "cvssScore" : 7.5,
-    "severity" : "HIGH",
-    "inKev" : false,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : true,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-139829"
-  }, {
-    "id" : "CVE-2026-141997",
-    "description" : "undici is an HTTP client for Node.js. In versions 6.26.0 through 6.29.1, 7.26.0 through 7.30.3, and 8.3.0 through 8.4.0, the HTTP/1.1 client asserts that the response parser is not paused when the connection ends, but the parser is paused whenever the application applies backpressure to a response body. A server that sends a response large enough to fill the body buffer and then closes or resets the connection triggers an AssertionError inside a socket event listener, outside any promise or error event the application can handle, so it becomes an uncaught exception and terminates the Node.js process. A malicious or compromised server reached through undici, including request and the global fetch, can crash the client with a single response regardless of the application's error handling. The issue is fixed in undici 6.29.2, 7.30.4, and 8.4.1, and users should upgrade to one of those versions or later. There is no workaround.",
-    "publishedDate" : "2026-12-05T10:17:34.210",
-    "lastModifiedDate" : "2026-12-05T10:17:34.357",
-    "cvssScore" : 7.5,
-    "severity" : "HIGH",
-    "inKev" : false,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : true,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-141997"
   }, {
     "id" : "CVE-2026-145589",
     "description" : "Crawl4AI before 0.9.6 declares a brotli>=1.1.0 dependency that permits, and its Docker image ships, brotli versions affected by CVE-2026-111497, an out-of-bounds write in the Brotli decoder. A malicious web server that Crawl4AI crawls can return a crafted Content-Encoding: br response that aiohttp decodes with the vulnerable brotli package, corrupting memory.",
@@ -2108,42 +2064,11 @@
     "cvssScore" : 7.5,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00462,
+    "epssPercentile" : 0.416,
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-96621"
-  }, {
-    "id" : "CVE-2026-139849",
-    "description" : "undici is an HTTP client for Node.js. In versions 6.14.0 through 6.29.1, 7.0.0 through 7.30.3, and 8.0.0 through 8.14.0, EnvHttpProxyAgent picks a direct or proxied route for each request from the HTTP_PROXY, HTTPS_PROXY, and NO_PROXY environment variables but applies the application's target TLS options on only one of those routes. Options passed as requestTls are dropped when a request goes direct, either because no proxy variable is set or because the host matches NO_PROXY, and options passed as connect are dropped when a request is tunnelled through a proxy, so the TLS connection to the target is made without the application's ca, checkServerIdentity, servername, client certificate, or rejectUnauthorized settings and silently falls back to the default trust store and hostname check. Because the deployment environment selects the route, the same code can enforce a private CA or certificate pinning in one environment and accept any publicly trusted certificate in another, letting an attacker who can present a publicly trusted certificate for the target host intercept connections the application expected to be pinned. The issue is fixed in undici 6.29.2, 7.30.4, and 8.14.1, and users should upgrade to one of those versions or later. As a workaround, pass the same target TLS options as both requestTls and connect, or use Agent or ProxyAgent explicitly instead of EnvHttpProxyAgent.",
-    "publishedDate" : "2026-12-05T10:17:33.450",
-    "lastModifiedDate" : "2026-12-05T10:17:33.590",
-    "cvssScore" : 7.4,
-    "severity" : "HIGH",
-    "inKev" : false,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-139849"
-  }, {
-    "id" : "CVE-2026-141996",
-    "description" : "undici is an HTTP client for Node.js. In versions 6.8.0 through 6.29.1, 7.0.0 through 7.30.3, and 8.0.0 through 8.14.0, the redirect interceptor builds each follow-up request from the options of the previous one and, on a cross-origin redirect, kept the TLS servername of the first request, so the redirect target's certificate was validated against the first host's name instead of its own. Applications are affected when they follow redirects with the redirect interceptor and the first request carries a servername, either passed as a request option or set by the dns interceptor composed outside the redirect interceptor, and requests sent through a ProxyAgent tunnel without requestTls are affected in the same way, while fetch is not affected. A party that holds a valid certificate for the first host and can intercept traffic to the redirect target can impersonate the target and read or modify the redirected request and its response. The issue is fixed in undici 6.29.2, 7.30.4, and 8.14.1, and users should upgrade to one of those versions or later. As a workaround, compose the dns interceptor inside the redirect interceptor and do not pass a servername on requests that follow redirects, or disable automatic redirects and follow them in application code.",
-    "publishedDate" : "2026-12-05T10:17:34.033",
-    "lastModifiedDate" : "2026-12-05T10:17:34.170",
-    "cvssScore" : 7.4,
-    "severity" : "HIGH",
-    "inKev" : false,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-141996"
-  }, {
-    "id" : "CVE-2026-133890",
-    "description" : "undici is an HTTP client for Node.js. In versions 7.30.1 through 7.30.3 and 8.12.2 through 8.14.0, the fix for the cross-origin redirect cache poisoning issues CVE-2026-109829 and CVE-2026-116592 stores a response only when every hop in the redirect history is on the cache key's origin, but each hop is recorded by resolving the request path against the origin, which misreads a path beginning with two slashes as a protocol-relative URL. A redirect to an attacker-controlled origin whose path starts with two slashes followed by the trusted host name is therefore recorded as a hop to the trusted origin, so the every-hop origin check passes. An attacker who controls the target of a redirect from a trusted URL, for example through an open redirect, can have their response cached under the trusted URL and served to later callers from the shared cache without either origin being contacted, and the same mis-recorded history lets a cross-origin 304 revalidate the trusted entry, with SqliteCacheStore entries surviving restarts. Applications are affected only when they compose the redirect and cache interceptors with a shared MemoryCacheStore or SqliteCacheStore. The issue is fixed in undici 7.30.4 and 8.14.1, and users should upgrade to one of those versions or later. As a workaround, use per-origin dispatchers and cache stores, or disable shared caching on redirect-capable requests.",
-    "publishedDate" : "2026-12-05T11:17:42.133",
-    "lastModifiedDate" : "2026-12-05T11:17:42.273",
-    "cvssScore" : 7.4,
-    "severity" : "HIGH",
-    "inKev" : false,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-133890"
   }, {
     "id" : "CVE-2026-143943",
     "description" : "An incomplete fix for CVE-2026-106072 in Node.js TLS hostname verification lets a certificate that only carries a DNS name authenticate an IPv6 endpoint. tls.checkServerIdentity() classifies a host as an IP address with net.isIP(), but a bracketed IPv6 literal such as [::1], which is what new URL().hostname returns, is never recognized as an IP, so it is matched against the certificate DNS names instead of its IP address SANs. A certificate containing a DNS name of [::1] and no IP address SAN is therefore accepted for that host, while the correct certificate carrying the IP address SAN is refused. An attacker able to present such a certificate, typically issued by a private or internal CA, can impersonate the IPv6 server to clients that pass the bracketed hostname to https.request() or tls.connect() and read or modify their traffic. This vulnerability affects Node.js 26.x, 24.x, and 22.x.",
@@ -2769,17 +2694,6 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-153332"
   }, {
-    "id" : "CVE-2026-129981",
-    "description" : "undici is an HTTP client for Node.js. In versions 7.17.0 through 7.30.3 and 8.0.0 through 8.14.0, when the cache interceptor is used with a shared cache and serves a response inside its stale-while-revalidate window, it revalidates the stored response in the background, and if that background 304 Not Modified carries an ETag that differs from the cached representation, undici reuses the stored body and binds it to the new validator and freshness lifetime instead of discarding it, unlike the synchronous revalidation path. A remote origin that answers the background conditional request this way makes the shared cache keep serving a stale representation to later callers, which on a shared cache holding per-caller or otherwise sensitive responses can disclose one caller's body to another and serve a body the origin has already replaced. Applications are affected only when a shared cache store is used and the origin returns a 304 with a mismatched ETag during background revalidation. The issue is fixed in undici 7.30.4 and 8.14.1, and users should upgrade to one of those versions or later. As a workaround, use a per-caller cache store for responses that are not safe to share, or mark such responses no-store or private so they are not retained in a shared cache.",
-    "publishedDate" : "2026-12-05T11:17:40.270",
-    "lastModifiedDate" : "2026-12-05T11:17:41.643",
-    "cvssScore" : 6.5,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-129981"
-  }, {
     "id" : "CVE-2026-145584",
     "description" : "Crawl4AI before 0.9.6 contains a denial of service vulnerability that allows authenticated API clients to stall the Docker server by setting fetch_ssl_certificate in crawl requests. SSLCertificate.from_url() runs blocking socket and TLS handshake calls on the single asyncio event loop, so crawls targeting unresponsive hosts freeze all requests, including health checks, for about 10 seconds each.",
     "publishedDate" : "2026-12-06T01:18:10.747",
@@ -3313,17 +3227,6 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137201"
   }, {
-    "id" : "CVE-2026-141423",
-    "description" : "The Like Button Rating ♥ LikeBtn plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'item[]' parameter in all versions up to, and including, 2.6.66 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The stored payload is delivered inside a javascript: href attribute where esc_attr() with double_encode=false preserves HTML numeric entities such as &#39; that the browser later decodes to a literal single quote, breaking out of the JavaScript string context. Successful exploitation additionally requires an action by an administrator — the attacker cannot trigger the vulnerability on their own.",
-    "publishedDate" : "2026-12-05T10:17:33.840",
-    "lastModifiedDate" : "2026-12-05T15:17:31.957",
-    "cvssScore" : 6.1,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-141423"
-  }, {
     "id" : "CVE-2026-145647",
     "description" : "Snipe-IT from 8.7.0 before 8.8.0 contains a DOM-based cross-site scripting vulnerability that allows unauthenticated attackers to execute JavaScript by injecting HTML through unescaped filter[] parameter names on advanced search listing pages. Attackers can deliver crafted links that break out of the data-field attribute in filter tags, running scripts in an admin's session to read data, modify users, or change permissions.",
     "publishedDate" : "2026-12-06T01:18:26.670",
@@ -3799,6 +3702,8 @@
     "cvssScore" : 6.1,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00242,
+    "epssPercentile" : 0.16078,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-155788"
@@ -3810,6 +3715,8 @@
     "cvssScore" : 6.1,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00194,
+    "epssPercentile" : 0.09156,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-155789"
@@ -3821,6 +3728,8 @@
     "cvssScore" : 6.1,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00194,
+    "epssPercentile" : 0.09157,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-155790"
@@ -3832,6 +3741,8 @@
     "cvssScore" : 6.1,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00242,
+    "epssPercentile" : 0.16078,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-155791"
@@ -3843,6 +3754,8 @@
     "cvssScore" : 6.1,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00242,
+    "epssPercentile" : 0.16079,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-155792"
@@ -3854,6 +3767,8 @@
     "cvssScore" : 6.1,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00194,
+    "epssPercentile" : 0.09156,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-155793"
@@ -3865,6 +3780,8 @@
     "cvssScore" : 6.1,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00378,
+    "epssPercentile" : 0.33608,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-155807"
@@ -3894,28 +3811,6 @@
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150605"
-  }, {
-    "id" : "CVE-2026-139839",
-    "description" : "undici is an HTTP client for Node.js. In versions 7.17.0 through 7.30.3 and 8.0.0 through 8.14.0, when a shared cache interceptor serves a stale entry inside its stale-while-revalidate window and revalidates it in the background, a 304 Not Modified response that adds a Vary field the stored response did not have is not treated as a change of representation. undici re-stores the old, unvaried body under the background caller's value of that header and marks it fresh, so later callers with that header value are served a body generated for a different request, possibly for another user or tenant, without the origin being contacted. Applications are affected only when they use a shared cache, the origin first returns a cacheable response without Vary and with stale-while-revalidate, and a later background 304 introduces Vary. This results in cross-user disclosure of cached responses. The issue is fixed in undici 7.30.4 and 8.14.1, and users should upgrade to one of those versions or later. As a workaround, use a private cache, disable stale-while-revalidate reuse for per-user resources, or make sure the origin sends the final Vary on the initial response.",
-    "publishedDate" : "2026-12-05T10:17:33.270",
-    "lastModifiedDate" : "2026-12-05T10:17:33.410",
-    "cvssScore" : 5.9,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-139839"
-  }, {
-    "id" : "CVE-2026-135194",
-    "description" : "undici is an HTTP client for Node.js. In versions 7.29.1 through 7.30.3 and 8.10.2 through 8.14.0, when a dispatcher is composed with the dump and retry interceptors and the application discards a response body with the documented dump method, a malicious or faulty server that announces a larger content-length than it sends, delivers a partial body, and closes the connection makes the abort reason get lost on the way to the retry handler, whose default retry function then throws while reading it. The throw surfaces as an error event on an internal client with no listener, so the Node.js process exits, and neither the application's try/catch nor the promise returned by request catches it. A remote, unauthenticated server can trigger this with a single response, which results in denial of service. The bug was introduced by the fix for CVE-2026-84947, and earlier releases and the 6.x line are not affected. The issue is fixed in undici 7.30.4 and 8.14.1, and users should upgrade to one of those versions or later. As a workaround, avoid composing the retry interceptor together with the dump interceptor on dispatchers whose response bodies are discarded, or pass a custom retry function that tolerates a non-object error.",
-    "publishedDate" : "2026-12-05T11:17:42.317",
-    "lastModifiedDate" : "2026-12-05T11:17:42.453",
-    "cvssScore" : 5.9,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-135194"
   }, {
     "id" : "CVE-2026-145586",
     "description" : "Crawl4AI before 0.9.6 Docker API server contains an information disclosure vulnerability that allows authenticated API clients to inherit another client's declarative hooks left attached to the shared pooled crawler. Attackers can crawl a URL they control after another client's hooked crawl to receive that client's Authorization headers and session cookies set via set_headers and add_cookies.",
@@ -4132,6 +4027,8 @@
     "cvssScore" : 5.8,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00766,
+    "epssPercentile" : 0.57269,
     "matchedKeywords" : [ "java" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-155222"
@@ -4187,17 +4084,6 @@
     "matchedKeywords" : [ "npm", "node.js" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150606"
-  }, {
-    "id" : "CVE-2026-145575",
-    "description" : "HAXcms Node.js 25.0.0 before 26.11.0 contains a stored cross-site scripting vulnerability that allows authenticated users with media upload permission to bypass the files/ HTML download guard using percent-encoded paths. Attackers can upload an HTML file containing script and send victims links like /files/evil%2ehtml, which are served inline as text/html, executing script in the HAXcms origin with the victim's session context.",
-    "publishedDate" : "2026-12-05T15:17:36.103",
-    "lastModifiedDate" : "2026-12-05T15:17:36.103",
-    "cvssScore" : 5.4,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-145575"
   }, {
     "id" : "CVE-2026-145772",
     "description" : "A weakness has been identified in elunez eladmin up to 2.7. Affected is the function getAdminFilePath/getFrontFilePath of the file GenUtil.java of the component eladmin-generator. This manipulation of the argument moduleName/path/apiPath causes path traversal. The attack may be initiated remotely. The exploit has been made available to the public and could be used for attacks. Upgrading to version 2.8 is able to address this issue. Patch name: 3f10d8eeb78c26fcb8eaf2c646a5655466ec9de0. You should upgrade the affected component.",
@@ -4687,6 +4573,8 @@
     "cvssScore" : 5.4,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00328,
+    "epssPercentile" : 0.27572,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-124707"
@@ -4698,6 +4586,8 @@
     "cvssScore" : 5.4,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00183,
+    "epssPercentile" : 0.07876,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-127271"
@@ -4709,20 +4599,11 @@
     "cvssScore" : 5.4,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00382,
+    "epssPercentile" : 0.34063,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150281"
-  }, {
-    "id" : "CVE-2026-145569",
-    "description" : "lockfile-lint-api 5.2.1 before 5.10.0 contains a validation bypass vulnerability in ValidatePackageNames.validate() that allows attackers to evade package name checks by using dot segments in resolved URLs. Attackers can submit a crafted lockfile declaring a trusted package name with a resolved path traversing to their own registry package, causing npm to install it instead.",
-    "publishedDate" : "2026-12-05T15:17:34.933",
-    "lastModifiedDate" : "2026-12-05T15:17:34.933",
-    "cvssScore" : 5.3,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "matchedKeywords" : [ "npm" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-145569"
   }, {
     "id" : "CVE-2026-145592",
     "description" : "Crawl4AI before 0.9.6 contains a server-side request forgery vulnerability in its Docker API server that allows API clients to bypass the egress check by supplying crawl URLs containing a userinfo part. Attackers can enable fetch_ssl_certificate so SSLCertificate.from_url() dials the userinfo host on port 443, reaching loopback and internal hosts for service discovery and certificate disclosure.",
@@ -4991,6 +4872,8 @@
     "cvssScore" : 5.3,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00583,
+    "epssPercentile" : 0.49393,
     "matchedKeywords" : [ "npm" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-155115"
@@ -5046,17 +4929,6 @@
     "matchedKeywords" : [ "kubernetes" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-153086"
-  }, {
-    "id" : "CVE-2026-139823",
-    "description" : "undici is an HTTP client for Node.js. In versions 7.0.0 through 7.30.3 and 8.0.0 through 8.14.0, the cache interceptor looks up and stores responses by the request's origin, method, and path, while undici sends an explicit Host request header to the server as given. When an application sends requests for several hosts to one origin by setting the Host header, a cacheable response for one host is stored under the shared origin key and served to a later request for a different host without that request reaching the server. This can disclose one host's response to callers of another, and lets a caller who controls the Host header of one request choose the response that other requests to the same origin and path receive. Applications are affected only when they use the cache interceptor and send requests whose Host header names a different authority than the request origin, and responses that include a Vary header on Host are not affected. The issue is fixed in undici 7.30.4 and 8.14.1, and users should upgrade to one of those versions or later and clear persistent cache stores populated before upgrading. As a workaround, do not use the cache interceptor on dispatchers that send an explicit Host header for a different host, use a separate dispatcher and cache store per host, or have the server send a Vary header on Host.",
-    "publishedDate" : "2026-12-05T10:17:32.753",
-    "lastModifiedDate" : "2026-12-05T10:17:32.920",
-    "cvssScore" : 4.8,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-139823"
   }, {
     "id" : "CVE-2026-143949",
     "description" : "An authorization bypass in Node.js net lets clients from blocked addresses reach a TCP server whose blockList stops being enforced after the server is transferred to a Worker. A net.Server created with the blockList option rejects listed peers in onconnection() before a socket is created or the connection event is emitted, but when a listening server is transferred with worker.postMessage(..., [server]), Server.prototype[kTransfer] copies the other construction-time options without the block list, and the server rebuilt in the receiving Worker has none. Every connection is then accepted, including from addresses the application explicitly blocked, and reaches the application's connection handler without any error or warning. An application that relies on blockList to restrict which network peers can connect therefore silently fails open once it moves its listening server to a Worker. This vulnerability affects Node.js 26.x and 24.x.",
@@ -5182,6 +5054,8 @@
     "cvssScore" : 4.7,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00402,
+    "epssPercentile" : 0.36328,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-155639"
@@ -5193,6 +5067,8 @@
     "cvssScore" : 4.7,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00402,
+    "epssPercentile" : 0.36327,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-155681"
@@ -5295,6 +5171,8 @@
     "cvssScore" : 4.4,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00168,
+    "epssPercentile" : 0.06086,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-124706"
@@ -5520,28 +5398,6 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-148626"
   }, {
-    "id" : "CVE-2026-144348",
-    "description" : "undici is an HTTP client for Node.js. In versions 5.16.0 through 6.29.1, 7.0.0 through 7.30.3, and 8.0.0 through 8.14.0, ProxyAgent adds the proxy credentials (from the auth or token options, or the username and password in the proxy URL) as a proxy-authorization entry directly on the headers object passed in its options instead of on a copy, so every other agent holding that same object sends those credentials to its own proxy. EnvHttpProxyAgent, available since 6.14.0, passes the same headers object to the agents it creates for HTTP_PROXY and HTTPS_PROXY, so when an application sets the headers option and the two variables name different proxies, one proxy receives the credentials meant for the other. The same happens when an application reuses one headers object across several ProxyAgent instances, letting the operator of one proxy capture credentials intended for another. Applications that do not set the headers option are not affected. The issue is fixed in undici 6.29.2, 7.30.4, and 8.14.1, and users should upgrade to one of those versions or later. As a workaround, give each ProxyAgent its own headers object, and with EnvHttpProxyAgent avoid the headers option when HTTP_PROXY and HTTPS_PROXY name different proxies and either one carries credentials.",
-    "publishedDate" : "2026-12-05T10:17:35.340",
-    "lastModifiedDate" : "2026-12-05T10:17:35.480",
-    "cvssScore" : 3.7,
-    "severity" : "LOW",
-    "inKev" : false,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-144348"
-  }, {
-    "id" : "CVE-2026-132045",
-    "description" : "undici is an HTTP client for Node.js. In versions 7.29.0 through 7.30.3 and 8.9.0 through 8.14.0, when the RFC 9111 cache interceptor is in use, undici parses the server's Cache-Control and Vary response headers with an optional-whitespace trimming helper whose regular expression backtracks quadratically. A malicious or compromised origin that returns a header value with a long run of internal whitespace forces the client to spend quadratic CPU time parsing a single, size-bounded response, synchronously blocking the Node.js event loop for around 100 to 200 milliseconds at the default maximum header size, and for several seconds when applications raise that limit, with concurrent responses serialized. The default fetch and request paths are not affected because they trim response headers with a linear scanner, so only applications that use the cache interceptor are affected. The issue is fixed in undici 7.30.4 and 8.14.1, and users should upgrade to one of those versions or later. As a workaround, do not use the cache interceptor.",
-    "publishedDate" : "2026-12-05T11:17:41.957",
-    "lastModifiedDate" : "2026-12-05T11:17:42.097",
-    "cvssScore" : 3.7,
-    "severity" : "LOW",
-    "inKev" : false,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-132045"
-  }, {
     "id" : "CVE-2026-137193",
     "description" : "protobufjs compiles protobuf definitions into JavaScript (JS) functions. Prior to 7.6.6 and 8.8.0, binary decoding does not consistently stop at the active boundary of a field or nested message. Malformed nested messages, map entries, packed fields, groups, or unknown fields can therefore consume bytes that belong to following fields or outer messages, provided those bytes remain within the overall input buffer. Both reflection-based binary decoding and generated static code are affected, while valid protobuf wire data is not. The direct effect is that fields are interpreted at the wrong level of the message structure or omitted from their intended location. Application-level security impact requires an additional trust boundary, such as an application that combines attacker-controlled and trusted wire data in one buffer, or one component that validates a payload which protobufjs subsequently interprets differently, so that relocated or omitted fields can affect decisions based on their location, presence, or value. This issue is fixed in 7.6.6 and 8.8.0.",
     "publishedDate" : "2026-12-07T22:18:59.923",
@@ -5755,6 +5611,8 @@
     "cvssScore" : 2.5,
     "severity" : "LOW",
     "inKev" : false,
+    "epssScore" : 0.00196,
+    "epssPercentile" : 0.09466,
     "matchedKeywords" : [ "java" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-66962"
@@ -7071,6 +6929,8 @@
     "lastModifiedDate" : "2026-12-18T21:18:21.950",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00682,
+    "epssPercentile" : 0.54186,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-155732"
@@ -7081,6 +6941,8 @@
     "lastModifiedDate" : "2026-12-18T21:27:13.310",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00524,
+    "epssPercentile" : 0.45952,
     "matchedKeywords" : [ "kubernetes" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-81183"
@@ -7091,6 +6953,8 @@
     "lastModifiedDate" : "2026-12-18T21:27:13.310",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00557,
+    "epssPercentile" : 0.47888,
     "matchedKeywords" : [ "kubernetes" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-81184"
@@ -7101,6 +6965,8 @@
     "lastModifiedDate" : "2026-12-19T06:38:48.240",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00714,
+    "epssPercentile" : 0.55441,
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-152009"
