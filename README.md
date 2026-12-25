@@ -9,7 +9,7 @@ Veille quotidienne automatisée sur les vulnérabilités CVE ciblant les technol
 <!-- CVEILLE_SUMMARY_START -->
 ### Top 8 des menaces les plus dangereuses et prioritaires
 
-> **Dernière synchronisation** : `2026-12-24T13:00:39.082208418Z`
+> **Dernière synchronisation** : `2026-12-25T12:53:08.708756328Z`
 
 | CVE ID | Sévérité | CVSS | EPSS | KEV | Stack | Description |
 |---|---|---|---|---|---|---|
@@ -17,7 +17,7 @@ Veille quotidienne automatisée sur les vulnérabilités CVE ciblant les technol
 | [CVE-2026-155120](https://nvd.nist.gov/vuln/detail/CVE-2026-155120) | `CRITICAL` | 10.0 | 2.4% | Non | `npm` | A command injection vulnerability in the NuPoint Unified Messaging (NPM) co... |
 | [CVE-2026-155121](https://nvd.nist.gov/vuln/detail/CVE-2026-155121) | `CRITICAL` | 10.0 | 5.3% | Non | `npm` | A command injection vulnerability in the NuPoint Unified Messaging (NPM) co... |
 | [CVE-2026-102738](https://nvd.nist.gov/vuln/detail/CVE-2026-102738) | `CRITICAL` | 10.0 | 0.7% | Non | `nginx` | NPMplus is a fork of Nginx Proxy Manager with expanded features. In version... |
-| [CVE-2026-158912](https://nvd.nist.gov/vuln/detail/CVE-2026-158912) | `CRITICAL` | 10.0 | N/A | Non | `npm` | A command injection vulnerability, MTLVULN-1631, has been identified in the... |
+| [CVE-2026-158912](https://nvd.nist.gov/vuln/detail/CVE-2026-158912) | `CRITICAL` | 10.0 | 2.9% | Non | `npm` | A command injection vulnerability, MTLVULN-1631, has been identified in the... |
 | [CVE-2026-136494](https://nvd.nist.gov/vuln/detail/CVE-2026-136494) | `CRITICAL` | 9.9 | 1.0% | Non | `postgresql` | PostgreSQL Anonymizer contains a vulnerability that allows any login role t... |
 | [CVE-2026-136498](https://nvd.nist.gov/vuln/detail/CVE-2026-136498) | `CRITICAL` | 9.9 | 0.9% | Non | `postgresql` | PostgreSQL Anonymizer provides SECURITY DEFINER functions, owned by the rol... |
 | [CVE-2026-154890](https://nvd.nist.gov/vuln/detail/CVE-2026-154890) | `CRITICAL` | 9.9 | 0.6% | Non | `kubernetes` | A privilege escalation flaw was found in Operator Lifecycle Manager v0 (OLM... |
