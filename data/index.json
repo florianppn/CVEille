@@ -1,39 +1,39 @@
 {
-  "lastSync" : "2026-12-25T12:53:08.600981968Z",
-  "newToday" : 69,
+  "lastSync" : "2026-12-26T12:44:00.603861791Z",
+  "newToday" : 32,
   "stats" : {
-    "totalTracked" : 558,
-    "criticalCount" : 54,
-    "highCount" : 147,
-    "mediumCount" : 233,
+    "totalTracked" : 541,
+    "criticalCount" : 53,
+    "highCount" : 149,
+    "mediumCount" : 217,
     "lowCount" : 14,
     "kevCount" : 1,
     "alertCount" : 176,
     "avgEpss" : 0.005,
     "severityDistribution" : {
-      "CRITICAL" : 54,
-      "HIGH" : 147,
-      "MEDIUM" : 233,
+      "CRITICAL" : 53,
+      "HIGH" : 149,
+      "MEDIUM" : 217,
       "LOW" : 14
     },
     "topTechnologies" : {
-      "javascript" : 225,
-      "java" : 106,
-      "node.js" : 61,
-      "postgresql" : 28,
-      "kubernetes" : 26,
-      "docker" : 24,
+      "javascript" : 221,
+      "java" : 103,
+      "node.js" : 56,
+      "docker" : 26,
+      "kubernetes" : 25,
+      "npm" : 23,
+      "postgresql" : 23,
       "tomcat" : 22,
-      "npm" : 22,
-      "nginx" : 18,
+      "nginx" : 19,
       "keycloak" : 16,
-      "spring" : 11,
+      "spring" : 10,
       "jackson" : 4,
       "hibernate" : 3,
-      "typescript" : 2,
+      "typescript" : 3,
       "log4j" : 2
     },
-    "lastSyncTimestamp" : "2026-12-25T12:53:08.708756328Z"
+    "lastSyncTimestamp" : "2026-12-26T12:44:00.719160442Z"
   },
   "cves" : [ {
     "id" : "CVE-2026-155117",
@@ -109,32 +109,6 @@
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-158912"
   }, {
-    "id" : "CVE-2026-136494",
-    "description" : "PostgreSQL Anonymizer contains a vulnerability that allows any login role to execute arbitrary code with the privileges of the PostgreSQL superuser who installed the extension. The eight anon.pseudo_*() pseudonymization functions are declared SECURITY DEFINER, are executable by PUBLIC, and accept a polymorphic seed argument of type ANYELEMENT. Inside the superuser security context, that seed is cast to text. A non-superuser can define a composite type and a cast to text backed by its own function in the temporary schema, then pass a value of that type to one of these functions, so that the attacker's cast function runs as the superuser. This bypasses the anon.nosuperuser and anon.restrict_to_trusted_schemas protections, which are only enforced in the masking engine. Exploitation requires that the fake-data tables have been loaded with anon.init(), the standard installation step for the pseudonymization functions. The problem is resolved in PostgreSQL Anonymizer 3.4.0 and later versions.",
-    "publishedDate" : "2026-12-11T18:23:11.807",
-    "lastModifiedDate" : "2026-12-11T18:23:11.937",
-    "cvssScore" : 9.9,
-    "severity" : "CRITICAL",
-    "inKev" : false,
-    "epssScore" : 0.00955,
-    "epssPercentile" : 0.63062,
-    "matchedKeywords" : [ "postgresql" ],
-    "isAlert" : true,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-136494"
-  }, {
-    "id" : "CVE-2026-136498",
-    "description" : "PostgreSQL Anonymizer provides SECURITY DEFINER functions, owned by the role that installed the extension and executable by PUBLIC, that use unqualified type casts: anon.hash() and anon.random_hash() cast to BYTEA in anon.digest(), and the anon.pseudo_*() functions cast to TEXT in anon.projection_to_oid(). Although these functions set an empty search_path, PostgreSQL still resolves types and relations in the session temporary schema (pg_temp) before anything else. Any user able to connect and create objects in pg_temp (granted to PUBLIC by default via the TEMPORARY privilege) can create a domain named pg_temp.bytea or pg_temp.text whose CHECK constraint runs arbitrary code; when the definer function evaluates the unqualified cast, that code runs with the privileges of the extension owner, allowing escalation to superuser. The issue is fixed in PostgreSQL Anonymizer 3.4.0 and later versions.",
-    "publishedDate" : "2026-12-11T18:23:12.307",
-    "lastModifiedDate" : "2026-12-11T18:23:12.437",
-    "cvssScore" : 9.9,
-    "severity" : "CRITICAL",
-    "inKev" : false,
-    "epssScore" : 0.00874,
-    "epssPercentile" : 0.60612,
-    "matchedKeywords" : [ "postgresql" ],
-    "isAlert" : true,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-136498"
-  }, {
     "id" : "CVE-2026-154890",
     "description" : "A privilege escalation flaw was found in Operator Lifecycle Manager v0 (OLMv0) role aggregation as utilized by OpenShift Data Foundation. OLMv0 automatically aggregates permissions for operator-owned custom resources into default Kubernetes roles. A user granted an affected role through a namespace RoleBinding can create custom resources that trigger privileged actions by installed storage operators without sufficient authorization validation. Depending on the custom resource, an attacker can access sensitive storage secrets across namespaces, compromise volume snapshots, or escalate privileges to cluster administrator.",
     "publishedDate" : "2026-12-17T15:26:11.960",
@@ -160,19 +134,6 @@
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-156530"
-  }, {
-    "id" : "CVE-2026-129747",
-    "description" : "The database account is an administrator account with an empty password. An attacker who can reach the port can connect without credentials and run arbitrary SQL. Because the account has administrator rights, the attacker can also run arbitrary Java code inside the Ignition Gateway process, with that process's privileges.",
-    "publishedDate" : "2026-12-11T03:20:21.620",
-    "lastModifiedDate" : "2026-12-11T03:20:21.620",
-    "cvssScore" : 9.8,
-    "severity" : "CRITICAL",
-    "inKev" : false,
-    "epssScore" : 0.01013,
-    "epssPercentile" : 0.64819,
-    "matchedKeywords" : [ "java" ],
-    "isAlert" : true,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-129747"
   }, {
     "id" : "CVE-2026-150649",
     "description" : "Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials. Remote unauthenticated attackers can log in to read and modify every tenant's agents, messages and secrets, and run OS commands via COPY FROM PROGRAM.",
@@ -507,9 +468,22 @@
     "cvssScore" : 9.8,
     "severity" : "CRITICAL",
     "inKev" : false,
+    "epssScore" : 0.02063,
+    "epssPercentile" : 0.82495,
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2020-37295"
+  }, {
+    "id" : "CVE-2026-160131",
+    "description" : "@smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles() that allows attackers to execute commands via unquoted outputDir and weakly validated extOutput arguments. Attackers who influence the output directory or format can inject shell metacharacters such as semicolons into the soffice command run by execSync(), executing commands as the Node.js process.",
+    "publishedDate" : "2026-12-26T04:18:14.210",
+    "lastModifiedDate" : "2026-12-26T04:18:14.210",
+    "cvssScore" : 9.8,
+    "severity" : "CRITICAL",
+    "inKev" : false,
+    "matchedKeywords" : [ "node.js" ],
+    "isAlert" : true,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160131"
   }, {
     "id" : "CVE-2026-150514",
     "description" : "Wollomatic socket-proxy 1.8.0 before 1.13.0 contains an incorrect authorization vulnerability that allows permitted clients to bypass the -allowbindmountfrom restriction because checkBindMountRestrictions inspects only versioned Docker API paths. Attackers can send unversioned POST /containers/create requests, bind-backed named volumes, VolumesFrom, or unparseable JSON bodies to mount host directories and read or modify host files.",
@@ -719,6 +693,17 @@
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-140028"
   }, {
+    "id" : "CVE-2026-160086",
+    "description" : "authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in the proxy outpost's nginx forward-auth handler that lets requests skip session checks. Unauthenticated attackers can send crafted paths beginning with /outpost.goauthentik.io containing encoded traversal sequences, which nginx resolves to protected upstream resources, gaining anonymous read and write access to protected applications.",
+    "publishedDate" : "2026-12-26T02:18:54.173",
+    "lastModifiedDate" : "2026-12-26T02:18:54.343",
+    "cvssScore" : 9.1,
+    "severity" : "CRITICAL",
+    "inKev" : false,
+    "matchedKeywords" : [ "nginx" ],
+    "isAlert" : true,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160086"
+  }, {
     "id" : "CVE-2026-150277",
     "description" : "Reitti is a personal location tracking and analysis application. Reitti allows users to create custom map styles. Prior to version 5.8.0, two independent flaws combine into a complete attack chain. First, missing authorization check on the `shared` parameter.`MapStylesSettingsController.buildFromParams()` reads `shared` directly from request parameters and does not check the caller's role. An ordinary `ROLE_USER` can create a style with `shared=TRUE`. Second, style names cause stored XSS. `MapStyleControllerAdvice` serializes all styles to JSON, and six templates write that JSON into a `<script>` block using the unescaped Thymeleaf expression `/*[(${mapStylesJson})]*/`. A style name containing `</script><script>...</script>` closes the script block and executes arbitrary JavaScript. Because `findAll()` returns shared styles to all users, an ordinary user can plant persistent script that executes in other users' sessions, including administrators'. The attacker does not need to send a link or lure the victim into clicking an attacker-controlled link; the victim only needs to use Reitti normally. Version 5.8.0 patches the issue.",
     "publishedDate" : "2026-12-21T19:18:53.797",
@@ -745,18 +730,16 @@
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-16995"
   }, {
-    "id" : "CVE-2026-84983",
-    "description" : "Hestia Control Panel is a lightweight and powerful control panel for the modern web. Prior to 1.9.7, HestiaCP embeds an authenticated user's database password directly in single-quoted MySQL and PostgreSQL management statements in func/db.sh without escaping it for the target SQL dialect. A user who can invoke v-add-database or v-change-database-password, or use the database host password change operation, can terminate the password literal and inject additional statements that execute with the database administrator credentials, enabling cross-tenant database access or modification. This issue is fixed in version 1.9.7.",
-    "publishedDate" : "2026-12-11T21:20:52.007",
-    "lastModifiedDate" : "2026-12-11T21:20:52.153",
-    "cvssScore" : 8.8,
+    "id" : "CVE-2026-111796",
+    "description" : "SPIP 4.4.25 contains an unauthenticated stored (persistent) cross-site scripting (XSS) vulnerability in its forum component. The forum message \"site reference URL\" field (url_site) is not validated against a URL-scheme allowlist, so an anonymous visitor can submit a public forum post whose reference link uses the javascript: scheme. The stored value is rendered inside an HTML anchor href both on the public forum thread and in the private administration/moderation interface; when a visitor or an administrator clicks the link, attacker-controlled JavaScript executes in their browser session, enabling theft of the administrator session and actions performed with administrator privileges.",
+    "publishedDate" : "2026-12-26T01:18:00.840",
+    "lastModifiedDate" : "2026-12-26T01:18:00.997",
+    "cvssScore" : 8.9,
     "severity" : "HIGH",
     "inKev" : false,
-    "epssScore" : 0.00836,
-    "epssPercentile" : 0.59429,
-    "matchedKeywords" : [ "postgresql" ],
+    "matchedKeywords" : [ "javascript" ],
     "isAlert" : true,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-84983"
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-111796"
   }, {
     "id" : "CVE-2026-113992",
     "description" : "An injection issue was addressed with improved validation. This issue is fixed in macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4. Processing a maliciously crafted file may lead to arbitrary javascript code execution.",
@@ -953,6 +936,28 @@
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-158891"
   }, {
+    "id" : "CVE-2026-160024",
+    "description" : "Websoft9 before 2.4.7 contains a missing authentication vulnerability in the apphub control-plane API that skips API key checks for /integrations/, /apps/, /settings/ and /host-access/terminal/ws routes. Attackers with code execution in a hosted application container on the shared websoft9 Docker network can call POST /api/integrations/session to obtain Portainer, Gitea and Nginx Proxy Manager admin sessions, use the host terminal websocket, and control the host Docker daemon.",
+    "publishedDate" : "2026-12-25T16:18:30.057",
+    "lastModifiedDate" : "2026-12-25T16:18:30.057",
+    "cvssScore" : 8.8,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "matchedKeywords" : [ "nginx", "docker" ],
+    "isAlert" : true,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160024"
+  }, {
+    "id" : "CVE-2026-160039",
+    "description" : "The HexaCluster pg_dbms_job extension 2.x before 2.2 for PostgreSQL executes jobs under an unintended identity because, for example, a RESET ROLE within a job can cause superuser execution of SQL.",
+    "publishedDate" : "2026-12-25T18:18:59.153",
+    "lastModifiedDate" : "2026-12-25T18:18:59.153",
+    "cvssScore" : 8.8,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "matchedKeywords" : [ "postgresql" ],
+    "isAlert" : true,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160039"
+  }, {
     "id" : "CVE-2026-156054",
     "description" : "WWBN AVideo before 29.11.0 contains a stored cross-site scripting vulnerability in the Live plugin restream-logs admin view that allows authenticated streamers to inject scripts via the unescaped logFile value. Attackers owning a restream destination can submit a crafted logFile through the add.json.php restreamer callback to execute JavaScript in an administrator's session and perform administrative actions.",
     "publishedDate" : "2026-12-20T21:16:51.113",
@@ -1028,6 +1033,17 @@
     "matchedKeywords" : [ "java" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-107876"
+  }, {
+    "id" : "CVE-2026-160085",
+    "description" : "Portainer 2.18.4 before 2.45.5 and 3.0.0 before 3.2.0 contains a missing authorization vulnerability in the container recreate handler that skips container resource control checks. Authenticated non-administrator users with Docker environment access can recreate restricted containers by ID or name, exposing environment variable secrets and dropping owner resource controls.",
+    "publishedDate" : "2026-12-26T02:18:53.980",
+    "lastModifiedDate" : "2026-12-26T02:18:53.980",
+    "cvssScore" : 8.3,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "matchedKeywords" : [ "docker" ],
+    "isAlert" : true,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160085"
   }, {
     "id" : "CVE-2026-156565",
     "description" : "GCopy before 3.1.1 contains a stored cross-site scripting vulnerability in the clipboard API that allows unauthenticated attackers to execute JavaScript by storing client-supplied Content-Type headers verbatim. Attackers can upload an HTML text item with Content-Type text/html and lure victims to GET /api/v1/clipboard, stealing their bearer token and end-to-end encryption passphrase from localStorage.",
@@ -1296,9 +1312,22 @@
     "cvssScore" : 8.1,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.0054,
+    "epssPercentile" : 0.46982,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-159537"
+  }, {
+    "id" : "CVE-2026-124454",
+    "description" : "KDE Okular before 26.08.2 allows JavaScript code execution via a crafted PDF document because of a use-after-free.",
+    "publishedDate" : "2026-12-26T00:18:27.240",
+    "lastModifiedDate" : "2026-12-26T00:18:27.240",
+    "cvssScore" : 8.1,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : true,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-124454"
   }, {
     "id" : "CVE-2026-151909",
     "description" : "BaaRai ARTEX before 0.7.1 contains an unchecked error handling vulnerability in the Docker sandbox runner where Kill and Delete report success without verifying container removal. When Docker transport or status failures occur, worker and egress-proxy containers can keep running after operators pause or delete tasks, undermining the kill switch and losing state needed for retry.",
@@ -1312,19 +1341,6 @@
     "matchedKeywords" : [ "docker" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-151909"
-  }, {
-    "id" : "CVE-2026-123885",
-    "description" : "Starting Spring Boot applications in Spring Tools with live information mode enabled makes the running application vulnerable to JMX-based remote code execution. It affects the live information feature in all environments (Eclipse, VS Code, Theia, Cursor) except the recently introduced extension for Claude Code.\n\nAffected versions:\n- Spring Tools for Eclipse: 5.4.1 and earlier\n- Spring Tools for VSCode / Cursor / Theia: 2.4.1 and earlier",
-    "publishedDate" : "2026-12-11T03:20:20.773",
-    "lastModifiedDate" : "2026-12-12T06:18:54.137",
-    "cvssScore" : 7.8,
-    "severity" : "HIGH",
-    "inKev" : false,
-    "epssScore" : 0.0042,
-    "epssPercentile" : 0.38211,
-    "matchedKeywords" : [ "spring" ],
-    "isAlert" : true,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-123885"
   }, {
     "id" : "CVE-2026-115045",
     "description" : "Vulnerability in the Enterprise Manager for Miscellaneous Plug-ins product of Oracle Enterprise Manager (component: Apache Tomcat Plug-in).   The supported version that is affected is 24.1.1.0.0. Easily exploitable vulnerability allows low privileged attacker with logon to the infrastructure where Enterprise Manager for Miscellaneous Plug-ins executes to compromise Enterprise Manager for Miscellaneous Plug-ins.  Successful attacks of this vulnerability can result in takeover of Enterprise Manager for Miscellaneous Plug-ins. CVSS 3.1 Base Score 7.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
@@ -1489,6 +1505,8 @@
     "cvssScore" : 7.7,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00438,
+    "epssPercentile" : 0.3959,
     "matchedKeywords" : [ "kubernetes" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-159579"
@@ -1570,71 +1588,6 @@
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-154784"
-  }, {
-    "id" : "CVE-2026-149986",
-    "description" : "Mailu before 2024.06.74 contains an incorrect authorization vulnerability in its Nginx configuration that allows unauthenticated attackers to bypass the /internal route restriction via the unanchored ~ /api regex location. Attackers can request /internal/rspamd/vault/v1/dkim/ paths for domains beginning with api to retrieve private DKIM keys and sign mail as that domain.",
-    "publishedDate" : "2026-12-11T00:17:20.950",
-    "lastModifiedDate" : "2026-12-11T00:17:21.110",
-    "cvssScore" : 7.5,
-    "severity" : "HIGH",
-    "inKev" : false,
-    "epssScore" : 0.01037,
-    "epssPercentile" : 0.65487,
-    "matchedKeywords" : [ "nginx" ],
-    "isAlert" : true,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-149986"
-  }, {
-    "id" : "CVE-2026-133326",
-    "description" : "fastify is a fast and low overhead web framework for Node.js. In versions 5.0.0 through 5.12.8, when an async hook rejects a request by sending a response, such as an authentication hook returning a 401, and a later async hook that performs I/O still holds the response, fastify treats the reply as sent as soon as the client disconnects, even though nothing was written, and continues the request lifecycle so the protected route handler runs. An unauthenticated attacker can make a protected handler perform its side effects, such as deleting or writing data, by sending a request and closing the connection immediately, without receiving any response. The end-of-life 4.x line is also affected and does not receive a fix. The issue is fixed in fastify 5.12.9, and users should upgrade to 5.12.9 or later. As a workaround, avoid async onSend or preSerialization hooks and other I/O that hold the response on routes guarded by an async authentication hook, or re-check the authorization decision inside the route handler.",
-    "publishedDate" : "2026-12-11T13:17:47.540",
-    "lastModifiedDate" : "2026-12-11T13:17:47.540",
-    "cvssScore" : 7.5,
-    "severity" : "HIGH",
-    "inKev" : false,
-    "epssScore" : 0.00754,
-    "epssPercentile" : 0.56835,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : true,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-133326"
-  }, {
-    "id" : "CVE-2026-135218",
-    "description" : "fastify is a fast and low overhead web framework for Node.js. In versions 5.0.0 through 5.12.8, fastify keeps every received request body chunk in memory until the body is complete, while bodyLimit only counts bytes and not chunks, so a client that sends a body in very small pieces, for example one byte per chunk with chunked transfer encoding, makes the server retain about 200 times the body size for bodies under the default 1 MiB limit, and about 30 times in versions before 5.12.6. Because requestTimeout and connectionTimeout default to 0, the client can keep these bodies pending indefinitely, so a few unauthenticated connections to any route that accepts a body can exhaust the heap and crash the process. The issue is fixed in fastify 5.12.9, and users should upgrade to 5.12.9 or later. As a workaround, set requestTimeout or connectionTimeout to a nonzero value and lower bodyLimit where large bodies are not needed, or run behind a reverse proxy that buffers the request body before forwarding it.",
-    "publishedDate" : "2026-12-11T13:17:47.883",
-    "lastModifiedDate" : "2026-12-11T13:17:47.883",
-    "cvssScore" : 7.5,
-    "severity" : "HIGH",
-    "inKev" : false,
-    "epssScore" : 0.0068,
-    "epssPercentile" : 0.54136,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : true,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-135218"
-  }, {
-    "id" : "CVE-2026-150002",
-    "description" : "Tinyhttp @tinyhttp/send before 2.2.13 contains an uncaught exception vulnerability in sendFile() that allows unauthenticated remote attackers to crash the Node.js server process. Attackers can request a directory name such as '.' through res.sendFile(), triggering an unhandled EISDIR stream error that terminates the process and denies service to all clients.",
-    "publishedDate" : "2026-12-11T17:20:45.340",
-    "lastModifiedDate" : "2026-12-11T20:29:15.527",
-    "cvssScore" : 7.5,
-    "severity" : "HIGH",
-    "inKev" : false,
-    "epssScore" : 0.01221,
-    "epssPercentile" : 0.7015,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : true,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150002"
-  }, {
-    "id" : "CVE-2026-150447",
-    "description" : "parse-nested-form-data from 1.0.0 before 1.1.0 contains an inefficient algorithmic complexity vulnerability in parseFormData that allows unauthenticated remote attackers to block the Node.js event loop. Attackers can submit a form field name with a large array index, forcing sparse array compaction via flat and splice to stall the server and deny service.",
-    "publishedDate" : "2026-12-11T21:20:43.590",
-    "lastModifiedDate" : "2026-12-11T21:20:43.590",
-    "cvssScore" : 7.5,
-    "severity" : "HIGH",
-    "inKev" : false,
-    "epssScore" : 0.01048,
-    "epssPercentile" : 0.65785,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : true,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150447"
   }, {
     "id" : "CVE-2026-150603",
     "description" : "Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.2.0 through 0.41.0, nvm downloads each node.js or io.js archive to a fixed path derived from its name, verifies its checksum there, and then uses it. curl opens its output file only when the response body begins, so the download of an earlier, still running `nvm install` of the same version can open that path after a later install has removed it, and write into it after the later install's checksum has passed, while the archive is extracted. The substituted archive is installed and run, and stays in the cache that `nvm install --offline` uses without a checksum. Exploitation requires an attacker who controls the archive downloads but not `SHASUMS256.txt`, such as a mirror (`NVM_NODEJS_ORG_MIRROR`) that serves archives from a different CDN, redirect target, or caching proxy than its checksums, and two overlapping installs of the same version, which the install lock in 0.40.7 and later prevents unless it was removed by `nvm cache clear`, taken over as stale, or deleted by hand. Version 0.42.0 downloads each archive into a new private temporary directory.",
@@ -2252,6 +2205,8 @@
     "cvssScore" : 7.5,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00662,
+    "epssPercentile" : 0.53376,
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-159427"
@@ -2263,6 +2218,8 @@
     "cvssScore" : 7.5,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00793,
+    "epssPercentile" : 0.58272,
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-159428"
@@ -2274,6 +2231,8 @@
     "cvssScore" : 7.5,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00753,
+    "epssPercentile" : 0.56942,
     "matchedKeywords" : [ "docker" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-159437"
@@ -2299,6 +2258,39 @@
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2023-54429"
+  }, {
+    "id" : "CVE-2026-160125",
+    "description" : "@inverz/shield 0.2.0 before 0.4.1 contains an inefficient regular expression complexity vulnerability in the CRLF header injection signature in src/detectors/payload.js. Remote unauthenticated attackers can send a large body of CRLF pairs to any route behind shield.middleware() to cause quadratic backtracking that blocks the Node.js event loop.",
+    "publishedDate" : "2026-12-26T02:19:02.380",
+    "lastModifiedDate" : "2026-12-26T02:19:02.380",
+    "cvssScore" : 7.5,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "matchedKeywords" : [ "node.js" ],
+    "isAlert" : true,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160125"
+  }, {
+    "id" : "CVE-2026-160126",
+    "description" : "@inverz/shield 0.2.0 before 0.4.1 contains an inefficient regular expression complexity vulnerability in the ENTITY check of the libxmljs hook in src/hooks/xml.js. Remote unauthenticated attackers can submit XML containing \"<!ENTITY\" followed by many spaces to cause cubic backtracking, blocking the Node.js event loop.",
+    "publishedDate" : "2026-12-26T02:19:02.563",
+    "lastModifiedDate" : "2026-12-26T02:19:02.563",
+    "cvssScore" : 7.5,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "matchedKeywords" : [ "node.js" ],
+    "isAlert" : true,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160126"
+  }, {
+    "id" : "CVE-2026-160132",
+    "description" : "css-select through 7.0.0 contains an inefficient algorithmic complexity vulnerability in the sibling() matcher in src/general.ts that re-evaluates preceding siblings without caching results. Attackers supplying HTML to applications using selectAll or selectOne with chained general sibling selectors can send flat element lists, causing cubic matching work that blocks the Node.js event loop.",
+    "publishedDate" : "2026-12-26T04:18:14.387",
+    "lastModifiedDate" : "2026-12-26T04:18:14.387",
+    "cvssScore" : 7.5,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "matchedKeywords" : [ "node.js" ],
+    "isAlert" : true,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160132"
   }, {
     "id" : "CVE-2026-133222",
     "description" : "A flaw was found in Keycloak. When an external identity provider is configured as link-only to connect accounts without allowing direct logins, Keycloak fails to enforce this restriction during token exchange and authorization requests. A client holding a valid external identity token can exploit this flaw to obtain access tokens for the linked account without completing the standard login procedure. This enables an attacker to bypass critical security controls, including Multi-Factor Authentication (MFA), and gain unauthorized access to user accounts.",
@@ -2351,6 +2343,17 @@
     "matchedKeywords" : [ "java" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-158501"
+  }, {
+    "id" : "CVE-2026-160082",
+    "description" : "jackc pgx 5.0.0 before 5.14.0 contains an improper certificate host validation vulnerability in configTLS() in pgconn/config.go when sslmode=verify-ca is used without a root certificate. Network attackers holding any publicly trusted certificate can impersonate the PostgreSQL server to capture client passwords and read or alter query traffic.",
+    "publishedDate" : "2026-12-26T02:18:53.427",
+    "lastModifiedDate" : "2026-12-26T02:18:53.427",
+    "cvssScore" : 7.4,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "matchedKeywords" : [ "postgresql" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160082"
   }, {
     "id" : "CVE-2026-150768",
     "description" : "A vulnerability was determined in Aklivity Zilla 2.6.0/2.7.1/2.8.4. This issue affects the function enterQualified_name of the file incubator/binding-pgsql/src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/listener/SqlCreateZtableTopicListener.java of the component binding-risingwave. Executing a manipulation can lead to sql injection. It is possible to launch the attack remotely. The exploit has been publicly disclosed and may be utilized. The project was informed of the problem early through an issue report but has not responded yet.",
@@ -2435,6 +2438,8 @@
     "cvssScore" : 7.3,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.01828,
+    "epssPercentile" : 0.80139,
     "matchedKeywords" : [ "java" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-159270"
@@ -2446,6 +2451,8 @@
     "cvssScore" : 7.3,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00431,
+    "epssPercentile" : 0.38955,
     "matchedKeywords" : [ "java" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-159274"
@@ -2619,19 +2626,6 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-12676"
   }, {
-    "id" : "CVE-2026-136493",
-    "description" : "PostgreSQL Anonymizer contains a vulnerability that allows a user who owns a table, or a database, to inject arbitrary SQL into the masking queries and have it run with the privileges of the role that applies the masking rules. A table owner can declare a sampling rule with a security label such as `TABLESAMPLE BERNOULLI(10)`. The validation of this label only checks that it parses as a single statement; it does not enforce the `anon.restrict_to_trusted_schemas` protection and does not constrain the structure of the clause. An owner can therefore embed a function owned by the user inside the sampling arguments or the REPEATABLE clause, or extend the clause with a WHERE condition or a UNION that selects from an unrelated relation. The clause is inserted as-is into the masking queries, so the injected code runs when a privileged user applies static masking or when a masked role queries the table with transparent dynamic masking. This lets the owner execute a chosen function, or read the data that the masking role can read, as a confused deputy. The impact is limited to the privileges of the role that applies the masking rules, which cannot be a superuser while `anon.nosuperuser` is enabled (the default). The problem is resolved in PostgreSQL Anonymizer 3.4.0 and later versions.",
-    "publishedDate" : "2026-12-11T18:23:11.647",
-    "lastModifiedDate" : "2026-12-11T18:23:11.780",
-    "cvssScore" : 6.8,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00481,
-    "epssPercentile" : 0.43177,
-    "matchedKeywords" : [ "postgresql" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-136493"
-  }, {
     "id" : "CVE-2026-152663",
     "description" : "A flaw was found in org.jgroups.kubernetes:jgroups-kubernetes where KUBE_PING falls back to an insecure trust manager when the configured Kubernetes CA certificate is missing, empty, or unreadable. This could allow a cluster-adjacent or on-path attacker to intercept Kubernetes API communication.",
     "publishedDate" : "2026-12-15T19:19:36.173",
@@ -2717,6 +2711,8 @@
     "cvssScore" : 6.8,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00133,
+    "epssPercentile" : 0.02785,
     "matchedKeywords" : [ "postgresql" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-159033"
@@ -2733,32 +2729,6 @@
     "matchedKeywords" : [ "kubernetes" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-153332"
-  }, {
-    "id" : "CVE-2026-150026",
-    "description" : "Teleport 9.0.0 and later, including 19.0.2 and 18.11.14, reads WebSocket messages without a size limit when a user joins a Kubernetes session. The session stream in lib/kube/proxy/streamproto/proto.go calls ReadMessage() on a gorilla/websocket connection with no read limit set, so each message is buffered whole in memory. An authenticated user who can join a Kubernetes session can send oversized messages and exhaust the memory of the Teleport process that serves Kubernetes access.",
-    "publishedDate" : "2026-12-11T03:20:26.123",
-    "lastModifiedDate" : "2026-12-11T03:20:26.123",
-    "cvssScore" : 6.5,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00493,
-    "epssPercentile" : 0.44016,
-    "matchedKeywords" : [ "kubernetes" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150026"
-  }, {
-    "id" : "CVE-2026-136492",
-    "description" : "PostgreSQL Anonymizer contains a vulnerability that allows a masked role to read the authentic data when transparent dynamic masking is enabled. The query inside a CREATE TABLE AS, SELECT INTO or CREATE MATERIALIZED VIEW statement is not rewritten by the masking engine, so the new table contains the original values instead of the masked ones. This problem can be exploited by any masked user with the TEMPORARY privilege, which is granted to PUBLIC by default. The issue is fixed in PostgreSQL Anonymizer 3.4.0 and later versions.",
-    "publishedDate" : "2026-12-11T18:23:11.467",
-    "lastModifiedDate" : "2026-12-11T18:23:11.617",
-    "cvssScore" : 6.5,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00607,
-    "epssPercentile" : 0.50744,
-    "matchedKeywords" : [ "postgresql" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-136492"
   }, {
     "id" : "CVE-2026-151147",
     "description" : "Pangolin 1.25.0-rc.0 before 1.28.0 contains an inefficient regular expression complexity vulnerability in matchesPath() that compiles redirect regex matchPath values without backtracking guards. Attackers with createRedirect or updateRedirect privileges can store nested-quantifier patterns and send unauthenticated crafted paths to block the Node.js event loop, stalling request verification for all organizations.",
@@ -2884,35 +2854,11 @@
     "cvssScore" : 6.5,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00519,
+    "epssPercentile" : 0.45659,
     "matchedKeywords" : [ "kubernetes" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-159555"
-  }, {
-    "id" : "CVE-2026-149545",
-    "description" : "The WP-EMail plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wp-email-title' parameter in all versions up to, and including, 3.0.1 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Because WordPress does not apply KSES filtering to arbitrary post meta (only to core post fields), an Author-level user who lacks the unfiltered_html capability can still persist raw HTML and JavaScript in this meta key through the standard Custom Fields metabox on their own published post.",
-    "publishedDate" : "2026-12-11T09:17:44.547",
-    "lastModifiedDate" : "2026-12-11T13:18:03.157",
-    "cvssScore" : 6.4,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00536,
-    "epssPercentile" : 0.46867,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-149545"
-  }, {
-    "id" : "CVE-2026-149761",
-    "description" : "The MaxGalleria plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'maxgallery_lightbox_close_text_image_tiles' parameter in all versions up to, and including, 6.5.6 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The injected payload survives esc_html() at render time because jQuery's .html() (innerHTML) deserializes &quot; back to a literal double-quote in the JavaScript string before it is concatenated unescaped into the title=\\\"...\\\" attribute, bypassing the only sanitization applied on the vulnerable path.",
-    "publishedDate" : "2026-12-11T12:19:59.427",
-    "lastModifiedDate" : "2026-12-11T13:18:03.583",
-    "cvssScore" : 6.4,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00642,
-    "epssPercentile" : 0.52492,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-149761"
   }, {
     "id" : "CVE-2026-123275",
     "description" : "The Temporary Login Without Password plugin for WordPress is vulnerable to Stored Cross-Site Scripting in all versions up to, and including, 1.9.11 A user holding an active temporary login as a non-administrator role can set their own e-mail address via the WordPress core REST endpoint POST /wp-json/wp/v2/users/me. sanitize_email() preserves single quotes, so the value is stored verbatim with no administrator involvement. On the Users -> Temporary Logins admin screen, generate_mailto_link() interpolates the raw e-mail into the 'Email login link' href='mailto:{email}?...' as a single-quoted attribute with no output escaping, so the single quotes break out of the attribute and inject autofocus/onfocus. When an administrator opens that screen the attacker's JavaScript executes in the administrator's session, enabling full site takeover (e.g. creating a new administrator account).",
@@ -2973,6 +2919,8 @@
     "cvssScore" : 6.4,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00174,
+    "epssPercentile" : 0.06776,
     "matchedKeywords" : [ "postgresql" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-159035"
@@ -3281,6 +3229,8 @@
     "cvssScore" : 6.3,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00319,
+    "epssPercentile" : 0.26397,
     "matchedKeywords" : [ "java" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-159290"
@@ -3297,19 +3247,6 @@
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137201"
-  }, {
-    "id" : "CVE-2026-150202",
-    "description" : "DokuWiki before 2026-07-14d contains a reflected cross-site scripting vulnerability that allows unauthenticated attackers to inject script via the at parameter in doku.php. Attackers can send crafted links whose at value is digits followed by HTML markup, which MobileMenu::getDropdown() prints unescaped into a hidden rev input, executing JavaScript with victim privileges.",
-    "publishedDate" : "2026-12-11T17:20:49.283",
-    "lastModifiedDate" : "2026-12-11T20:28:11.370",
-    "cvssScore" : 6.1,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00494,
-    "epssPercentile" : 0.44115,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150202"
   }, {
     "id" : "CVE-2026-151150",
     "description" : "Twenty 1.19.0 through 2.71.2 contains a cross-site scripting vulnerability in validateRedirectUri() that allows unauthenticated attackers to run JavaScript by bypassing HTTPS checks for loopback hostnames. Attackers can register an OAuth client with a javascript://localhost redirect URI via POST /oauth/register, executing script in a victim's authenticated session upon consent approval.",
@@ -3771,22 +3708,11 @@
     "cvssScore" : 6.1,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.0038,
+    "epssPercentile" : 0.33768,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-159583"
-  }, {
-    "id" : "CVE-2026-104197",
-    "description" : "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.3, the entitlement applications REST endpoint at /json/{realm}/applications uses caller-supplied Java class names for policy-set extension points before checking that the classes implement the expected extension interfaces. A valid session with application-modify privileges, held by the top-level administrator or a delegated administrator with RealmAdmin, PolicyAdmin or ApplicationModifyAccess, can cause the static initializer and public no-argument constructor of any available classpath class to run with OpenAM process privileges. Execution occurs while processing the request body and before request validation, including for requests that are ultimately rejected. The immediate demonstrated consequence is server denial of service; escalation to code execution depends on the classpath and has not been demonstrated. Unauthenticated users and ordinary end users cannot reach the affected code. This issue is fixed in version 16.1.3.",
-    "publishedDate" : "2026-12-11T23:17:48.737",
-    "lastModifiedDate" : "2026-12-11T23:17:48.897",
-    "cvssScore" : 6.0,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00769,
-    "epssPercentile" : 0.57347,
-    "matchedKeywords" : [ "java" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-104197"
   }, {
     "id" : "CVE-2026-150605",
     "description" : "Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.40.0 through 0.41.0, `nvm use --save` and `nvm install --save` (or `-w`) check that `.nvmrc` in the current directory is not a symbolic link and then write it with `tee`, which follows symlinks. Another local user who can write the victim's current directory, such as a group-writable shared project directory, can replace `.nvmrc` with a symlink between the two steps, so that nvm replaces the contents of any file the victim can write, such as `~/.ssh/authorized_keys` or a shell startup file, with a version string. The attacker chooses the file but not what is written. Sticky world-writable directories such as `/tmp` are protected on Linux by `fs.protected_symlinks`. Version 0.42.0 writes `.nvmrc` in a private temporary directory and renames it into place, which replaces a symlink instead of following it.",
@@ -3800,45 +3726,6 @@
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150605"
-  }, {
-    "id" : "CVE-2026-147697",
-    "description" : "fastify is a fast and low overhead web framework for Node.js. In versions 5.8.0 through 5.12.8, when fastify is configured with a nonzero handlerTimeout, a request whose lifecycle is still running when the timeout fires can crash the server: if an onError hook is still running, if a callback-style onSend or preSerialization hook completes after the timeout response was sent, or if the route handler completes while the timeout's own onError hooks run, fastify raises an uncaught exception that terminates the Node.js process and interrupts any other in-flight requests. An unauthenticated client can trigger this on any route where the handler or one of these hooks can run longer than the timeout, and a pending onSend hook could also make the timeout response carry the handler's original payload. The default handlerTimeout of 0 is not affected. The issue is fixed in fastify 5.12.9, and users should upgrade to 5.12.9 or later. As a workaround, set handlerTimeout to 0, which disables the affected timeout path.",
-    "publishedDate" : "2026-12-11T13:17:57.333",
-    "lastModifiedDate" : "2026-12-11T13:17:57.333",
-    "cvssScore" : 5.9,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00563,
-    "epssPercentile" : 0.48427,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-147697"
-  }, {
-    "id" : "CVE-2026-150301",
-    "description" : "Hono 3.11.7 before 4.1.2, 4.8.0 before 4.13.23, and 5.0.0-rc.0 through 5.0.0-rc.1 contain a prototype pollution vulnerability in TrieRouter, which looks up route handlers by HTTP method name on a plain object, allowing a __proto__ method to add an enumerable property to Object.prototype. Unauthenticated attackers can send a single request with __proto__ as the method over HTTP/2 on Node.js or through the Method Override Middleware to make later responses, including JSON responses, fail until the process restarts.",
-    "publishedDate" : "2026-12-11T20:18:14.837",
-    "lastModifiedDate" : "2026-12-11T20:18:15.247",
-    "cvssScore" : 5.9,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00796,
-    "epssPercentile" : 0.58177,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150301"
-  }, {
-    "id" : "CVE-2026-150442",
-    "description" : "tedious from 0.0.5 before 20.4.1 contains an infinite loop vulnerability that allows malicious servers to hang clients by sending an unvalidated ENVCHANGE PACKET_SIZE token. Attackers impersonating a SQL Server can send a packet size of 8 or less during login, so the loop in OutgoingMessageStream._write() never ends. This blocks the Node.js event loop or exhausts the heap, denying service to the client process.",
-    "publishedDate" : "2026-12-11T21:20:42.040",
-    "lastModifiedDate" : "2026-12-11T21:20:42.040",
-    "cvssScore" : 5.9,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00705,
-    "epssPercentile" : 0.55063,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150442"
   }, {
     "id" : "CVE-2026-150654",
     "description" : "WWBN AVideo through 29.14.0 contains a missing authorization vulnerability in its shipped NGINX configuration that allows unauthenticated attackers to access password-protected live streams by requesting /live HLS resources directly. Attackers who know a stream path can download the .m3u8 playlist, AES-128 key files, and segments, bypassing Live password protection and HLS encryption.",
@@ -3931,19 +3818,6 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-155222"
   }, {
-    "id" : "CVE-2026-136496",
-    "description" : "PostgreSQL Anonymizer contains a vulnerability that exposes the statistics of masked columns and the secret salt to masked roles that use a non-default masking policy. The rules that mask the system catalogs are declared only for the default anon policy. When a deployment configures an additional masking policy through the anon.masking_policies setting and masks a role under it, that role is not covered by the catalog rules. It can read the raw statistics of the masked columns in pg_stats and pg_stats_ext, and the secret anon.salt in pg_db_role_setting, both of which are hidden from a role masked under the default policy. This re-exposes, for every non-default policy, the two information leaks that were fixed in PostgreSQL Anonymizer 3.3.0. The problem is resolved in PostgreSQL Anonymizer 3.4.0 and later versions.",
-    "publishedDate" : "2026-12-11T18:23:12.127",
-    "lastModifiedDate" : "2026-12-11T18:23:12.280",
-    "cvssScore" : 5.7,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00537,
-    "epssPercentile" : 0.46892,
-    "matchedKeywords" : [ "postgresql" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-136496"
-  }, {
     "id" : "CVE-2026-142548",
     "description" : "In jackson-databind 2.11.0 through 2.18.12, 2.19.0 through 2.21.8, and 2.22.0 through 2.23.0, MapperFeature.BLOCK_UNSAFE_POLYMORPHIC_BASE_TYPES is not applied to Default Typing. The feature is meant to replace the default LaissezFaireSubTypeValidator with DefaultBaseTypeLimitingValidator, which blocks unsafe base types such as java.lang.Object. It is honored for annotation-based polymorphic handling, but Default Typing enabled through the legacy ObjectMapper.enableDefaultTyping() methods, or through activateDefaultTyping() with the default validator, keeps using LaissezFaireSubTypeValidator, because ObjectMapper.DefaultTypeResolverBuilder returns the validator it stored without checking the feature. An application that enables the feature as its hardening and deserializes untrusted JSON into Object or other non-concrete types can therefore be made to instantiate attacker-chosen classes, limited only by the built-in class-name deny-list and the classes on the classpath. This affects com.fasterxml.jackson.core:jackson-databind and is fixed in 2.18.13, 2.21.9 and 2.23.1. Jackson 3.x is not affected, as it has neither the legacy enableDefaultTyping() methods nor this feature.",
     "publishedDate" : "2026-12-15T22:19:45.117",
@@ -4008,32 +3882,6 @@
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-115551"
-  }, {
-    "id" : "CVE-2026-150130",
-    "description" : "Seafile Seahub 9.0.7 before 13.0.31 and 14.0.0 before 14.0.11 contains a stored cross-site scripting vulnerability in format_markdown_file_content() that allows authenticated users to inject JavaScript into published legacy wiki pages. Attackers can name a directory with a double quote and event handler to break out of the img src attribute, hijacking visitor sessions including administrators to gain administrative privileges.",
-    "publishedDate" : "2026-12-11T17:20:47.437",
-    "lastModifiedDate" : "2026-12-11T17:20:47.600",
-    "cvssScore" : 5.4,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00494,
-    "epssPercentile" : 0.44105,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150130"
-  }, {
-    "id" : "CVE-2026-150445",
-    "description" : "Keila from 0.1.0 before 0.40.1 contains a stored cross-site scripting vulnerability that allows authenticated form editors to inject HTML and JavaScript through unsanitized signup form fine print. Attackers can store malicious scripts in form.settings.fine_print, which bypass the restrict/2 allow-list and execute in visitors' browsers on public form, confirmation, or double opt-in pages.",
-    "publishedDate" : "2026-12-11T21:20:43.130",
-    "lastModifiedDate" : "2026-12-11T21:20:43.130",
-    "cvssScore" : 5.4,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00422,
-    "epssPercentile" : 0.38447,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150445"
   }, {
     "id" : "CVE-2026-150506",
     "description" : "Cockpit CMS before 2.14.2 contains a stored cross-site scripting vulnerability in lib/SVGSanitizer.php that allows authenticated users with assets/upload permission to embed script in SVG files. Attackers can upload an SVG anchor with an animate element targeting href with javascript: values, executing JavaScript in the Cockpit origin when victims click the link.",
@@ -5049,19 +4897,6 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-159164"
   }, {
-    "id" : "CVE-2026-147708",
-    "description" : "fastify is a fast and low overhead web framework for Node.js. In versions through 5.12.8, when a route's headers schema is a schema object registered with addSchema and carrying a root $id, fastify compiles the registered schema instead of its case-normalized copy, so header names written in canonical mixed case are checked against the lowercased request headers provided by Node.js and the constraints defined for those headers, such as required properties and dependencies, are not enforced. An unauthenticated client can send requests that violate the header schema and bypass any authorization logic that relies on it. Header schemas that also contain an external $ref are still not normalized and emit the documented FSTSEC002 warning. The issue is fixed in fastify 5.12.9, and users should upgrade to 5.12.9 or later. As a workaround, do not pass a registered schema object directly as a route's headers schema, and instead inline the header schema or write its header names in lowercase.",
-    "publishedDate" : "2026-12-11T13:17:57.483",
-    "lastModifiedDate" : "2026-12-11T13:17:57.483",
-    "cvssScore" : 5.3,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00499,
-    "epssPercentile" : 0.44439,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-147708"
-  }, {
     "id" : "CVE-2026-150419",
     "description" : "A flaw has been found in WireMock up to 3.13.2/4.0.0-beta.44. The impacted element is the function getBinaryFileNamed/getTextFileNamed of the file src/main/java/com/github/tomakehurst/wiremock/common/ClasspathFileSource.java. Executing a manipulation of the argument bodyFileName can lead to path traversal. The attack may be launched remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.",
     "publishedDate" : "2026-12-12T13:18:59.983",
@@ -5199,6 +5034,8 @@
     "cvssScore" : 5.3,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00653,
+    "epssPercentile" : 0.52995,
     "matchedKeywords" : [ "node.js" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-159416"
@@ -5210,6 +5047,8 @@
     "cvssScore" : 5.3,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00627,
+    "epssPercentile" : 0.51721,
     "matchedKeywords" : [ "java" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-159273"
@@ -5221,6 +5060,8 @@
     "cvssScore" : 5.3,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00335,
+    "epssPercentile" : 0.28434,
     "matchedKeywords" : [ "kubernetes" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-159561"
@@ -5276,19 +5117,6 @@
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-158780"
-  }, {
-    "id" : "CVE-2026-150459",
-    "description" : "TurboGears tg2 through 2.5.1 contains an eval injection vulnerability in the TGFlash JavaScript flash renderer in tg/flash.py, which passes the unsigned webflash cookie to eval without validation. Attackers able to set cookies for the application origin, such as via cookie tossing from a sibling subdomain, can run script on pages rendering flash messages.",
-    "publishedDate" : "2026-12-11T21:20:43.850",
-    "lastModifiedDate" : "2026-12-11T23:17:53.410",
-    "cvssScore" : 4.7,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00466,
-    "epssPercentile" : 0.42119,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150459"
   }, {
     "id" : "CVE-2026-150639",
     "description" : "Glance from 0.7.0 before 0.8.8 contains a stored cross-site scripting vulnerability in the Docker Containers widget that renders unvalidated glance.url container labels through the safeURL template function. Attackers controlling a container label can set glance.url to a javascript: URL and glance.same-tab to true, executing JavaScript in the Glance origin when users click the container entry.",
@@ -5459,19 +5287,6 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-124706"
   }, {
-    "id" : "CVE-2026-136495",
-    "description" : "PostgreSQL Anonymizer contains a vulnerability that allows masked roles to run RESTRICTED functions, such as anon.hash(), which they are not supposed to call. With transparent dynamic masking enabled, the check that forbids a masked role from calling a RESTRICTED function only inspects ordinary function calls in the top-level query. A masked role can bypass it by calling the function through a user-defined operator, inside a CREATE TABLE AS statement, or through a column default evaluated by a DDL statement. A masked role can then collect pairs of seed and hash values to brute-force the secret salt offline, or hash candidate values to recover the original data of masked columns. This extends a similar issue, fixed in 3.2.3, where the same check could be bypassed through a sub-select. The problem is resolved in PostgreSQL Anonymizer 3.4.0 and later versions.",
-    "publishedDate" : "2026-12-11T18:23:11.967",
-    "lastModifiedDate" : "2026-12-11T18:23:12.097",
-    "cvssScore" : 4.3,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00326,
-    "epssPercentile" : 0.27612,
-    "matchedKeywords" : [ "postgresql" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-136495"
-  }, {
     "id" : "CVE-2026-150748",
     "description" : "A vulnerability was found in zhangbw409 library_manager_system f6c9d9c96bf5d2a32ef741daeaa29d80e6db166b/56514767a5207caf5e04c2cea379dfaa8cb5f00b. Impacted is the function updateAdmin of the file src/main/java/com/zbw/controller/AdminController.java. The manipulation results in cross-site request forgery. It is possible to launch the attack remotely. The exploit has been made public and could be used. The project was informed of the problem early through an issue report but has not responded yet.",
     "publishedDate" : "2026-12-13T20:17:41.810",
@@ -5609,6 +5424,8 @@
     "cvssScore" : 4.3,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00348,
+    "epssPercentile" : 0.30089,
     "matchedKeywords" : [ "java" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-159275"
@@ -5805,54 +5622,6 @@
     "matchedKeywords" : [ "java" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-66962"
-  }, {
-    "id" : "CVE-2026-18407",
-    "description" : "node-wkhtmltopdf versions 0.3.0 through 0.4.0 derive command-line option names from arbitrary options-object keys and, on macOS and Linux, join the resulting arguments into a command interpreted by a shell. An attacker who can cause a consuming application to pass an attacker-controlled options object can use shell metacharacters in an option name to execute commands with the Node.js process privileges.",
-    "publishedDate" : "2026-12-11T00:17:22.177",
-    "lastModifiedDate" : "2026-12-11T00:17:22.177",
-    "severity" : "UNKNOWN",
-    "inKev" : false,
-    "epssScore" : 0.00869,
-    "epssPercentile" : 0.60438,
-    "matchedKeywords" : [ "node.js" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-18407"
-  }, {
-    "id" : "CVE-2026-12603",
-    "description" : "In Eclipse Implementation of JAXB versions before 4.0.8 and using Java 8-23, it is possible to supply a XML with many nested elements which cause that the recursive traversal exhausts the JVM thread stack, throwing StackOverflowError and crashing the processing thread.",
-    "publishedDate" : "2026-12-11T12:19:57.000",
-    "lastModifiedDate" : "2026-12-11T12:19:57.000",
-    "severity" : "UNKNOWN",
-    "inKev" : false,
-    "epssScore" : 0.00757,
-    "epssPercentile" : 0.56912,
-    "matchedKeywords" : [ "java" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-12603"
-  }, {
-    "id" : "CVE-2026-129313",
-    "description" : "Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.19.0, when the reference sidecar was enabled with allowComposites: false, which is the default at the STRICT and SECURE security levels, the policy was enforced only where the + operator built a composite of stored references, not where a composite handle was resolved. Because resolve() in libs/core/src/sidecar/reference-resolver.ts did not check the policy and a composite handle is plain data of a known shape, a script could write an object with that shape and have the host expand it when the value was passed to a tool. At the levels that forbid composites, a script could therefore have several stored values joined into one tool argument, although the maxResolvedSize limit still applied. Applications that do not enable the sidecar are not affected. This issue is fixed in version 2.19.0.",
-    "publishedDate" : "2026-12-11T18:22:28.047",
-    "lastModifiedDate" : "2026-12-11T18:22:28.047",
-    "severity" : "UNKNOWN",
-    "inKev" : false,
-    "epssScore" : 0.00731,
-    "epssPercentile" : 0.56033,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-129313"
-  }, {
-    "id" : "CVE-2026-149519",
-    "description" : "This vulnerability exists in the UNext Labs due to the coding-lab preview functionality executing untrusted JavaScript within the same origin as the main application, in conjunction with the authentication JWT cookie being configured without the HttpOnly attribute. An attacker could exploit this vulnerability by enticing a logged-in user to execute specially crafted JavaScript through the coding-lab preview on the targeted system.\nSuccessful exploitation of this vulnerability could allow the attacker to access the authentication JWT cookie of the logged-in user, potentially resulting in session hijacking and unauthorized access to the user's account on the targeted system.",
-    "publishedDate" : "2026-12-11T20:18:09.247",
-    "lastModifiedDate" : "2026-12-11T20:18:09.247",
-    "severity" : "UNKNOWN",
-    "inKev" : false,
-    "epssScore" : 0.00917,
-    "epssPercentile" : 0.61864,
-    "matchedKeywords" : [ "javascript" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-149519"
   }, {
     "id" : "CVE-2026-141187",
     "description" : "A stored Cross-Site Scripting (XSS) vulnerability in the legacy messaging interface of Blackboard Learn (Ultra), caused by improper validation of XSLT/XML files. An authenticated attacker with low privileges could execute JavaScript code in the victim's browser when the victim opens a malicious file, gain access to confidential information, and take control of the victim's account.",
@@ -7099,5 +6868,25 @@
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-159259"
+  }, {
+    "id" : "CVE-2026-159082",
+    "description" : "CVE Lite CLI is a command-line tool that scans JavaScript, TypeScript, and Python projects for vulnerable dependencies. In versions 1.41.0 through 1.41.3, generated fix commands are vulnerable to argument injection because npm interprets dependency alias names beginning with a hyphen as command-line options rather than package names. An attacker who controls the scanned project's lockfile or package.json can redirect dependency downloads to an attacker-controlled registry or re-enable install scripts if the user enables automatic fixes with --fix or manually runs a generated fix command. This issue is fixed in version 1.41.4.",
+    "publishedDate" : "2026-12-26T01:18:01.053",
+    "lastModifiedDate" : "2026-12-26T01:18:01.053",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "matchedKeywords" : [ "npm", "javascript", "typescript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-159082"
+  }, {
+    "id" : "CVE-2026-146899",
+    "description" : "Hubzilla before 11.4 has an XSS issue in which it does not properly sanitize or escape query parameters passed to the Authorize module, allowing an attacker to trick an authorized user into executing arbitrary JavaScript by clicking a link.",
+    "publishedDate" : "2026-12-26T03:18:00.587",
+    "lastModifiedDate" : "2026-12-26T03:18:00.730",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-146899"
   } ]
 }
