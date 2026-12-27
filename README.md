@@ -9,7 +9,7 @@ Veille quotidienne automatisée sur les vulnérabilités CVE ciblant les technol
 <!-- CVEILLE_SUMMARY_START -->
 ### Top 8 des menaces les plus dangereuses et prioritaires
 
-> **Dernière synchronisation** : `2026-12-26T12:44:00.719160442Z`
+> **Dernière synchronisation** : `2026-12-27T12:25:08.037586756Z`
 
 | CVE ID | Sévérité | CVSS | EPSS | KEV | Stack | Description |
 |---|---|---|---|---|---|---|
@@ -20,7 +20,7 @@ Veille quotidienne automatisée sur les vulnérabilités CVE ciblant les technol
 | [CVE-2026-158912](https://nvd.nist.gov/vuln/detail/CVE-2026-158912) | `CRITICAL` | 10.0 | 2.9% | Non | `npm` | A command injection vulnerability, MTLVULN-1631, has been identified in the... |
 | [CVE-2026-154890](https://nvd.nist.gov/vuln/detail/CVE-2026-154890) | `CRITICAL` | 9.9 | 0.6% | Non | `kubernetes` | A privilege escalation flaw was found in Operator Lifecycle Manager v0 (OLM... |
 | [CVE-2026-156530](https://nvd.nist.gov/vuln/detail/CVE-2026-156530) | `CRITICAL` | 9.9 | 0.7% | Non | `javascript` | OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webh... |
-| [CVE-2026-150649](https://nvd.nist.gov/vuln/detail/CVE-2026-150649) | `CRITICAL` | 9.8 | 0.7% | Non | `postgresql` | Letta through 0.16.8 contains an insecure default configuration in compose.... |
+| [CVE-2026-135912](https://nvd.nist.gov/vuln/detail/CVE-2026-135912) | `CRITICAL` | 9.8 | 1.0% | Non | `java` | Apache CXF’s JMS transport refuses inbound ObjectMessages unless allowObjec... |
 
 *Données détaillées historisées chaque jour dans [`data/`](data/) • Alimenté par NVD 2.0, CISA KEV & EPSS*
 <!-- CVEILLE_SUMMARY_END -->
