@@ -9,7 +9,7 @@ Veille quotidienne automatisée sur les vulnérabilités CVE ciblant les technol
 <!-- CVEILLE_SUMMARY_START -->
 ### Top 8 des menaces les plus dangereuses et prioritaires
 
-> **Dernière synchronisation** : `2026-12-27T12:25:08.037586756Z`
+> **Dernière synchronisation** : `2026-12-28T15:12:56.779106672Z`
 
 | CVE ID | Sévérité | CVSS | EPSS | KEV | Stack | Description |
 |---|---|---|---|---|---|---|
@@ -18,9 +18,9 @@ Veille quotidienne automatisée sur les vulnérabilités CVE ciblant les technol
 | [CVE-2026-155121](https://nvd.nist.gov/vuln/detail/CVE-2026-155121) | `CRITICAL` | 10.0 | 5.3% | Non | `npm` | A command injection vulnerability in the NuPoint Unified Messaging (NPM) co... |
 | [CVE-2026-102738](https://nvd.nist.gov/vuln/detail/CVE-2026-102738) | `CRITICAL` | 10.0 | 0.7% | Non | `nginx` | NPMplus is a fork of Nginx Proxy Manager with expanded features. In version... |
 | [CVE-2026-158912](https://nvd.nist.gov/vuln/detail/CVE-2026-158912) | `CRITICAL` | 10.0 | 2.9% | Non | `npm` | A command injection vulnerability, MTLVULN-1631, has been identified in the... |
+| [CVE-2026-160651](https://nvd.nist.gov/vuln/detail/CVE-2026-160651) | `CRITICAL` | 10.0 | 1.3% | Non | `kubernetes` | sshpiper before 1.6.4 contains an authentication bypass vulnerability in th... |
 | [CVE-2026-154890](https://nvd.nist.gov/vuln/detail/CVE-2026-154890) | `CRITICAL` | 9.9 | 0.6% | Non | `kubernetes` | A privilege escalation flaw was found in Operator Lifecycle Manager v0 (OLM... |
 | [CVE-2026-156530](https://nvd.nist.gov/vuln/detail/CVE-2026-156530) | `CRITICAL` | 9.9 | 0.7% | Non | `javascript` | OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webh... |
-| [CVE-2026-135912](https://nvd.nist.gov/vuln/detail/CVE-2026-135912) | `CRITICAL` | 9.8 | 1.0% | Non | `java` | Apache CXF’s JMS transport refuses inbound ObjectMessages unless allowObjec... |
 
 *Données détaillées historisées chaque jour dans [`data/`](data/) • Alimenté par NVD 2.0, CISA KEV & EPSS*
 <!-- CVEILLE_SUMMARY_END -->

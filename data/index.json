@@ -1,39 +1,39 @@
 {
-  "lastSync" : "2026-12-27T12:25:07.921528972Z",
-  "newToday" : 26,
+  "lastSync" : "2026-12-28T15:12:56.700781409Z",
+  "newToday" : 32,
   "stats" : {
-    "totalTracked" : 534,
-    "criticalCount" : 51,
-    "highCount" : 151,
-    "mediumCount" : 209,
-    "lowCount" : 12,
+    "totalTracked" : 550,
+    "criticalCount" : 52,
+    "highCount" : 158,
+    "mediumCount" : 212,
+    "lowCount" : 11,
     "kevCount" : 1,
-    "alertCount" : 175,
+    "alertCount" : 184,
     "avgEpss" : 0.005,
     "severityDistribution" : {
-      "CRITICAL" : 51,
-      "HIGH" : 151,
-      "MEDIUM" : 209,
-      "LOW" : 12
+      "CRITICAL" : 52,
+      "HIGH" : 158,
+      "MEDIUM" : 212,
+      "LOW" : 11
     },
     "topTechnologies" : {
-      "javascript" : 223,
-      "java" : 105,
-      "node.js" : 48,
-      "kubernetes" : 25,
+      "javascript" : 231,
+      "java" : 107,
+      "node.js" : 49,
+      "kubernetes" : 27,
       "docker" : 24,
       "tomcat" : 22,
       "postgresql" : 22,
-      "npm" : 19,
-      "nginx" : 18,
-      "keycloak" : 16,
+      "npm" : 20,
+      "nginx" : 19,
+      "keycloak" : 18,
       "spring" : 10,
       "jackson" : 4,
       "hibernate" : 3,
       "typescript" : 3,
       "log4j" : 2
     },
-    "lastSyncTimestamp" : "2026-12-27T12:25:08.037586756Z"
+    "lastSyncTimestamp" : "2026-12-28T15:12:56.779106672Z"
   },
   "cves" : [ {
     "id" : "CVE-2026-155117",
@@ -108,6 +108,19 @@
     "matchedKeywords" : [ "npm" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-158912"
+  }, {
+    "id" : "CVE-2026-160651",
+    "description" : "sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys. Unauthenticated remote attackers connecting with a matching username can log in with any password and reach upstream hosts or pods using stored keys, secrets or pods/exec access.",
+    "publishedDate" : "2026-12-28T02:19:19.840",
+    "lastModifiedDate" : "2026-12-28T02:19:19.840",
+    "cvssScore" : 10.0,
+    "severity" : "CRITICAL",
+    "inKev" : false,
+    "epssScore" : 0.01299,
+    "epssPercentile" : 0.72109,
+    "matchedKeywords" : [ "kubernetes" ],
+    "isAlert" : true,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160651"
   }, {
     "id" : "CVE-2026-154890",
     "description" : "A privilege escalation flaw was found in Operator Lifecycle Manager v0 (OLMv0) role aggregation as utilized by OpenShift Data Foundation. OLMv0 automatically aggregates permissions for operator-owned custom resources into default Kubernetes roles. A user granted an affected role through a namespace RoleBinding can create custom resources that trigger privileged actions by installed storage operators without sufficient authorization validation. Depending on the custom resource, an attacker can access sensitive storage secrets across namespaces, compromise volume snapshots, or escalate privileges to cluster administrator.",
@@ -942,6 +955,19 @@
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160039"
   }, {
+    "id" : "CVE-2026-160695",
+    "description" : "The local API server in BloopAI Vibe Kanban (npm package vibe-kanban) before 0.1.47 listens on 127.0.0.1 without authentication and relied only on an Origin check, which also accepted any request whose Origin matched its Host header. A remote attacker can use DNS rebinding so that a web page visited by the user sends requests to the local server with both Host and Origin set to the attacker's domain. While Vibe Kanban is running, this lets the page use the local API as that user to read machine and configuration information, list directories, change the app config, add MCP servers with attacker-chosen commands to coding-agent configuration, and run commands on the machine through the terminal WebSocket.",
+    "publishedDate" : "2026-12-28T05:19:40.560",
+    "lastModifiedDate" : "2026-12-28T05:19:40.560",
+    "cvssScore" : 8.8,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "epssScore" : 0.00473,
+    "epssPercentile" : 0.42212,
+    "matchedKeywords" : [ "npm" ],
+    "isAlert" : true,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160695"
+  }, {
     "id" : "CVE-2026-156054",
     "description" : "WWBN AVideo before 29.11.0 contains a stored cross-site scripting vulnerability in the Live plugin restream-logs admin view that allows authenticated streamers to inject scripts via the unescaped logFile value. Attackers owning a restream destination can submit a crafted logFile through the add.json.php restreamer callback to execute JavaScript in an administrator's session and perform administrative actions.",
     "publishedDate" : "2026-12-20T21:16:51.113",
@@ -1056,6 +1082,32 @@
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-156963"
+  }, {
+    "id" : "CVE-2026-160673",
+    "description" : "Magic through 24.5.19 contains a cross-site scripting vulnerability in the dashboard because oidcAuthorizeUrl() in oidc.ts builds sign-in addresses from OpenID provider URLs without scheme validation. Attackers can lure administrators to a ?backend= link pointing to a malicious backend returning a javascript: provider URL, running script that reads stored backend tokens.",
+    "publishedDate" : "2026-12-28T02:19:24.080",
+    "lastModifiedDate" : "2026-12-28T02:19:24.080",
+    "cvssScore" : 8.2,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "epssScore" : 0.0052,
+    "epssPercentile" : 0.45469,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : true,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160673"
+  }, {
+    "id" : "CVE-2026-160674",
+    "description" : "The Magic Cloud OAuth module before 1.0.1 contains a cross-site scripting and open redirect vulnerability in authorize.get.hl that serves the consent page without validating redirect_uri when client_id is absent. Attackers can send a link with a javascript: redirect_uri so a victim clicking Deny runs script in the Magic server origin or is redirected to attacker sites.",
+    "publishedDate" : "2026-12-28T02:19:24.260",
+    "lastModifiedDate" : "2026-12-28T14:19:41.550",
+    "cvssScore" : 8.2,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "epssScore" : 0.0052,
+    "epssPercentile" : 0.45469,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : true,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160674"
   }, {
     "id" : "CVE-2026-151423",
     "description" : "Wiredoor before 1.8.3 contains an nginx configuration injection vulnerability that allows non-admin node token holders to inject location directives via the skipAuthRoutes field. Attackers can send crafted lines with curly braces to POST /api/cli/expose/http, adding an unauthenticated regex catch-all location that bypasses requireAuth and hijacks other nodes' traffic.",
@@ -1317,6 +1369,32 @@
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-124454"
   }, {
+    "id" : "CVE-2026-113878",
+    "description" : "Missing critical step in gssapi-with-mic SSH authentication in sshd-core in Apache MINA SSHD, versions 0.6.0 to 2.20.1 and 3.0.0-M1 to 3.0.0-M7.\n\n\n\n\nApache MINA SSHD is a Java library for client- and server-side SSH. In the server-side implementation of gssapi-with-mic authentication, checking the MIC can be bypassed.\n\n\n\n\nUsers are recommended to upgrade to version 2.21.0 or 3.0.0-M8, which fix this issue.",
+    "publishedDate" : "2026-12-27T20:19:35.100",
+    "lastModifiedDate" : "2026-12-27T20:19:35.100",
+    "cvssScore" : 8.1,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "epssScore" : 0.00768,
+    "epssPercentile" : 0.57334,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : true,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-113878"
+  }, {
+    "id" : "CVE-2026-145781",
+    "description" : "Improper workflow enforcement in component sshd-core in Apache MINA SSHD, versions <= 2.20.1 and 3.0.0-M1 to 3.0.0-M7 can lead to an SSH server accepting multiple SSH_MSG_SERVICE_REQUESTs for the same SSH service.\n\n\n\n\nApache MINA SSHD is a Java library for client- and server-side SSH. The server may accept multiple SSH_MSG_SERVICE_REQUESTs for an already running service. If that service is the authentication service \"ssh_userauth\" and authentication has not yet completed, counters for the number of failed log-in attempts and the like are reset. The client can in this way bypass restrictions on the number of failed log-in attempts. If the server additionally uses a org.apache.sshd.server.auth.pubkey.CachingPublicKeyAuthenticator, it is possible for a client to force a sequence of events that in the end allow it to successfully authenticate with its key but with the name of another user.\n\n\n\n\nUsers are recommended to upgrade to versions 2.21.0 or 3.0.0-M8, which fix this issue.",
+    "publishedDate" : "2026-12-27T20:19:36.987",
+    "lastModifiedDate" : "2026-12-27T20:19:36.987",
+    "cvssScore" : 8.1,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "epssScore" : 0.00734,
+    "epssPercentile" : 0.56124,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : true,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-145781"
+  }, {
     "id" : "CVE-2026-151909",
     "description" : "BaaRai ARTEX before 0.7.1 contains an unchecked error handling vulnerability in the Docker sandbox runner where Kill and Delete report success without verifying container removal. When Docker transport or status failures occur, worker and egress-proxy containers can keep running after operators pause or delete tasks, undermining the kill switch and losing state needed for retry.",
     "publishedDate" : "2026-12-14T22:19:24.797",
@@ -1446,6 +1524,19 @@
     "matchedKeywords" : [ "java" ],
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-107872"
+  }, {
+    "id" : "CVE-2026-160654",
+    "description" : "Semantic Notes Vault MCP (obsidian-mcp-plugin) before 0.13.4 contains a code injection vulnerability in ExpressionEvaluator.evaluate() that allows attackers to bypass assertNoForbiddenAccess() using non-literal computed property keys. Attackers can place a crafted .base file in a shared or synced vault to execute JavaScript with Node.js access when an MCP client queries it through the bases tool.",
+    "publishedDate" : "2026-12-28T02:19:20.380",
+    "lastModifiedDate" : "2026-12-28T02:19:20.380",
+    "cvssScore" : 7.8,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "epssScore" : 0.00311,
+    "epssPercentile" : 0.25089,
+    "matchedKeywords" : [ "javascript", "node.js" ],
+    "isAlert" : true,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160654"
   }, {
     "id" : "CVE-2026-127241",
     "description" : "SolarWinds Observability Kubernetes collector was affected by an information disclosure vulnerability. A specific pod configuration can receive the collector's API token.",
@@ -2295,6 +2386,32 @@
     "isAlert" : true,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160214"
   }, {
+    "id" : "CVE-2026-160573",
+    "description" : "Solon before 3.10.4 contains a deserialization of untrusted data vulnerability in the javabin serializer used by solon-cache-jedis and solon-sessionstate-jedis, which calls ObjectInputStreamEx.readObject() without an ObjectInputFilter or class allowlist. Attackers able to write cache or session values in the backing Redis instance can store serialized Java objects that achieve code execution when deserialized via a classpath gadget chain.",
+    "publishedDate" : "2026-12-27T14:19:48.837",
+    "lastModifiedDate" : "2026-12-28T14:19:38.950",
+    "cvssScore" : 7.5,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "epssScore" : 0.00737,
+    "epssPercentile" : 0.56245,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : true,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160573"
+  }, {
+    "id" : "CVE-2026-145734",
+    "description" : "In HAProxy before 3.4.9, a reachable assertion in the HTTP/3 implementation of allows a remote, unauthenticated attacker to crash the entire HAProxy process by sending a crafted HTTP/3 stream ending in an incomplete DATA frame, resulting in a denial of service. Only deployments with a QUIC/HTTP/3 listener are affected. The issue affects HAProxy Community Edition 2.8.x through 3.4.x, as well as HAProxy Enterprise, HAProxy ALOHA, the HAProxy Kubernetes Ingress Controller, and HAProxy Unified Gateway.",
+    "publishedDate" : "2026-12-27T23:18:01.610",
+    "lastModifiedDate" : "2026-12-27T23:18:01.610",
+    "cvssScore" : 7.5,
+    "severity" : "HIGH",
+    "inKev" : false,
+    "epssScore" : 0.01556,
+    "epssPercentile" : 0.76681,
+    "matchedKeywords" : [ "kubernetes" ],
+    "isAlert" : true,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-145734"
+  }, {
     "id" : "CVE-2026-133222",
     "description" : "A flaw was found in Keycloak. When an external identity provider is configured as link-only to connect accounts without allowing direct logins, Keycloak fails to enforce this restriction during token exchange and authorization requests. A client holding a valid external identity token can exploit this flaw to obtain access tokens for the linked account without completing the standard login procedure. This enables an attacker to bypass critical security controls, including Multi-Factor Authentication (MFA), and gain unauthorized access to user accounts.",
     "publishedDate" : "2026-12-15T16:18:08.010",
@@ -2359,19 +2476,6 @@
     "matchedKeywords" : [ "postgresql" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160082"
-  }, {
-    "id" : "CVE-2026-150768",
-    "description" : "A vulnerability was determined in Aklivity Zilla 2.6.0/2.7.1/2.8.4. This issue affects the function enterQualified_name of the file incubator/binding-pgsql/src/main/java/io/aklivity/zilla/runtime/binding/pgsql/parser/listener/SqlCreateZtableTopicListener.java of the component binding-risingwave. Executing a manipulation can lead to sql injection. It is possible to launch the attack remotely. The exploit has been publicly disclosed and may be utilized. The project was informed of the problem early through an issue report but has not responded yet.",
-    "publishedDate" : "2026-12-13T23:18:10.993",
-    "lastModifiedDate" : "2026-12-14T19:18:24.013",
-    "cvssScore" : 7.3,
-    "severity" : "HIGH",
-    "inKev" : false,
-    "epssScore" : 0.00412,
-    "epssPercentile" : 0.37531,
-    "matchedKeywords" : [ "java" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150768"
   }, {
     "id" : "CVE-2026-150780",
     "description" : "A security flaw has been discovered in yuzutech kroki up to 0.34.0. This issue affects some unknown processing of the file server/src/main/java/io/kroki/server/service/Bytefield.java. Performing a manipulation results in code injection. The attack can be initiated remotely. Upgrading to version 0.35.0 is capable of addressing this issue. The patch is named 5caca7bdf7b643be0f2bbed323f71977d46dcc01. The affected component should be upgraded.",
@@ -2465,10 +2569,12 @@
     "id" : "CVE-2026-160152",
     "description" : "A security flaw has been discovered in lsgwr spring-boot-online-exam up to 0.9. Affected by this vulnerability is an unknown functionality of the file backend/src/main/java/lsgwr/exam/utils/JwtUtils.java of the component Backend JWT Authentication Module. Performing a manipulation results in use of hard-coded cryptographic key\r . Remote exploitation of the attack is possible. The exploit has been released to the public and may be used for attacks. The project was informed of the problem early through an issue report but has not responded yet.",
     "publishedDate" : "2026-12-27T07:17:22.323",
-    "lastModifiedDate" : "2026-12-27T07:17:22.757",
+    "lastModifiedDate" : "2026-12-28T14:19:29.637",
     "cvssScore" : 7.3,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.0061,
+    "epssPercentile" : 0.50625,
     "matchedKeywords" : [ "java" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160152"
@@ -2480,6 +2586,8 @@
     "cvssScore" : 7.3,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00346,
+    "epssPercentile" : 0.29542,
     "matchedKeywords" : [ "java" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160157"
@@ -2487,10 +2595,12 @@
     "id" : "CVE-2026-160167",
     "description" : "A vulnerability was found in TastSong CrazyCar up to 9.6.0. This issue affects some unknown processing of the file CrazyCarServer/src/main/java/com/tastsong/crazycar/utils/Util.java of the component Server. The manipulation results in use of hard-coded cryptographic key\r . It is possible to launch the attack remotely. The exploit has been made public and could be used. The reported GitHub issue was closed with the reason \"completed\". However, it was not possible to determine the PR or commit which could have fixed this issue.",
     "publishedDate" : "2026-12-27T11:17:58.737",
-    "lastModifiedDate" : "2026-12-27T11:18:02.517",
+    "lastModifiedDate" : "2026-12-28T14:19:30.757",
     "cvssScore" : 7.3,
     "severity" : "HIGH",
     "inKev" : false,
+    "epssScore" : 0.00359,
+    "epssPercentile" : 0.31041,
     "matchedKeywords" : [ "java" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160167"
@@ -2872,6 +2982,32 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-159555"
   }, {
+    "id" : "CVE-2026-120321",
+    "description" : "File handle leak on an error path in component sshd-sftp in Apache MINA SSHD versions 1.0.0 to 2.20.1 and 3.0.0-M1 to 3.0.0-M7 can lead to a OS file handle exhaustion.\n\n\n\n\nApache MINA SSHD is a Java library for client- and server-side SSH. The server-side SFTP support has a file handle leak in an error path that may lead to OS file handle exhaustion for the Java process of the server.\n\n\n\n\nUsers are recommended to upgrade to versions 2.21.0 or 3.0.0-M8, which fix this issue.",
+    "publishedDate" : "2026-12-27T20:19:36.297",
+    "lastModifiedDate" : "2026-12-27T20:19:36.297",
+    "cvssScore" : 6.5,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "epssScore" : 0.00795,
+    "epssPercentile" : 0.5823,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-120321"
+  }, {
+    "id" : "CVE-2026-124322",
+    "description" : "Possible memory exhaustion in sshd-scp in Apache MINA SSHD, versions 2.5.0 to 2.20.1 and 3.0.0-M1 to 3.0.0-M7 with WinSCP clients.\n\n\n\n\nApache MINA SSHD is a library for client- and server-side SSH. When its SCP implementation detects a WinSCP client, it provides a limited shell to support some commands commonly sent by WinSCP. When reading commands, this shell would read and buffer characters until a newline was encountered without limit. A malicious client never sending a newline could exhaust server-side memory of the Java process.\n\n\n\n\nUsers are recommended to upgrade to version 2.21.0 or 3.0.0-M8, which fix this issue. There is a new maximum command length setting that server implementors can set; by default command lines are now capped at 32k characters.",
+    "publishedDate" : "2026-12-27T20:19:36.490",
+    "lastModifiedDate" : "2026-12-27T20:19:36.490",
+    "cvssScore" : 6.5,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "epssScore" : 0.00796,
+    "epssPercentile" : 0.58258,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-124322"
+  }, {
     "id" : "CVE-2026-149591",
     "description" : "The Master Addons for Elementor – Elementor Addons, Widgets, Mega Menu Builder, Popup Builder, Widget Builder & Template Kits plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'actions[save_builder].data.elements[].settings.ma_el_adv_image_link.custom_attributes' parameter in all versions up to, and including, 3.2.8 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The attribute name filter strips non-alphanumeric characters but does not block event-handler names such as onerror, onmouseenter, or onload, and values are processed only through esc_attr(), which does not neutralize JavaScript in an event-handler attribute context.",
     "publishedDate" : "2026-12-15T06:20:30.730",
@@ -2924,18 +3060,18 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-159035"
   }, {
-    "id" : "CVE-2026-150750",
-    "description" : "A vulnerability was identified in zhangbw409 library_manager_system f6c9d9c96bf5d2a32ef741daeaa29d80e6db166b/56514767a5207caf5e04c2cea379dfaa8cb5f00b. The impacted element is the function adminLogin of the file src/main/java/com/zbw/controller/AdminController.java. Such manipulation leads to session fixiation. The attack can be launched remotely. The exploit is publicly available and might be used. The project was informed of the problem early through an issue report but has not responded yet.",
-    "publishedDate" : "2026-12-13T21:17:41.013",
-    "lastModifiedDate" : "2026-12-14T19:18:22.533",
-    "cvssScore" : 6.3,
+    "id" : "CVE-2026-160631",
+    "description" : "pH7Builder before 18.5.0 contains a stored cross-site scripting vulnerability in the instant messenger because MessengerAjax::setJsonContent() builds JSON from sanitized messages without JSON encoding. Authenticated members with messaging permission can send JSON unicode escapes that bypass the tag filter and execute JavaScript in online recipients' browsers without interaction.",
+    "publishedDate" : "2026-12-28T00:19:10.763",
+    "lastModifiedDate" : "2026-12-28T14:19:40.310",
+    "cvssScore" : 6.4,
     "severity" : "MEDIUM",
     "inKev" : false,
-    "epssScore" : 0.0035,
-    "epssPercentile" : 0.30528,
-    "matchedKeywords" : [ "java" ],
+    "epssScore" : 0.00207,
+    "epssPercentile" : 0.1083,
+    "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150750"
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160631"
   }, {
     "id" : "CVE-2026-151999",
     "description" : "A vulnerability has been found in KnowageLabs Knowage-Server up to 9.0.12/9.1.0. The affected element is the function extractFolder of the file ResourceManagerAPIImpl.java of the component Resource Manager. The manipulation leads to path traversal. The attack can be initiated remotely. The exploit has been disclosed to the public and may be used. Upgrading to version 9.0.13 and 9.1.1 is sufficient to fix this issue. The identifier of the patch is 9c9d1ebd30260cca5bb78c72d8f7d23225f18ace. You should upgrade the affected component.",
@@ -3215,6 +3351,8 @@
     "cvssScore" : 6.3,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00329,
+    "epssPercentile" : 0.27349,
     "matchedKeywords" : [ "java" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160135"
@@ -3709,6 +3847,19 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160210"
   }, {
+    "id" : "CVE-2026-160633",
+    "description" : "pH7Builder before 20.0.0 contains a reflected cross-site scripting vulnerability in Design::message() and Design::error() that allows unauthenticated attackers to inject script via the msg and err parameters. Attackers can craft links using backslash escapes like \\x3c that bypass HTML encoding and decode into markup in Apprise() dialogs, executing JavaScript in victims' browsers.",
+    "publishedDate" : "2026-12-28T00:19:11.310",
+    "lastModifiedDate" : "2026-12-28T00:19:11.507",
+    "cvssScore" : 6.1,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "epssScore" : 0.00226,
+    "epssPercentile" : 0.13528,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160633"
+  }, {
     "id" : "CVE-2026-151513",
     "description" : "Axios 0.25.0 before 0.35.0 and 1.0.0 before 1.21.0 forwards caller-supplied Authorization and Cookie headers when its Node.js HTTP adapter follows a redirect to a strict subdomain, because the follow-redirects dependency treats subdomains as credential-safe. Attackers who control or observe a subdomain and induce a trusted host to redirect there can capture bearer tokens, API credentials, or cookie values.",
     "publishedDate" : "2026-12-14T15:18:09.427",
@@ -3774,6 +3925,19 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-145685"
   }, {
+    "id" : "CVE-2026-147699",
+    "description" : "A bug in the client-side implementation in sshd-core in Apache MINA SSHD, versions < 2.21.0 and 3.0.0-M1 to 3.0.0-M7, can enable a man-in-the-middle attacker to trick the client into accepting data from the attacker before the initial key exchange is done.\n\n\n\n\nApache MINA SSHD is a Java library for client- and server-side SSH.\n\n\n\n\nThis vulnerability affects only the client side of Apache MINA SSHD. The client session will not be able to write any data (and the attacker thus not be able to see any data from the client) because the initial key exchange is stalled. But in some circumstances an attacker would be able to send channel data to the client, which the client would process not as part of the key exchange but as channel data.\n\n\n\n\nUsers are recommended to upgrade to versions 2.21.0 or 3.0.0-M8, which fix this issue.",
+    "publishedDate" : "2026-12-27T20:19:37.327",
+    "lastModifiedDate" : "2026-12-27T20:19:37.327",
+    "cvssScore" : 5.9,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "epssScore" : 0.00633,
+    "epssPercentile" : 0.51822,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-147699"
+  }, {
     "id" : "CVE-2026-155222",
     "description" : "Server-side request forgery exists in remote URL loading in Amazon Deep Java Library before 0.37.0. This might allow an actor who controls an artifact URL to send requests to non-public network destinations via a URL that points to one directly or through an HTTP redirect. These destinations include the cloud instance metadata service. The actor might also be able to learn each destination's reachability, error text, and a digest of the response.\n\n\n\nTo remediate this issue, users should upgrade to version 0.37.0 or later, which refuses non-public destinations for HTTP and HTTPS URLs. In 0.37.0 and later, host names are still resolved before the destination check, and file:// URLs passed to the model-loading API are still accepted because that API's caller is trusted, so applications should not pass untrusted URLs to it.",
     "publishedDate" : "2026-12-18T20:19:14.603",
@@ -3838,45 +4002,6 @@
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-115551"
-  }, {
-    "id" : "CVE-2026-150466",
-    "description" : "A vulnerability was determined in yangzongzhuan RuoYi-Vue up to 3.9.2. Affected by this issue is the function Avatar of the file ruoyi-admin/src/main/java/com/ruoyi/web/controller/system/SysProfileController.java. This manipulation of the argument Avatar causes path traversal. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized. Patch name: 2bb73cf61ee564a44e37fdc664852edf7f876af2. To fix this issue, it is recommended to deploy a patch.",
-    "publishedDate" : "2026-12-13T02:18:04.927",
-    "lastModifiedDate" : "2026-12-14T19:18:14.733",
-    "cvssScore" : 5.4,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00456,
-    "epssPercentile" : 0.41341,
-    "matchedKeywords" : [ "java" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150466"
-  }, {
-    "id" : "CVE-2026-150467",
-    "description" : "A vulnerability was identified in yangzongzhuan RuoYi up to 4.8.3. This affects the function updateAvatar of the file ruoyi-admin/src/main/java/com/ruoyi/web/controller/system/SysProfileController.java of the component System Profile Module. Such manipulation of the argument Avatar leads to path traversal. The attack may be performed from remote. Upgrading to version 4.8.4 is able to mitigate this issue. The name of the patch is 065fae54b008e9b7f0bbe05b6e8e6ba78f870f3f. The affected component should be upgraded.",
-    "publishedDate" : "2026-12-13T02:18:06.440",
-    "lastModifiedDate" : "2026-12-13T02:18:06.653",
-    "cvssScore" : 5.4,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00467,
-    "epssPercentile" : 0.42145,
-    "matchedKeywords" : [ "java" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150467"
-  }, {
-    "id" : "CVE-2026-150617",
-    "description" : "A vulnerability was detected in elunez eladmin up to 2.7. This vulnerability affects the function updateUser of the file eladmin-system/src/main/java/me/zhengjie/modules/system/rest/UserController.java of the component eladmin-system. The manipulation of the argument roles results in improper authorization. The attack may be launched remotely. The exploit is now public and may be used. Upgrading to version 2.8 is able to resolve this issue. The patch is identified as 6b1950bfd15d8bcebe726922bcb8ad2476649f1c. It is advisable to upgrade the affected component.",
-    "publishedDate" : "2026-12-13T05:19:10.737",
-    "lastModifiedDate" : "2026-12-13T05:19:12.413",
-    "cvssScore" : 5.4,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00355,
-    "epssPercentile" : 0.31142,
-    "matchedKeywords" : [ "java" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150617"
   }, {
     "id" : "CVE-2026-144929",
     "description" : "Missing Authorization in the web analytics configuration services in Apache OFBiz 24.09 before 24.09.08 on all platforms allows a remote authenticated back-office user with only view access to the Content application to store JavaScript that runs in the browser of every user who opens a back-office page, including administrators, via the create and update web analytics configuration requests, which did not enforce an update permission. Users are recommended to upgrade to version 24.09.08, which fixes this issue.",
@@ -4838,6 +4963,19 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160217"
   }, {
+    "id" : "CVE-2026-160632",
+    "description" : "pH7Builder before 18.5.0 contains a stored cross-site scripting vulnerability that allows authenticated members to inject script by submitting abuse reports with crafted url values. Attackers can close the href attribute in the admin report.tpl template with an onfocus handler and autofocus to execute JavaScript in administrator sessions.",
+    "publishedDate" : "2026-12-28T00:19:11.040",
+    "lastModifiedDate" : "2026-12-28T00:19:11.270",
+    "cvssScore" : 5.4,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "epssScore" : 0.00171,
+    "epssPercentile" : 0.06233,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160632"
+  }, {
     "id" : "CVE-2026-151510",
     "description" : "Axios 0.20.0 before 0.35.0 and 1.0.0 before 1.21.0 undercount request body size on the default redirect-capable Node.js HTTP/1 transport, because follow-redirects enforces maxBodyLength using UTF-16 code units while Node.js writes UTF-8 bytes. Attackers whose multibyte text an application relays through a string-emitting stream can push roughly three times the configured byte limit to the destination before rejection, consuming excess bandwidth or upload quota.",
     "publishedDate" : "2026-12-14T15:18:08.797",
@@ -4994,6 +5132,32 @@
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-159561"
   }, {
+    "id" : "CVE-2026-160181",
+    "description" : "A vulnerability was detected in Tencent APIJSON up to 8.4.5. This affects the function execute of the file DemoController.java of the component APIJSONBoot-MultiDataSource. Performing a manipulation of the argument uri results in server-side request forgery. Remote exploitation of the attack is possible. The exploit is now public and may be used. Project maintainer disputed the report, stating the API is \"just for database SQL testing in testing environment\", that users should set Log.DEBUG=false before production \"so that it won't be a real problem\".",
+    "publishedDate" : "2026-12-27T14:19:40.200",
+    "lastModifiedDate" : "2026-12-27T14:19:40.420",
+    "cvssScore" : 5.3,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "epssScore" : 0.00406,
+    "epssPercentile" : 0.36431,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160181"
+  }, {
+    "id" : "CVE-2026-160693",
+    "description" : "Geode Server (geode-sdk/server) 0.39.2 before 0.61.4 determines the client IP address from the client-controlled Forwarded and X-Forwarded-For request headers, via actix-web's ConnectionInfo::realip_remote_addr, in the mod version download (/v1/mods/{id}/version/{version}/download), GitHub device-flow login (POST /v1/login/github), and login polling (POST /v1/login/github/poll) endpoints. A remote unauthenticated attacker can spoof their IP address to inflate mod download counts, or to bypass the IP binding of GitHub device-flow login attempts and hijack another user's login when combined with a separate vulnerability. Deployments that expose the server directly, or behind a reverse proxy that forwards these headers (including the provided example nginx configuration), are affected.",
+    "publishedDate" : "2026-12-28T04:18:04.500",
+    "lastModifiedDate" : "2026-12-28T13:18:14.470",
+    "cvssScore" : 5.3,
+    "severity" : "MEDIUM",
+    "inKev" : false,
+    "epssScore" : 0.00348,
+    "epssPercentile" : 0.29741,
+    "matchedKeywords" : [ "nginx" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160693"
+  }, {
     "id" : "CVE-2026-153086",
     "description" : "Insufficiently protected credentials in the edit form of stored credentials of Cyberwatch Vulnerability Manager and Compliance Manager 15.8.0 before 16.3.0 allow a remote authenticated user who can edit a Kubeconfig file credential, such as a System Administrator restricted to the project of the credential, to read the decrypted content of the stored kubeconfig file, which can contain credentials of Kubernetes clusters, via the edit page of the credential.",
     "publishedDate" : "2026-12-15T23:18:41.810",
@@ -5053,6 +5217,8 @@
     "cvssScore" : 4.8,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00335,
+    "epssPercentile" : 0.28132,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160453"
@@ -5173,19 +5339,6 @@
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-124706"
-  }, {
-    "id" : "CVE-2026-150748",
-    "description" : "A vulnerability was found in zhangbw409 library_manager_system f6c9d9c96bf5d2a32ef741daeaa29d80e6db166b/56514767a5207caf5e04c2cea379dfaa8cb5f00b. Impacted is the function updateAdmin of the file src/main/java/com/zbw/controller/AdminController.java. The manipulation results in cross-site request forgery. It is possible to launch the attack remotely. The exploit has been made public and could be used. The project was informed of the problem early through an issue report but has not responded yet.",
-    "publishedDate" : "2026-12-13T20:17:41.810",
-    "lastModifiedDate" : "2026-12-13T20:17:42.030",
-    "cvssScore" : 4.3,
-    "severity" : "MEDIUM",
-    "inKev" : false,
-    "epssScore" : 0.00217,
-    "epssPercentile" : 0.12631,
-    "matchedKeywords" : [ "java" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150748"
   }, {
     "id" : "CVE-2026-151442",
     "description" : "A flaw was found in the keycloak-services component of Keycloak, which handles authentication and authorization services. When a user approves or denies an OAuth 2.0 Device Authorization request, the system fails to maintain the original expiration time for the associated security token in the cache. This causes the token to remain in memory indefinitely, allowing an authenticated user to intentionally or accidentally exhaust server memory over time, potentially leading to a system crash or requiring a restart.",
@@ -5324,6 +5477,8 @@
     "cvssScore" : 4.3,
     "severity" : "MEDIUM",
     "inKev" : false,
+    "epssScore" : 0.00271,
+    "epssPercentile" : 0.1987,
     "matchedKeywords" : [ "java" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160170"
@@ -5390,19 +5545,6 @@
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150375"
-  }, {
-    "id" : "CVE-2026-150753",
-    "description" : "A weakness has been identified in Youseries UReport up to 2.2.9. This impacts the function buildStyle of the file ureport2-core/src/main/java/com/bstek/ureport/definition/ReportDefinition.java. Executing a manipulation of the argument font-family can lead to cross site scripting. The attack may be launched remotely. The exploit has been made available to the public and could be used for attacks. The project was informed of the problem early through an issue report but has not responded yet.",
-    "publishedDate" : "2026-12-13T21:17:41.553",
-    "lastModifiedDate" : "2026-12-13T21:17:41.787",
-    "cvssScore" : 3.5,
-    "severity" : "LOW",
-    "inKev" : false,
-    "epssScore" : 0.00348,
-    "epssPercentile" : 0.30292,
-    "matchedKeywords" : [ "java" ],
-    "isAlert" : false,
-    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-150753"
   }, {
     "id" : "CVE-2026-153339",
     "description" : "A weakness has been identified in Sismics Teedy up to 1.11. This affects the function data of the file docs-web/src/main/java/com/sismics/docs/rest/resource/FileResource.java of the component Data Endpoint. Executing a manipulation can lead to cross site scripting. The attack may be performed from remote. Upgrading to version 1.12 is able to mitigate this issue. This patch is called 53ef6a7a7995c3bd14ff6ed0c70d26b5eb776d17. Upgrading the affected component is advised.",
@@ -6771,6 +6913,8 @@
     "lastModifiedDate" : "2026-12-26T21:18:31.453",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00268,
+    "epssPercentile" : 0.19484,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-160387"
@@ -6781,6 +6925,8 @@
     "lastModifiedDate" : "2026-12-27T06:18:03.307",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00288,
+    "epssPercentile" : 0.2227,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-117595"
@@ -6791,8 +6937,80 @@
     "lastModifiedDate" : "2026-12-27T06:18:04.850",
     "severity" : "UNKNOWN",
     "inKev" : false,
+    "epssScore" : 0.00288,
+    "epssPercentile" : 0.22271,
     "matchedKeywords" : [ "javascript" ],
     "isAlert" : false,
     "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137638"
+  }, {
+    "id" : "CVE-2026-137445",
+    "description" : "In the Apache Airflow Keycloak provider 0.7.2 through 0.14.0, the default permissions created by `airflow keycloak-auth-manager create-all` and `create-permissions` in single-team mode gave the Viewer, User and Op roles an unrestricted read-only permission, and admin-only views were limited to administrators only when multi-team mode was enabled. A user with the Viewer role could therefore read the audit log, Variable values and Connection details. Deployments are affected when they use the Keycloak auth manager without multi-team mode, provisioned the Keycloak permissions with the provider's CLI, and use the AFFIRMATIVE decision strategy. This is the single-team counterpart of CVE-2026-92228, whose fix covered only team provisioning. Users are recommended to upgrade apache-airflow-providers-keycloak to 0.15.0 or later, which also includes the fix for CVE-2026-92228, and to re-run `airflow keycloak-auth-manager create-permissions` so existing realms get the narrowed permissions.",
+    "publishedDate" : "2026-12-27T19:18:08.150",
+    "lastModifiedDate" : "2026-12-27T19:18:09.660",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00227,
+    "epssPercentile" : 0.13594,
+    "matchedKeywords" : [ "keycloak" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137445"
+  }, {
+    "id" : "CVE-2026-137658",
+    "description" : "In the Apache Airflow Keycloak auth manager, the fix for CVE-2026-76186 did not cover the refresh-token cookie. When the access token expired, the session was refreshed with the refresh token held in the cookie, without checking that it belonged to the signed-in user. An authenticated Airflow user holding another user's Keycloak refresh token could take over that user's session. Users who upgraded for CVE-2026-76186 must also apply this fix. Users are advised to upgrade apache-airflow-providers-keycloak to 0.14.0 or later.",
+    "publishedDate" : "2026-12-27T19:18:09.720",
+    "lastModifiedDate" : "2026-12-27T19:18:09.820",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00239,
+    "epssPercentile" : 0.15426,
+    "matchedKeywords" : [ "keycloak" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-137658"
+  }, {
+    "id" : "CVE-2026-142467",
+    "description" : "Improper validation of durable subscription identifiers in the KahaDB persistence store in Apache ActiveMQ Classic allows a remote client with permission to create durable topic subscriptions to cause a broker-wide denial of service. The broker checks the combined client ID and subscription name by Java string length rather than modified UTF-8 encoded byte length. Multibyte identifiers can therefore pass validation while exceeding the persistence format’s 65,535-byte limit. Attempting to persist such a subscription triggers an I/O exception that, under the default I/O error-handling configuration, shuts down the broker.\n\n\n\nThis issue affects Apache ActiveMQ KahaDB: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ: before 5.19.13, from 6.0.0 before 6.4.1.\n\n\n\nUsers are recommended to upgrade to version 6.4.1, which fixes the issue.",
+    "publishedDate" : "2026-12-27T20:19:36.850",
+    "lastModifiedDate" : "2026-12-27T20:19:36.947",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00274,
+    "epssPercentile" : 0.20381,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-142467"
+  }, {
+    "id" : "CVE-2026-148989",
+    "description" : "Apache ActiveMQ contains a startup-ordering and error-handling flaw in its blocking SSL transport. The transport can start processing protocol commands before the initial TLS handshake completes. If the handshake subsequently fails with a Java Error, such as an OutOfMemoryError, cleanup may not stop command processing. A remote attacker able to trigger this condition could bypass TLS client-certificate authentication on connectors configured with needClientAuth=true, potentially accessing or consuming messages subject to the broker’s additional authentication and authorization controls.\n\n\n\nThis issue affects Apache ActiveMQ Client: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ Broker: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ All: before 5.19.3, from 6.0.0 before 6.4.1; Apache ActiveMQ: before 5.19.3, from 6.0.0 before 6.4.1.\n\n\n\nUsers are recommended to upgrade to version 5.19.13 or 6.4.1, which fixes the issue.",
+    "publishedDate" : "2026-12-27T20:19:37.790",
+    "lastModifiedDate" : "2026-12-27T20:19:37.897",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00281,
+    "epssPercentile" : 0.21358,
+    "matchedKeywords" : [ "java" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-148989"
+  }, {
+    "id" : "CVE-2026-79711",
+    "description" : "The Breeze Cache WordPress plugin before 2.5.14 does not validate a third-party service identifier it extracts from the rendered page before using it to build a remote request, and caches the fetched response under a fixed name without recording which identifier produced it, allowing unauthenticated users to make the site host and serve attacker-chosen JavaScript from its own origin on all of its front-end pages.\n\nExploitation requires a non-default option to be enabled and the site to be using the third-party service.",
+    "publishedDate" : "2026-12-28T06:18:24.160",
+    "lastModifiedDate" : "2026-12-28T06:18:24.160",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "epssScore" : 0.00422,
+    "epssPercentile" : 0.38005,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-79711"
+  }, {
+    "id" : "CVE-2026-158705",
+    "description" : "Joomla Extension - templaza.com - Reflected XSS in the portfolio view in TZ Portfolio extension 4.0.0-5.1.0 - The searchword and char request values were output without proper encoding in a JavaScript string of the portfolio view with the Ajax button or infinite scroll layout. Attackers can run scripts in the browser of users who open a crafted link. The issue is fixed in version 5.1.1.",
+    "publishedDate" : "2026-12-28T14:19:28.057",
+    "lastModifiedDate" : "2026-12-28T14:19:28.057",
+    "severity" : "UNKNOWN",
+    "inKev" : false,
+    "matchedKeywords" : [ "javascript" ],
+    "isAlert" : false,
+    "nvdUrl" : "https://nvd.nist.gov/vuln/detail/CVE-2026-158705"
   } ]
 }
