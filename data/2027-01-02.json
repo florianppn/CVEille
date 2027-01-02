@@ -1,0 +1,26 @@
+{
+  "syncDate" : "2027-01-02",
+  "totalNvdFetched" : 0,
+  "totalMatchedStack" : 0,
+  "newCvesCount" : 0,
+  "stats" : {
+    "totalTracked" : 0,
+    "criticalCount" : 0,
+    "highCount" : 0,
+    "mediumCount" : 0,
+    "lowCount" : 0,
+    "kevCount" : 0,
+    "alertCount" : 0,
+    "avgEpss" : 0.0,
+    "severityDistribution" : {
+      "MEDIUM" : 0,
+      "LOW" : 0,
+      "HIGH" : 0,
+      "CRITICAL" : 0
+    },
+    "topTechnologies" : { },
+    "lastSyncTimestamp" : "2027-01-02T12:50:57.568230181Z"
+  },
+  "cves" : [ ],
+  "alerts" : [ ]
+}
